@@ -1,0 +1,105 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#0B1C24}*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;
+ background:radial-gradient(ellipse 60% 40% at 92% 2%,rgba(127,86,217,.45) 0%,rgba(127,86,217,0) 70%),
+ radial-gradient(ellipse 55% 35% at 0% 88%,rgba(234,75,13,.22) 0%,rgba(234,75,13,0) 70%),
+ radial-gradient(ellipse 90% 70% at 50% 40%,#17404F 0%,#112F3B 55%,#0B1F28 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.035) 2px,transparent 2px);background-size:60px 60px}
+#mark{position:absolute;left:52px;top:80px;height:110px;z-index:9}
+.abs{position:absolute}.c{text-align:center}.o{color:#FF7A3D}.p{color:#C8B8FA}.g{color:#3DDC97}.r{color:#FF6B81}.h{font-weight:700;line-height:1.08}
+.sc{position:absolute;inset:0;opacity:0}
+.chip{left:50%;top:225px;transform:translateX(-50%);padding:8px 26px;border-radius:999px;border:3px solid rgba(200,184,250,.7);color:#D6C7FB;font-weight:700;font-size:26px;letter-spacing:.14em;white-space:nowrap;background:rgba(17,47,59,.6)}
+.tag{display:inline-flex;align-items:center;gap:14px;padding:22px 40px;border-radius:24px;font-weight:700;font-size:84px;line-height:1;box-shadow:0 18px 40px rgba(0,0,0,.4);white-space:nowrap}
+.red{background:linear-gradient(180deg,#FF4D6A,#D62F4D)}.orn{background:linear-gradient(180deg,#FF7A3D,#EA4B0D)}
+.price{background:#FAF7F2;color:#112F3B;border-radius:30px;padding:26px 44px;font-weight:700;font-size:96px;box-shadow:0 18px 40px rgba(0,0,0,.4);white-space:nowrap}
+.card{background:#FAF7F2;color:#112F3B;border-radius:34px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+#caps{position:absolute;left:80px;top:1340px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.6);z-index:8}
+</style></head><body><div id="stage"><div class="grid"></div><img id="mark" src="mark_white.png">
+
+<!-- S0 hook: all visible at frame 0 -->
+<div class="sc" id="s0">
+ <div class="abs c" style="left:0;top:240px;width:1080px"><span class="abs" style="position:relative;display:inline-block;padding:12px 30px;border-radius:999px;background:#FAF7F2;color:#112F3B;font-weight:700;font-size:34px;letter-spacing:.16em">DUBAI SHOPPING FESTIVAL</span></div>
+ <div class="abs c" style="left:0;top:380px;width:1080px"><span class="tag red" style="transform:rotate(-4deg)">50% OFF</span></div>
+ <div class="abs c" style="left:0;top:560px;width:1080px"><span class="tag orn" style="font-size:64px;transform:rotate(3deg)">+ EXTRA 20% OFF</span></div>
+ <div class="abs h c" style="left:0;top:760px;width:1080px;font-size:120px">= <span id="q70" style="color:#FFD66B">70% OFF?</span></div>
+ <div class="abs h c" style="left:0;top:930px;width:1080px;font-size:52px;color:#C8D2D8">Most people say yes.</div></div>
+
+<!-- S1 -->
+<div class="sc" id="s1"><div class="abs chip">LET'S CHECK</div>
+ <div class="abs c" id="shoe" style="left:0;top:330px;width:1080px;font-size:200px;line-height:1">👟</div>
+ <div class="abs c" style="left:0;top:600px;width:1080px"><span class="price" id="p200">AED 200</span></div>
+ <div class="abs c" id="a1" style="left:0;top:790px;width:1080px;font-weight:700;font-size:44px;color:#FF6B81">− 50%</div>
+ <div class="abs c" style="left:0;top:870px;width:1080px"><span class="price" id="p100">AED 100</span></div></div>
+
+<!-- S2 -->
+<div class="sc" id="s2"><div class="abs chip">THE EXTRA 20%</div>
+ <div class="abs c" style="left:0;top:330px;width:1080px"><span class="price" style="font-size:80px">AED 100</span></div>
+ <div class="abs c h" id="new" style="left:0;top:500px;width:1080px;font-size:44px;color:#FFD66B">comes off the NEW price</div>
+ <div class="abs c" id="calc" style="left:140px;top:600px;width:800px;padding:26px;border-radius:30px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.16)">
+  <div class="h" style="font-size:64px">20% of 100 = <span class="r">20</span></div></div>
+ <div class="abs c" id="pay" style="left:0;top:820px;width:1080px"><span class="price" style="background:linear-gradient(180deg,#FF7A3D,#EA4B0D);color:#fff">You pay AED 80</span></div></div>
+
+<!-- S3 -->
+<div class="sc" id="s3"><div class="abs chip">THE REAL DISCOUNT</div>
+ <div class="abs h c" style="left:0;top:320px;width:1080px;font-size:64px">AED 80 out of AED 200</div>
+ <div class="abs" id="bar" style="left:110px;top:470px;width:860px">
+  <div style="display:flex;height:120px;border-radius:24px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.4)">
+   <div id="bpay" style="width:40%;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:44px">PAY 40%</div>
+   <div id="bsave" style="width:60%;background:linear-gradient(180deg,#3DDC97,#1F9E68);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:44px;color:#0B1F28">SAVE 60%</div></div></div>
+ <div class="abs c" id="real" style="left:140px;top:660px;width:800px;padding:26px;border-radius:30px;opacity:0" >
+  <div class="card" style="padding:30px"><div style="font-size:30px;font-weight:700;letter-spacing:.14em;color:#6941C6">REAL DISCOUNT</div>
+  <div class="h" style="font-size:130px;color:#1F9E68">60%</div><div class="h" style="font-size:48px;color:#E23A57;text-decoration:line-through">70%</div></div></div></div>
+
+<!-- S4 -->
+<div class="sc" id="s4"><div class="abs h c" style="left:40px;top:280px;width:1000px;font-size:76px">Discounts don't <span class="r">add</span>.<br>They <span class="g">multiply</span>.</div>
+ <div class="abs card c" id="mult" style="left:120px;top:560px;width:840px;padding:40px">
+  <div class="h" style="font-size:88px">0.5 × 0.8 = <span style="color:#C4320A">0.4</span></div>
+  <div style="font-size:36px;font-weight:600;color:#55666E;margin-top:12px">half, then 80% of that = pay 40%</div></div></div>
+
+<!-- S5 -->
+<div class="sc" id="s5"><div class="abs chip">YOUR TURN</div>
+ <div class="abs h c" style="left:40px;top:300px;width:1000px;font-size:64px">Try it at the mall<br>with your kids 🛍️</div>
+ <div class="abs c" style="left:0;top:520px;width:1080px"><span class="tag red" style="font-size:70px;transform:rotate(-3deg)">30% OFF</span></div>
+ <div class="abs c" style="left:0;top:680px;width:1080px"><span class="tag orn" style="font-size:56px;transform:rotate(2deg)">+ EXTRA 10% OFF</span></div>
+ <div class="abs h c" style="left:0;top:850px;width:1080px;font-size:96px">= <span style="color:#FFD66B">? %</span> off</div>
+ <div class="abs h c" id="cm" style="left:0;top:1010px;width:1080px;font-size:48px;opacity:0">Comment your answer 👇</div></div>
+
+<!-- S6 end -->
+<div class="sc" id="s6">
+ <div id="e1" class="abs c" style="left:0;top:300px;width:1080px;opacity:0"><span style="display:inline-block;padding:12px 30px;border-radius:999px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.2);font-weight:700;font-size:38px">DSF: 4 Dec 2026 – 17 Jan 2027</span></div>
+ <div id="e2" class="abs c" style="left:0;top:460px;width:1080px;opacity:0"><img src="logo_light.png" style="height:190px;filter:brightness(10)"></div>
+ <div id="e3" class="abs c" style="left:90px;top:760px;width:900px;padding:26px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:40px;white-space:nowrap;box-shadow:0 16px 40px rgba(234,75,13,.45);opacity:0">+ Follow for maths you can use every day</div></div>
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;const $=id=>document.getElementById(id);
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
+function W(si,w,n=1){const s=TL.scenes[si];let c=0;for(let i=0;i<s.words.length;i++)if(norm(s.words[i])===w&&++c===n)return s.t0+s.w[i];return s.t0;}
+function pop(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`scale(${0.6+0.4*eBack(p)})`;}
+function up(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`translateY(${(1-eOut(p))*50}px)`;}
+window.draw=t=>{window._t=t;const S=TL.scenes;
+ S.forEach((s,si)=>{const el=$('s'+si),fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===S.length-1?1:cl((S[si+1].t0-t)/0.25),o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';});
+ $('q70').style.transform=`scale(${1+0.06*Math.sin(t*6)})`;$('q70').style.display='inline-block';
+ // S1
+ $('p200').style.textDecoration=t>W(1,'50')?'line-through':'none';$('p200').style.opacity=t>W(1,'50')?0.55:1;
+ up('a1',W(1,'50'));pop('p100',W(1,'100')-0.1);
+ // S2
+ up('new',W(2,'new')-0.1);up('calc',W(2,'20',2)-0.1);pop('pay',W(2,'pay')-0.1);
+ // S3
+ const pb=cl((t-W(3,'40')+0.1)/0.5);$('bpay').style.width=(40*eOut(pb)+0.001)+'%';$('bsave').style.width=(100-40*eOut(pb))+'%';$('bsave').style.opacity=cl((t-W(3,'60')+0.2)/0.3)*0.9+0.1;$('bsave').style.color=t>W(3,'60')-0.2?'#0B1F28':'transparent';$('bpay').style.color=pb>0.6?'#fff':'transparent';
+ pop('real',W(3,'60')-0.1);
+ // S4
+ pop('mult',W(4,'half')-0.15);
+ // S5
+ up('cm',W(5,'comment')-0.1);
+ // S6
+ up('e1',S[6].t0+0.1);pop('e2',W(6,'follow')-0.5);up('e3',W(6,'follow'));
+ // captions
+ const el=$('caps');if(t>W(6,'follow')-0.05){el.innerHTML='';return;}
+ const Wd=[],Tm=[];S.forEach(s=>s.words.forEach((w,i)=>{Wd.push(w);Tm.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];Wd.forEach((w,i)=>{cur.push(i);if(/[.,?:!]$/.test(w)||(cur.length>=4&&!/^percent/i.test(Wd[i+1]||'')&&!(/[.,?:!]$/.test(Wd[i+1]||'')&&cur.length<6))){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=Tm[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>Tm[g[g.length-1]]+1.0&&(gi===G.length-1||t<Tm[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=Tm[i]-0.05)ci=i;});
+ el.innerHTML=g.map(i=>{let w=Wd[i].replace(/'/g,'’');let ml=9;if(/^percent/i.test(w)){w=w.replace(/^percent/i,'%');ml=-14;}if(/^dsf/i.test(w))w=w.replace(/^dsf/i,'DSF');return `<span style="display:inline-block;margin:0 9px 0 ${ml}px;opacity:${t>=Tm[i]-0.05?1:0};color:${i===ci?'#FF7A3D':'#fff'}">${w}</span>`}).join('');};
+</script></body></html>

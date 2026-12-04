@@ -1,0 +1,43 @@
+# MQ daily social toolkit
+
+Tools to build Math Quotient (MQ) Reels, carousels and Google Business Profile (GBP) cards, and the runbook for the daily job.
+Brand: purple #7F56D9 (light #E9D7FE, dark #6941C6), orange #EA4B0D / #FF7A3D, dark #112F3B. Font: Poppins (installed). Tagline: "Math is easy, Now!".
+
+## Setup (fresh session)
+```
+git clone https://github.com/iamghazi/mq-media /home/claude/mq-media   # after add_repo (owner iamghazi, repo mq-media, access push)
+curl -sL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj -C /tmp
+export KOKORO_DIR=/tmp/kokoro-multi-lang-v1_0
+```
+Python has numpy, onnxruntime, pillow. Node has playwright with Chromium (`require('playwright')` works anywhere). PyPI and npm installs are blocked; GitHub release downloads work.
+
+## Build a Reel (1080 x 1920, 30 fps, 35–55 s)
+Work in a new folder, for example `/tmp/build/<date>-reel/`. Copy `reel/*` and `assets/*.png` into it.
+1. `timeline.py`: `SCENES = [[line, line], ...]`, one list per scene. STE100, short sentences. Numbers as digits ("50 percent" is read and shown as 50%).
+2. `python3 tts.py <voice> <speed>`: `am_michael 1.15` (default) or `hm_omega 1.1` (Indian English; use for AED / Dubai-life topics). New words not in the lexicon: add to `CUSTOM` in tts.py (phonemes), keep the change in the repo.
+3. `python3 build_tl.py` makes `work/tl.json` (scene start times and word times). `HOLD` adds pauses (key = scene number from 1).
+4. `anim.html`: copy the closest example from `examples/` and change the scenes. `draw(t)` must be pure (same t = same frame). Rules: frame 0 shows the full hook (title + main picture, no fade-in for scene 0); keep text above y 1290 (captions sit at y 1340); keep the right column clear at y 1100–1600; key text inside the 3:4 crop (y 240–1680).
+5. Check frames: `node render.js 0,3.5,<mid times>` writes `chk/t_*.jpg`. Look at them (Read the image) before the full render. Fix overlaps and empty frames.
+6. Full render: `for k in 0 1 2 3; do (node render_part.js $k 4 > work/log$k.txt 2>&1 &); done`, wait for 4 x `PART_DONE`.
+7. Sound: edit the SFX block in `audio.py` (use `W(scene_index, 'word')` for timing), `python3 audio.py`, then 2-pass loudnorm to −14 LUFS, true peak −1.5:
+   `ffmpeg -i work/mix_raw.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null -` then the second pass with the measured values, `-ar 44100 work/mix.wav`.
+8. Join: concat `work/part0..3.mp4` with `-c copy`, add `work/mix.wav` as AAC 128k, `-movflags +faststart`. Check frame 0 and 3 mid frames of the final file.
+
+## Build a carousel (1080 x 1350, 5–8 slides)
+`node carousel/carousel.js slides.json out/` → `out/01.jpg ...`. It prints `OVERFLOW slide N` if text does not fit (shorten it).
+Slide types: `cover` (kicker, title, sub), `list` (title, items[]), `step` (n, title, text), `quiz` (title, q, opts[], note), `big` (title, value, text), `text` (title, text), `cta` (title, text, button, note). Inline: `<o>orange</o> <p>purple</p> <g>green</g> <r>red</r> <b>bold</b>`, `\n` = new line.
+Slide 1 = the hook. Slide 2 must be strong (Instagram may show slide 2 to people who skipped slide 1). Last slide = save/share ask.
+
+## GBP card (1200 x 900)
+`gbp/card.html` + `gbp/card.js`: put a crop of the Reel's hook frame as `card_photo.jpg` (crop 40,180,1040,1430 of a 1080 x 1920 frame), change the kicker, headline and sub line, set the output name in card.js.
+
+## Media hosting
+Commit files to this repo: `reels/<YYYY-MM-DD>/<name>.mp4`, `carousels/<YYYY-MM-DD>/<name>/01.jpg...`, `gbp/<NN>-<name>.jpg`, `covers/`. Push (on rejection: `git pull --rebase`, push again). In Buffer use commit-pinned raw URLs: `https://raw.githubusercontent.com/iamghazi/mq-media/<commit sha>/<path>`.
+
+## Buffer
+- Org 6add0b165aed43c633b008c3. Channels: Instagram 6adf7e302f1f5ed648db3197, GBP 6aefbbf3e29c69a1719c6310, YouTube 6b04271e8541f09ecb74f8a8. Time zone +04:00.
+- Free plan: 10 scheduled posts per channel. Count before you add.
+- Instagram Reel: metadata `{"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}`, video asset with `metadata.thumbnailOffset: 100`.
+- Instagram carousel: metadata `{"instagram":{"type":"post","shouldShareToFeed":true}}`, one image asset per slide (in order), each with alt text.
+- GBP card: metadata `{"google":{"type":"whats_new","detailsWhatsNew":{"button":"learn_more","link":"<Instagram reel URL>"}}}`, one image, text without phone numbers or hashtags. Post it only after the Reel is live (it needs the Reel's link).
+- YouTube Short: metadata `{"youtube":{"type":"short","title":"<title> #Shorts","categoryId":"27","privacy":"public","madeForKids":false,"notifySubscribers":true,"isAiGenerated":true}}`. YouTube fails a 3rd upload inside any 24 hours: keep Shorts about 24 h apart (13:30 daily).

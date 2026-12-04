@@ -1,0 +1,153 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#0B1C24}
+*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;
+ background:radial-gradient(ellipse 60% 40% at 92% 2%,rgba(127,86,217,.45) 0%,rgba(127,86,217,0) 70%),
+ radial-gradient(ellipse 55% 35% at 0% 88%,rgba(234,75,13,.22) 0%,rgba(234,75,13,0) 70%),
+ radial-gradient(ellipse 90% 70% at 50% 40%,#17404F 0%,#112F3B 55%,#0B1F28 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.035) 2px,transparent 2px);background-size:60px 60px}
+#mark{position:absolute;left:52px;top:80px;height:110px;z-index:5}
+.sc{position:absolute;inset:0;opacity:0}
+.el{position:absolute;opacity:0}
+.c{text-align:center}
+.o{color:#FF7A3D}.r{color:#FF4D6A}.g{color:#3DDC97}.p{color:#C8B8FA}.y{color:#FFD66B}
+.h{font-weight:700;line-height:1.08}
+.chip{left:50%;top:205px;transform:translateX(-50%);padding:8px 26px;border-radius:999px;border:3px solid rgba(110,231,183,.75);color:#9FF0D0;font-weight:700;font-size:26px;letter-spacing:.14em;white-space:nowrap;background:rgba(17,47,59,.6)}
+.chip.pur{border-color:rgba(200,184,250,.7);color:#D6C7FB}
+.card{background:#FAF7F2;color:#112F3B;border-radius:34px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.math{font-weight:700;color:#112F3B}
+.big{font-weight:700;font-size:120px;line-height:1.1;white-space:nowrap}
+.box{border-radius:28px;padding:22px 30px;text-align:center}
+#caps{position:absolute;left:80px;top:1300px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.6);z-index:6}
+.ring{position:absolute;border-radius:24px;border:6px solid}
+.stamp{border:9px solid #EA4B0D;color:#FF7A3D;border-radius:26px;padding:16px 34px;font-weight:700;font-size:92px;line-height:1.02;letter-spacing:.02em;background:rgba(234,75,13,.12)}
+.type{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.1);font-weight:600;font-size:27px;line-height:1.15;color:#B8C4CC}
+.type b{flex:none;width:40px;height:40px;border-radius:50%;background:#6941C6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
+.type.on{background:#EA4B0D;border-color:#FF9A6B;color:#fff;box-shadow:0 0 40px rgba(234,75,13,.6)}
+.type.on b{background:#fff;color:#EA4B0D}
+.calc{width:420px;border-radius:40px;background:#1E2A30;border:4px solid #3A4A52;padding:34px 30px 40px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.lcd{background:#C9D8C4;border-radius:16px;padding:18px 24px;color:#1B2A20;font-weight:600;text-align:right}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}
+.keys i{display:block;height:62px;border-radius:14px;background:#33444C;font-style:normal;color:#DDE;font-weight:600;font-size:28px;line-height:62px;text-align:center}
+</style></head><body><div id="stage"><div class="grid"></div><img id="mark" src="mark_white.png">
+
+<!-- S1 hook -->
+<div class="sc" id="s0">
+ <div class="el h c" data-at="0" data-fx="up" style="left:60px;top:250px;width:960px;font-size:92px">Can you spot<br><span class="o">the mistake?</span></div>
+ <div class="el card" data-at="0.15" data-fx="pop" style="left:80px;top:480px;width:920px;height:720px;padding:46px 54px">
+  <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:3px solid #E8E2D8;padding-bottom:26px">
+   <span style="color:#C4320A;font-weight:700;font-size:30px;letter-spacing:.2em">CASE 2</span>
+   <span class="math" style="font-size:42px">Find x² + 3x when x = −1</span></div>
+  <div class="math" style="font-size:72px;line-height:1.55;margin-top:30px">
+   <div>x² + 3x</div>
+   <div>= −1² + 3(−1)</div>
+   <div>= −1 − 3</div>
+   <div>= <span class="r">−4</span></div></div>
+  <div class="el" data-at="0.9" data-fx="pop" style="left:600px;top:520px;font-size:150px;font-weight:700;color:#FF4D6A;line-height:1">✕</div>
+ </div>
+</div>
+
+<!-- S2 clue 1 -->
+<div class="sc" id="s1">
+ <div class="el chip" data-at="0" data-fx="fade">CLUE 1 · LOOK AT THE SQUARE</div>
+ <div class="el big c" data-at="0.1" data-fx="up" style="left:0;top:380px;width:1080px">x² <span class="p">=</span> <span class="r" style="position:relative;display:inline-block">−1<div class="el" data-at="w:never" data-fx="slam" style="left:105%;top:0;color:#FFD66B">?</div></span></div>
+ <div class="el card c" data-at="w:never" data-fx="pop" style="left:140px;top:680px;width:800px;padding:36px 30px">
+  <div style="font-size:28px;letter-spacing:.18em;font-weight:700;color:#6941C6">A SQUARE IS NEVER NEGATIVE</div>
+  <div class="math" style="font-size:60px;margin-top:18px;line-height:1.5">2 × 2 = <span class="g">4</span><br>(−2) × (−2) = <span class="g">4</span></div></div>
+</div>
+
+<!-- S3 clue 2 -->
+<div class="sc" id="s2">
+ <div class="el chip" data-at="0" data-fx="fade">CLUE 2 · SQUARE IT PROPERLY</div>
+ <div class="el big c" data-at="0.1" data-fx="up" style="left:0;top:340px;width:1080px;font-size:100px">(−1) × (−1) = <span class="g">+1</span></div>
+ <div class="el big c" data-at="w:so" data-fx="up" style="left:0;top:520px;width:1080px;font-size:100px">1 − 3 = <span class="g">−2</span></div>
+ <div class="el" data-at="w:that" data-fx="pop" style="left:130px;top:760px;width:820px;display:flex;gap:40px;justify-content:center">
+  <div class="box" style="width:390px;border:4px solid #3DDC97;background:rgba(61,220,151,.1)"><div style="font-size:26px;letter-spacing:.16em;font-weight:700;color:#9FF0D0">RIGHT ANSWER</div><div class="h" style="font-size:110px">−2</div></div>
+  <div class="box" style="width:390px;border:4px solid #FF4D6A;background:rgba(255,77,106,.1)"><div style="font-size:26px;letter-spacing:.16em;font-weight:700;color:#FF9AAB">STUDENT</div><div class="h" style="font-size:110px">−4</div></div></div>
+</div>
+
+<!-- S4 rewind -->
+<div class="sc" id="s3">
+ <div class="el chip pur" data-at="0" data-fx="fade">◀◀ REWIND THE WORKING</div>
+ <div class="el card" data-at="0.1" data-fx="left" style="left:80px;top:310px;width:920px;height:410px;padding:40px 54px">
+  <div class="math" style="font-size:80px;line-height:1.5">
+   <div style="opacity:.4">x² + 3x</div>
+   <div>= <span style="position:relative;display:inline-block;margin-left:18px">−1²<div class="el ring" data-at="w:not" data-fx="pop" style="left:-16px;right:-16px;top:4px;bottom:4px;border-color:#FF4D6A"></div><div class="el" data-at="w:not" data-fx="up" style="left:-30px;top:120%;white-space:nowrap;font-size:36px;color:#E23A57">no brackets ✕</div></span>
+   &nbsp;+&nbsp; <span style="position:relative;display:inline-block">3(−1)<div class="el ring" data-at="w:brackets" data-fx="pop" style="left:-16px;right:-16px;top:4px;bottom:4px;border-color:#3DDC97"></div><div class="el" data-at="w:brackets" data-fx="up" style="left:10px;top:120%;white-space:nowrap;font-size:36px;color:#1F9E68">brackets ✓</div></span></div></div>
+ </div>
+ <div class="el calc" data-at="w:calculator" data-fx="up" style="left:330px;top:840px">
+  <div class="lcd"><div style="font-size:36px;opacity:.8">−1²</div><div style="font-size:84px;line-height:1.05">−1</div></div>
+  <div class="keys"><i>(−)</i><i>x²</i><i>(</i><i>)</i><i>7</i><i>8</i><i>9</i><i>÷</i></div></div>
+</div>
+
+<!-- S5 verdict -->
+<div class="sc" id="s4">
+ <div class="el chip pur" data-at="0" data-fx="fade">VERDICT</div>
+ <div class="el" data-at="w:not" data-fx="fade" style="left:0;top:330px;width:1080px;text-align:center;font-weight:600;font-size:46px;color:#FF7A8F;text-decoration:line-through;text-decoration-thickness:5px">Careless slip?</div>
+ <div class="el stamp c" data-at="w:concept" data-fx="stamp" style="left:190px;top:430px;width:700px;transform-origin:50% 50%">CONCEPT<br>NOT CLEAR</div>
+ <div class="el card c" data-at="w:put" data-fx="pop" style="left:100px;top:780px;width:880px;padding:30px 30px 36px">
+  <div style="font-size:28px;letter-spacing:.2em;font-weight:700;color:#6941C6">THE RULE</div>
+  <div style="display:flex;justify-content:space-around;margin-top:16px">
+   <div><div class="math" style="font-size:80px">(−1)² = <span style="color:#1F9E68">+1</span></div><div style="font-size:28px;font-weight:600;color:#55666E">the whole −1 is squared</div></div></div>
+  <div style="height:3px;background:#E8E2D8;margin:20px 40px"></div>
+  <div class="math" style="font-size:80px">−1² = <span style="color:#E23A57">−1</span></div><div style="font-size:28px;font-weight:600;color:#55666E">only the 1 is squared</div></div>
+</div>
+
+<!-- S6 BMI -->
+<div class="sc" id="s5">
+ <svg class="el" data-at="0" data-fx="pop" style="left:400px;top:250px" width="280" height="320" viewBox="0 0 280 320">
+  <defs><linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7B8FA0"/><stop offset="1" stop-color="#2B3E4C"/></linearGradient></defs>
+  <path d="M140 8 L268 52 C268 180 220 262 140 312 C60 262 12 180 12 52 Z" fill="url(#sh)" stroke="#E9D7FE" stroke-width="8"/>
+  <path d="M140 34 L244 70 C244 176 204 242 140 284 C76 242 36 176 36 70 Z" fill="#1A3442"/>
+  <text x="140" y="190" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="84" fill="#fff">BMI</text></svg>
+ <div class="el c" data-at="0.2" data-fx="up" style="left:190px;top:600px;width:700px;padding:14px 20px;border-radius:999px;background:#C8B8FA;color:#112F3B;font-weight:700;font-size:38px">Bureau of Math Investigation</div>
+ <div class="el c" data-at="w:finds" data-fx="up" style="left:40px;top:700px;width:1000px;font-weight:700;font-size:46px">Finds the <span class="o">reason</span> behind every lost mark</div>
+ <div class="el" data-at="w:6" data-fx="up" style="left:90px;top:810px;width:900px;display:grid;grid-template-columns:1fr 1fr;gap:18px">
+  <div class="type on"><b>1</b>Concept not clear</div><div class="type"><b>2</b>Did not read carefully</div>
+  <div class="type"><b>3</b>Copied a wrong value</div><div class="type"><b>4</b>Calculation mistake</div>
+  <div class="type"><b>5</b>Bad presentation</div><div class="type"><b>6</b>Ran out of time</div></div>
+</div>
+
+<!-- S7 end -->
+<div class="sc" id="s6">
+ <div class="el c" data-at="0" data-fx="up" style="left:110px;top:250px;width:860px;padding:30px;border-radius:30px;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.14)">
+  <div style="font-weight:700;font-size:32px">BMI · <span class="p">Bureau of Math Investigation</span></div>
+  <div style="font-size:24px;letter-spacing:.2em;font-weight:600;color:#9AA9B2;margin-top:8px">MISTAKE TYPE 1 OF 6</div>
+  <div class="h o" style="font-size:72px;margin-top:6px">Concept Not Clear</div>
+  <div style="display:flex;gap:12px;justify-content:center;margin-top:18px"><i style="width:56px;height:10px;border-radius:5px;background:#EA4B0D"></i><i style="width:56px;height:10px;border-radius:5px;background:#EA4B0D"></i><i style="width:56px;height:10px;border-radius:5px;background:#3A4F5A"></i><i style="width:56px;height:10px;border-radius:5px;background:#3A4F5A"></i><i style="width:56px;height:10px;border-radius:5px;background:#3A4F5A"></i><i style="width:56px;height:10px;border-radius:5px;background:#3A4F5A"></i></div>
+  <div style="font-weight:600;font-size:28px;margin-top:10px">Case 2 of 6</div></div>
+ <div class="el card c" data-at="w:next" data-fx="pop" style="left:110px;top:680px;width:860px;padding:30px 30px 36px">
+  <div style="font-size:24px;letter-spacing:.2em;font-weight:700;color:#6B7B83">NEXT CASE</div>
+  <div class="math" style="font-size:58px;line-height:1.15;margin-top:6px">The answer that<br><span style="color:#E23A57">vanished</span></div>
+  <div class="math" style="font-size:56px;color:#6941C6;margin-top:10px">x² = 5x  →  x = 5 ?</div></div>
+ <div class="el c" data-at="w:follow" data-fx="pop" style="left:240px;top:1060px;width:600px;padding:22px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:38px;box-shadow:0 16px 40px rgba(234,75,13,.45)">+ Follow for the next case</div>
+</div>
+
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;
+(function(){const w=document.createTreeWalker(document.getElementById('stage'),NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())if(w.currentNode.nodeValue.includes('−'))ns.push(w.currentNode);
+ ns.forEach(n=>{const f=document.createElement('span');f.innerHTML=n.nodeValue.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/−/g,'<span style="display:inline-block;transform:scaleX(1.0)">–</span>');n.replaceWith(...f.childNodes);});})();
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
+function at(si,key){const s=TL.scenes[si];if(si===0&&(key==='0'||key==='0.15'))return -1;if(!key.startsWith('w:'))return s.t0+parseFloat(key);
+ let [w,n]=key.slice(2).split('#');n=n?parseInt(n):1;let c=0;
+ for(let i=0;i<s.words.length;i++){if(norm(s.words[i])===w){c++;if(c===n)return s.t0+s.w[i];}}return s.t0;}
+window.draw=t=>{
+ TL.scenes.forEach((s,si)=>{const el=document.getElementById('s'+si);
+  const fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===TL.scenes.length-1?1:cl((TL.scenes[si+1].t0-t)/0.25);
+  const o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';
+  el.querySelectorAll('.el').forEach(e=>{const t0=at(si,e.dataset.at),p=cl((t-t0)/0.35),fx=e.dataset.fx;
+   const base=e.classList.contains('chip')?'translateX(-50%) ':'';let tr='';
+   if(fx==='up')tr=`translateY(${(1-eOut(p))*50}px)`;else if(fx==='left')tr=`translateX(${(1-eOut(p))*-80}px)`;
+   else if(fx==='pop')tr=`scale(${0.6+0.4*eBack(p)})`;else if(fx==='slam')tr=`scale(${1+1.5*(1-eOut(p))})`;
+   else if(fx==='stamp')tr=`rotate(-6deg) scale(${1+0.8*(1-eOut(cl((t-t0)/0.25)))})`;
+   e.style.opacity=fx==='stamp'?cl((t-t0)/0.12):p;e.style.transform=base+tr;});});
+ // captions
+ const el=document.getElementById('caps');const W=[],T=[];TL.scenes.forEach(s=>s.words.forEach((w,i)=>{W.push(w);T.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];W.forEach((w,i)=>{cur.push(i);if(/[.,?:]$/.test(w)||cur.length>=4){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=T[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>T[g[g.length-1]]+1.0&&(gi===G.length-1||t<T[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=T[i]-0.05)ci=i;});
+ el.innerHTML=g.map(i=>`<span style="display:inline-block;margin:0 9px;opacity:${t>=T[i]-0.05?1:0};color:${i===ci?'#FF7A3D':'#fff'}">${W[i].replace(/'/g,'’')}</span>`).join('');};
+</script></body></html>

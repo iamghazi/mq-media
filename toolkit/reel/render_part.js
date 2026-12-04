@@ -1,0 +1,9 @@
+const { chromium } = require('playwright'); const fs=require('fs'); const {spawn}=require('child_process'); const B=__dirname+'/';
+(async()=>{const tl=JSON.parse(fs.readFileSync(B+'work/tl.json'));const N=Math.round(tl.total*30);const K=+process.argv[2],P=+process.argv[3];
+ const a=Math.floor(N*K/P),z=Math.floor(N*(K+1)/P);const out=B+`work/part${K}.tmp.mp4`;
+ const ff=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-framerate','30','-i','-','-c:v','libx264','-profile:v','high','-level','4.0','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-r','30',out],{stdio:['pipe','inherit','inherit']});
+ const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>console.log('PAGEERR',e.message));
+ await p.goto('file://'+B+'anim.html');await p.evaluate(tl=>window.setTL(tl),tl);await p.evaluate(()=>document.fonts.ready);
+ const st=await p.$('#stage');
+ for(let f=a;f<z;f++){await p.evaluate(t=>window.draw(t),f/30);const buf=await st.screenshot({type:'jpeg',quality:92});if(!ff.stdin.write(buf))await new Promise(r=>ff.stdin.once('drain',r));}
+ ff.stdin.end();await new Promise(r=>ff.on('close',r));await b.close();fs.renameSync(out,B+`work/part${K}.mp4`);console.log('PART_DONE',K,a,z);})();
