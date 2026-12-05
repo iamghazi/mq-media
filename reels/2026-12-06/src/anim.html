@@ -1,0 +1,140 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#1A1040}*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;
+ background:radial-gradient(ellipse 70% 40% at 85% 0%,rgba(255,122,61,.30) 0%,rgba(255,122,61,0) 70%),
+ radial-gradient(ellipse 60% 40% at 0% 95%,rgba(61,220,151,.16) 0%,rgba(61,220,151,0) 70%),
+ radial-gradient(ellipse 90% 70% at 50% 40%,#4A2C9A 0%,#2E1A6B 55%,#1A1040 100%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 3px,transparent 3.5px);background-size:54px 54px}
+#conf{position:absolute;inset:0;pointer-events:none}
+#mark{position:absolute;left:52px;top:80px;height:110px;z-index:9}
+.abs{position:absolute}.c{text-align:center}.o{color:#FF7A3D}.y{color:#FFD66B}.g{color:#3DDC97}.p{color:#D6C7FB}.h{font-weight:700;line-height:1.08}
+.sc{position:absolute;inset:0;opacity:0}
+.chip{left:50%;top:225px;transform:translateX(-50%);padding:10px 30px;border-radius:999px;background:#FFD66B;color:#2E1A6B;font-weight:700;font-size:28px;letter-spacing:.14em;white-space:nowrap}
+.card{background:#FFFDF8;color:#2E1A6B;border-radius:34px;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.kid{position:absolute;width:104px;height:104px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:62px;box-shadow:0 10px 24px rgba(0,0,0,.35);border:5px solid rgba(255,255,255,.85)}
+.bar{height:96px;border-radius:22px;background:rgba(255,255,255,.1);overflow:hidden;position:relative}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:22px;display:flex;align-items:center;justify-content:flex-end;padding-right:24px;font-weight:700;font-size:46px;color:#1A1040}
+#caps{position:absolute;left:80px;top:1340px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.6);z-index:8}
+</style></head><body><div id="stage"><div class="dots"></div><svg id="conf" width="1080" height="1920"></svg><img id="mark" src="mark_white.png">
+
+<!-- S0 hook: all visible at frame 0 -->
+<div class="sc" id="s0"><div class="abs chip">DUBAI CLASSROOM</div>
+ <div class="abs h c" style="left:0;top:315px;width:1080px;font-size:92px;white-space:nowrap">23 kids. 1 Dubai class.</div>
+ <div class="abs h c" style="left:0;top:440px;width:1080px;font-size:82px;white-space:nowrap"><span class="y">Do 2 share a birthday?</span></div>
+ <div class="abs" id="grid0" style="left:0;top:640px;width:1080px;height:520px"></div></div>
+
+<!-- S1 -->
+<div class="sc" id="s1"><div class="abs chip">SOUNDS UNLIKELY</div>
+ <div class="abs card c" id="cal" style="left:110px;top:360px;width:400px;height:440px;overflow:hidden">
+  <div style="background:linear-gradient(180deg,#FF7A3D,#EA4B0D);color:#fff;font-weight:700;font-size:40px;padding:22px;letter-spacing:.1em">1 YEAR</div>
+  <div class="h" style="font-size:150px;margin-top:40px">365</div><div style="font-weight:700;font-size:48px;color:#6941C6">days</div></div>
+ <div class="abs h c" id="vs" style="left:490px;top:530px;width:100px;font-size:56px;color:#D6C7FB">vs</div>
+ <div class="abs card c" id="kidc" style="left:570px;top:360px;width:400px;height:440px;overflow:hidden">
+  <div style="background:linear-gradient(180deg,#9E77ED,#6941C6);color:#fff;font-weight:700;font-size:40px;padding:22px;letter-spacing:.1em">1 CLASS</div>
+  <div class="h" style="font-size:150px;margin-top:40px">23</div><div style="font-weight:700;font-size:48px;color:#6941C6">kids</div></div>
+ <div class="abs h c" id="guess" style="left:0;top:880px;width:1080px;font-size:60px">A match? <span class="p">Sounds rare.</span></div></div>
+
+<!-- S2 -->
+<div class="sc" id="s2"><div class="abs chip">THE REAL CHANCE</div>
+ <svg class="abs" style="left:140px;top:330px" width="800" height="420" viewBox="-50 0 800 420">
+  <path d="M0 380 A350 350 0 0 1 700 380" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="56" stroke-linecap="round"/>
+  <path id="arc" d="M0 380 A350 350 0 0 1 700 380" fill="none" stroke="#3DDC97" stroke-width="56" stroke-linecap="round" pathLength="100" stroke-dasharray="0 100"/>
+ </svg>
+ <div class="abs h c" style="left:0;top:470px;width:1080px;font-size:130px"><span id="pct" class="g">0%</span></div>
+ <div class="abs h c" style="left:0;top:740px;width:1080px;font-size:44px;color:#D6C7FB">chance of a shared birthday</div>
+ <div class="abs c" id="coin" style="left:140px;top:860px;width:800px;padding:28px;border-radius:30px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.2)">
+  <div class="h" style="font-size:56px">🪙 Coin flip: 50%</div><div class="h" style="font-size:46px;margin-top:10px" ><span class="g">23 kids: 50.7%</span></div></div></div>
+
+<!-- S3 -->
+<div class="sc" id="s3"><div class="abs chip">HERE IS WHY</div>
+ <svg class="abs" id="star" style="left:0;top:300px" width="1080" height="760"></svg>
+ <div class="abs card c" id="six" style="left:170px;top:1080px;width:740px;padding:22px">
+  <div style="font-weight:700;font-size:34px;color:#6941C6">Someone matches YOUR child</div>
+  <div class="h" style="font-size:80px;color:#EA4B0D">only about 6%</div></div></div>
+
+<!-- S4 -->
+<div class="sc" id="s4"><div class="abs chip">ANY 2 KIDS</div>
+ <svg class="abs" id="web" style="left:0;top:290px" width="1080" height="780"></svg>
+ <div class="abs card c" id="pairs" style="left:220px;top:1080px;width:640px;padding:20px">
+  <div class="h" style="font-size:90px"><span id="pn">0</span> <span style="font-size:56px;color:#6941C6">pairs</span></div></div></div>
+
+<!-- S5 -->
+<div class="sc" id="s5"><div class="abs chip">MORE KIDS, MORE MATCHES</div>
+ <div class="abs" style="left:90px;top:360px;width:900px">
+  <div class="h" style="font-size:46px;margin-bottom:14px">23 kids</div><div class="bar"><div class="fill" id="f23" style="background:linear-gradient(90deg,#FFD66B,#FFB23D)">50.7%</div></div>
+  <div class="h" style="font-size:46px;margin:46px 0 14px">30 kids</div><div class="bar"><div class="fill" id="f30" style="background:linear-gradient(90deg,#FF9E6B,#FF7A3D)">about 71%</div></div>
+  <div class="h" style="font-size:46px;margin:46px 0 14px">70 kids</div><div class="bar"><div class="fill" id="f70" style="background:linear-gradient(90deg,#6BF0B4,#3DDC97)">99.9%</div></div></div>
+ <div class="abs c" style="left:0;top:1050px;width:1080px;font-size:34px;color:#C9BEEA;font-weight:600">365 days, each birthday equally likely</div></div>
+
+<!-- S6 -->
+<div class="sc" id="s6"><div class="abs chip">YOUR TURN</div>
+ <div class="abs h c" style="left:0;top:320px;width:1080px;font-size:88px">Try it tonight 🎂</div>
+ <div class="abs card" id="ask" style="left:120px;top:500px;width:840px;padding:40px 46px">
+  <div class="h" style="font-size:50px">Ask your child:</div>
+  <div style="font-size:46px;font-weight:600;margin-top:14px;line-height:1.3">Do 2 kids in your class share a birthday?</div></div>
+ <div class="abs h c" id="cm" style="left:0;top:900px;width:1080px;font-size:56px">Comment what you find 👇</div></div>
+
+<!-- S7 end -->
+<div class="sc" id="s7">
+ <div id="e2" class="abs c" style="left:0;top:430px;width:1080px;opacity:0"><img src="logo_light.png" style="height:200px;filter:brightness(10)"></div>
+ <div id="e1" class="abs h c" style="left:0;top:700px;width:1080px;font-size:46px;opacity:0;color:#D6C7FB">One-on-one maths · Dubai centre + online</div>
+ <div id="e3" class="abs c" style="left:90px;top:820px;width:900px;padding:26px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:40px;white-space:nowrap;box-shadow:0 16px 40px rgba(234,75,13,.45);opacity:0">+ Follow for maths you can use every day</div></div>
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;const $=id=>document.getElementById(id);
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9'.]/g,'').replace(/\.$/,'');
+function W(si,w,n=1){const s=TL.scenes[si];let c=0;for(let i=0;i<s.words.length;i++)if(norm(s.words[i])===w&&++c===n)return s.t0+s.w[i];return s.t0;}
+function pop(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`scale(${0.6+0.4*eBack(p)})`;}
+function up(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`translateY(${(1-eOut(p))*50}px)`;}
+const FACES=['🧒','👧','👦','🧒🏽','👧🏻','👦🏾','👧🏽','🧒🏻','👦🏽','👧🏾','🧒🏾','👦🏻'];
+const COLS=['#FF7A3D','#9E77ED','#3DDC97','#FFD66B','#FF6B81','#5CC8FF'];
+// S0 grid of 23 kids (6,6,6,5); kids 7 and 16 share a cake badge
+(function(){const g=$('grid0');let k=0;const rows=[6,6,6,5];rows.forEach((n,r)=>{const w=n*140;for(let i=0;i<n;i++){const d=document.createElement('div');d.className='kid';d.id='k'+k;
+ d.style.left=(540-w/2+i*140+18)+'px';d.style.top=(r*128)+'px';d.style.background=COLS[k%6];d.textContent=FACES[k%FACES.length];
+ if(k===7||k===16){const b=document.createElement('div');b.textContent='🎂';b.className='cake';b.style.cssText='position:absolute;right:-16px;top:-18px;font-size:44px';d.appendChild(b);}
+ g.appendChild(d);k++;}});})();
+// confetti (fixed positions, gentle drift)
+const CF=[];(function(){const s=$('conf');for(let i=0;i<34;i++){const r=document.createElementNS('http://www.w3.org/2000/svg','rect');const x=(i*317)%1080,y=(i*523)%1920;
+ r.setAttribute('width',12);r.setAttribute('height',26);r.setAttribute('rx',4);r.setAttribute('fill',COLS[i%6]);r.setAttribute('opacity',.35);s.appendChild(r);CF.push([r,x,y,i]);}})();
+// S3 star: your child in centre, 22 kids around
+const NS='http://www.w3.org/2000/svg';
+function ring(svg,cx,cy,R,n,offset){const P=[];for(let i=0;i<n;i++){const a=-Math.PI/2+offset+2*Math.PI*i/n;P.push([cx+R*Math.cos(a),cy+R*Math.sin(a)]);}return P;}
+const SP=ring(null,540,380,330,22,0),SL=[];
+(function(){const s=$('star');SP.forEach((p,i)=>{const l=document.createElementNS(NS,'line');l.setAttribute('x1',540);l.setAttribute('y1',380);l.setAttribute('x2',p[0]);l.setAttribute('y2',p[1]);l.setAttribute('stroke','#FFD66B');l.setAttribute('stroke-width',4);l.setAttribute('pathLength',1);l.setAttribute('stroke-dasharray','1 1');s.appendChild(l);SL.push(l);});
+ SP.forEach((p,i)=>{const c=document.createElementNS(NS,'circle');c.setAttribute('cx',p[0]);c.setAttribute('cy',p[1]);c.setAttribute('r',30);c.setAttribute('fill',COLS[i%6]);c.setAttribute('stroke','#fff');c.setAttribute('stroke-width',4);s.appendChild(c);});
+ const c=document.createElementNS(NS,'circle');c.setAttribute('cx',540);c.setAttribute('cy',380);c.setAttribute('r',78);c.setAttribute('fill','#FF7A3D');c.setAttribute('stroke','#fff');c.setAttribute('stroke-width',7);s.appendChild(c);
+ const t=document.createElementNS(NS,'text');t.setAttribute('x',540);t.setAttribute('y',372);t.setAttribute('text-anchor','middle');t.setAttribute('font-size',34);t.setAttribute('font-weight',700);t.setAttribute('fill','#fff');t.setAttribute('font-family','Poppins');t.textContent='YOUR';s.appendChild(t);
+ const t2=t.cloneNode();t2.setAttribute('y',410);t2.textContent='CHILD';s.appendChild(t2);})();
+// S4 web: 23 kids in a ring, all 253 pairs
+const WP=ring(null,540,390,350,23,0),WL=[];
+(function(){const s=$('web');for(let i=0;i<23;i++)for(let j=i+1;j<23;j++){const l=document.createElementNS(NS,'line');l.setAttribute('x1',WP[i][0]);l.setAttribute('y1',WP[i][1]);l.setAttribute('x2',WP[j][0]);l.setAttribute('y2',WP[j][1]);l.setAttribute('stroke',COLS[(i+j)%6]);l.setAttribute('stroke-width',2.4);l.setAttribute('opacity',0);s.appendChild(l);WL.push(l);}
+ WP.forEach((p,i)=>{const c=document.createElementNS(NS,'circle');c.setAttribute('cx',p[0]);c.setAttribute('cy',p[1]);c.setAttribute('r',26);c.setAttribute('fill',COLS[i%6]);c.setAttribute('stroke','#fff');c.setAttribute('stroke-width',4);s.appendChild(c);});})();
+window.draw=t=>{window._t=t;const S=TL.scenes;
+ S.forEach((s,si)=>{const el=$('s'+si),fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===S.length-1?1:cl((S[si+1].t0-t)/0.25),o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';});
+ CF.forEach(([r,x,y,i])=>{const yy=(y+t*(30+i%5*12))%1960-20,xx=x+18*Math.sin(t*1.3+i);r.setAttribute('transform',`translate(${xx},${yy}) rotate(${(i*47+t*60*(i%2?1:-1))%360})`);});
+ // S0: two cake kids pulse
+ ['k7','k16'].forEach(id=>{$(id).style.transform=`scale(${1+0.07*Math.sin(t*6)})`;});
+ // S1
+ pop('cal',W(1,'365')-0.15);pop('kidc',W(1,'23')-0.15);up('vs',W(1,'23')-0.3);up('guess',W(1,'unlikely')-0.4);
+ // S2 gauge
+ const g=eOut(cl((t-W(2,'50')+0.2)/0.9));$('arc').setAttribute('stroke-dasharray',`${50.7*g} 100`);$('pct').textContent=(50.7*g).toFixed(1)+'%';up('coin',W(2,'coin')-0.4);
+ // S3 lines draw to each kid
+ const ls=cl((t-W(3,'chance')+0.1)/1.6);SL.forEach((l,i)=>{const p=cl(ls*22-i);l.setAttribute('stroke-dasharray',`${p} 1`);});pop('six',W(3,'6')-0.2);
+ // S4 all pairs
+ const pw=cl((t-W(4,'any')+0.1)/(W(4,'pairs')-W(4,'any')+0.4));const nOn=Math.round(253*eOut(pw));WL.forEach((l,i)=>l.setAttribute('opacity',i<nOn?0.55:0));$('pn').textContent=nOn;pop('pairs',W(4,'any')-0.1);
+ // S5 bars
+ [['f23',50.7,S[5].t0+0.1],['f30',70.6,W(5,'71')-0.3],['f70',99.9,W(5,'99.9')-0.3]].forEach(([id,v,at])=>{const p=eOut(cl((t-at)/0.7));$(id).style.width=(Math.max(v*p,0.01))+'%';$(id).style.color=p>0.7?'#1A1040':'transparent';});
+ // S6
+ up('ask',W(6,'ask')-0.2);up('cm',W(6,'comment')-0.1);
+ // S7
+ pop('e2',S[7].t0+0.05);up('e1',S[7].t0+0.3);up('e3',W(7,'follow'));
+ // captions
+ const el=$('caps');if(t>W(7,'follow')-0.05){el.innerHTML='';return;}
+ const Wd=[],Tm=[];S.forEach(s=>s.words.forEach((w,i)=>{Wd.push(w);Tm.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];Wd.forEach((w,i)=>{cur.push(i);if(/[.,?:!]$/.test(w)||(cur.length>=4&&!/^percent/i.test(Wd[i+1]||'')&&!(/[.,?:!]$/.test(Wd[i+1]||'')&&cur.length<6))){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=Tm[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const gg=G[gi];if(t>Tm[gg[gg.length-1]]+1.0&&(gi===G.length-1||t<Tm[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;gg.forEach(i=>{if(t>=Tm[i]-0.05)ci=i;});
+ el.innerHTML=gg.map(i=>{let w=Wd[i].replace(/'/g,'’');let ml=9;if(/^percent/i.test(w)){w=w.replace(/^percent/i,'%');ml=-14;}return `<span style="display:inline-block;margin:0 9px 0 ${ml}px;opacity:${t>=Tm[i]-0.05?1:0};color:${i===ci?'#FFD66B':'#fff'}">${w}</span>`}).join('');};
+</script></body></html>
