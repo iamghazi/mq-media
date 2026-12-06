@@ -1,0 +1,57 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "DUBAI PARENTS · TEST PAPERS",
+"title": "“Careless mistake”?\nThere are <o>6 real reasons</o>.",
+"sub": "Swipe to find the one that costs your child marks."
+},
+{
+"type": "list",
+"title": "The <o>6 reasons</o> kids lose maths marks",
+"items": [
+"Concept not clear",
+"Did not read carefully",
+"Copied a wrong value",
+"Calculation mistake",
+"Bad presentation",
+"Ran out of time"
+]
+},
+{
+"type": "step",
+"n": "1–2",
+"title": "Reasons <o>1</o> and <o>2</o>",
+"text": "<b>1. Concept not clear</b>\nThe idea is not understood yet. Example: x² = 5x, the child divides by x and loses x = 0.\n<g>Fix:</g> teach the idea again, then practise.\n<b>2. Did not read carefully</b>\nThe question asks for the perimeter. The child finds the area.\n<g>Fix:</g> underline what the question asks."
+},
+{
+"type": "step",
+"n": "3–4",
+"title": "Reasons <o>3</o> and <o>4</o>",
+"text": "<b>3. Copied a wrong value</b>\n46 in the question becomes 64 in the working.\n<g>Fix:</g> check each number against the question.\n<b>4. Calculation mistake</b>\nRight method, wrong sum: 7 × 8 = 54.\n<g>Fix:</g> daily times tables. Check with the opposite operation."
+},
+{
+"type": "step",
+"n": "5–6",
+"title": "Reasons <o>5</o> and <o>6</o>",
+"text": "<b>5. Bad presentation</b>\nSteps squeezed into the margin. Method marks can be lost.\n<g>Fix:</g> one step on each line.\n<b>6. Ran out of time</b>\nThe child knows the maths but does not finish.\n<g>Fix:</g> timed practice at home. Leave the hardest questions for the end."
+},
+{
+"type": "text",
+"title": "Try this <o>tonight</o>: 20 minutes",
+"text": "1. Take your child's last maths test.\n2. Give each lost mark a reason number, 1 to 6.\n3. Count them. The biggest number is the one to fix first.\nDo it together. Ask, do not blame."
+},
+{
+"type": "text",
+"title": "We do this for <o>every lost mark</o>",
+"text": "Our Free Maths Assessment (BMI = Bureau of Math Investigation) finds your child's real level and the reason behind each mistake.\nOne-on-one, at our Dubai centre or online."
+},
+{
+"type": "cta",
+"title": "Save this for the <o>next test paper</o>",
+"text": "Share it with a Dubai parent who hears “careless mistake” after every test.",
+"button": "Save · Share",
+"note": "Math Quotient · Dubai centre + online"
+}
+]
+}

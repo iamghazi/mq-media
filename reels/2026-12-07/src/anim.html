@@ -1,0 +1,155 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#140C2E}
+*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;
+ background:radial-gradient(ellipse 70% 45% at 50% 30%,rgba(255,214,107,.10) 0%,rgba(255,214,107,0) 70%),
+ radial-gradient(ellipse 60% 40% at 100% 100%,rgba(234,75,13,.25) 0%,rgba(234,75,13,0) 70%),
+ radial-gradient(ellipse 100% 80% at 50% 35%,#3A2475 0%,#24164D 50%,#140C2E 100%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 2px,transparent 2.5px);background-size:44px 44px}
+#mark{position:absolute;left:52px;top:80px;height:100px;z-index:5}
+#tag{position:absolute;right:52px;top:104px;z-index:5;padding:10px 22px;border-radius:12px;background:#FFD66B;color:#24164D;font-weight:700;font-size:26px;letter-spacing:.12em}
+.sc{position:absolute;inset:0;opacity:0}
+.el{position:absolute;opacity:0}
+.c{text-align:center}
+.o{color:#FF7A3D}.r{color:#FF5C7A}.g{color:#3DDC97}.p{color:#C8B8FA}.y{color:#FFD66B}
+.h{font-weight:700;line-height:1.1}
+.chip{left:50%;top:230px;transform:translateX(-50%);padding:10px 28px;border-radius:999px;background:rgba(255,214,107,.14);border:3px solid #FFD66B;color:#FFE7A6;font-weight:700;font-size:27px;letter-spacing:.14em;white-space:nowrap}
+.paper{background:#FFFDF6;color:#1D2340;border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.5);
+ background-image:linear-gradient(90deg,transparent 108px,#F2A3A3 108px,#F2A3A3 112px,transparent 112px),repeating-linear-gradient(180deg,transparent 0,transparent 104px,#BFD3EE 104px,#BFD3EE 107px);background-position:0 40px}
+.ln{position:absolute;left:150px;font-weight:600;font-size:78px;line-height:1;white-space:nowrap;font-family:'Poppins'}
+.ann{font-weight:700;font-size:34px;white-space:nowrap}
+.ring{position:absolute;border-radius:22px;border:6px solid}
+.ghost{border:6px dashed #FF5C7A;border-radius:22px;color:#FF5C7A;font-weight:700}
+.big{font-weight:700;font-size:118px;line-height:1.1;white-space:nowrap}
+.ans{width:380px;border-radius:30px;padding:24px;text-align:center;border:5px solid #3DDC97;background:rgba(61,220,151,.12)}
+.stamp{border:9px solid #EA4B0D;color:#FF7A3D;border-radius:26px;padding:16px 34px;font-weight:700;font-size:92px;line-height:1.02;background:rgba(234,75,13,.12)}
+.card{background:#FFFDF6;color:#1D2340;border-radius:30px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.type{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.12);font-weight:600;font-size:27px;line-height:1.15;color:#C9C2E0}
+.type b{flex:none;width:40px;height:40px;border-radius:50%;background:#6941C6;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
+.type.on{background:#EA4B0D;border-color:#FF9A6B;color:#fff;box-shadow:0 0 40px rgba(234,75,13,.6)}
+.type.on b{background:#fff;color:#EA4B0D}
+#caps{position:absolute;left:80px;top:1320px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.7);z-index:6}
+</style></head><body><div id="stage"><div class="dots"></div><img id="mark" src="mark_white.png"><div id="tag">BMI · CASE 3</div>
+
+<!-- S0 hook -->
+<div class="sc" id="s0">
+ <div class="el h c" data-at="0" data-fx="up" style="left:40px;top:250px;width:1000px;font-size:80px">Solved x² = 5x. Got x = 5.<br><span class="o">One answer vanished.</span></div>
+ <div class="el paper" data-at="0" data-fx="pop" style="left:90px;top:520px;width:900px;height:700px">
+  <div class="ln" style="top:78px">x² = 5x</div>
+  <div class="ln" style="top:250px">x = 5</div>
+  <div class="ln" style="top:250px;left:560px;color:#1F9E68">✓</div>
+  <div class="el ghost c" data-at="0" data-fx="fade" style="left:150px;top:400px;width:600px;height:150px;font-size:70px;line-height:138px">x = <span class="y" style="color:#FF5C7A">?</span></div>
+  <div class="el ann" data-at="0" data-fx="fade" style="left:150px;top:575px;color:#C4320A;font-size:32px">← answer 2 is missing</div>
+ </div>
+</div>
+
+<!-- S1 look at the step -->
+<div class="sc" id="s1">
+ <div class="el chip" data-at="0" data-fx="fade">CLUE · LOOK AT THIS STEP</div>
+ <div class="el paper" data-at="0.05" data-fx="left" style="left:90px;top:340px;width:900px;height:640px">
+  <div class="ln" style="top:78px">x² = 5x</div>
+  <div class="ln" style="top:250px;position:absolute">x²÷<span style="color:#C4320A">x</span> = 5x÷<span style="color:#C4320A">x</span></div>
+  <div class="el ring" data-at="w:divided" data-fx="pop" style="left:126px;top:220px;width:650px;height:130px;border-color:#FF5C7A"></div>
+  <div class="ln" style="top:460px">x = 5</div>
+ </div>
+ <div class="el c" data-at="w:divided" data-fx="up" style="left:190px;top:1030px;width:700px;padding:18px;border-radius:22px;background:#FF5C7A;font-weight:700;font-size:44px">÷ x on both sides</div>
+</div>
+
+<!-- S2 x can be 0 -->
+<div class="sc" id="s2">
+ <div class="el big c" data-at="0.05" data-fx="up" style="left:0;top:300px;width:1080px">x <span class="p">can be</span> <span class="y">0</span></div>
+ <div class="el c" data-at="w:cannot" data-fx="pop" style="left:240px;top:500px;width:600px;height:260px;border-radius:30px;border:7px solid #FF5C7A;background:rgba(255,92,122,.12)">
+  <div class="h" style="font-size:110px;margin-top:22px">5 ÷ 0</div><div style="font-weight:700;font-size:40px;color:#FF9AAB">not allowed</div></div>
+ <div class="el ghost c" data-at="w:threw" data-fx="drop" style="left:240px;top:830px;width:600px;padding:20px;font-size:44px;background:rgba(255,92,122,.08)">THROWN AWAY<div style="font-size:96px;color:#fff;line-height:1.1">x = 0</div></div>
+</div>
+
+<!-- S3 move to one side -->
+<div class="sc" id="s3">
+ <div class="el chip" data-at="0" data-fx="fade">THE RIGHT WAY · STEP 1</div>
+ <div class="el big c" data-at="0.05" data-fx="up" style="left:0;top:360px;width:1080px;opacity:.5">x² = 5x</div>
+ <div class="el c" data-at="w:move" data-fx="up" style="left:0;top:540px;width:1080px;font-weight:700;font-size:46px;color:#FFE7A6">↓ move every term to one side</div>
+ <div class="el big c" data-at="w:squared" data-fx="pop" style="left:0;top:660px;width:1080px">x² − 5x = <span class="y">0</span></div>
+</div>
+
+<!-- S4 factorise -->
+<div class="sc" id="s4">
+ <div class="el chip" data-at="0" data-fx="fade">STEP 2 · TAKE OUT x</div>
+ <div class="el big c" data-at="0.05" data-fx="up" style="left:0;top:340px;width:1080px"><span class="o">x</span>(x − 5) = 0</div>
+ <div class="el c" data-at="w:so" data-fx="up" style="left:0;top:540px;width:1080px;font-weight:700;font-size:44px;color:#C8B8FA">one of the two parts must be 0</div>
+ <div class="el ans" data-at="w:0#2" data-fx="pop" style="left:110px;top:650px"><div style="font-weight:700;font-size:28px;letter-spacing:.16em;color:#9FF0D0">ANSWER 1</div><div class="h" style="font-size:110px">x = 0</div></div>
+ <div class="el ans" data-at="w:or" data-fx="pop" style="left:590px;top:650px"><div style="font-weight:700;font-size:28px;letter-spacing:.16em;color:#9FF0D0">ANSWER 2</div><div class="h" style="font-size:110px">x = 5</div></div>
+</div>
+
+<!-- S5 check -->
+<div class="sc" id="s5">
+ <div class="el chip" data-at="0" data-fx="fade">CHECK x = 0</div>
+ <div class="el card" data-at="0.05" data-fx="pop" style="left:140px;top:340px;width:800px;padding:40px 50px">
+  <div style="display:flex;justify-content:space-between;font-weight:700;font-size:70px"><span>0²</span><span>= 0</span></div>
+  <div style="display:flex;justify-content:space-between;font-weight:700;font-size:70px;margin-top:14px;position:relative" class="el" data-at="w:and" data-fx="up"><span>5 × 0</span><span>= 0</span></div>
+ </div>
+ <div class="el stamp c" data-at="w:works" data-fx="stamp" style="left:240px;top:720px;width:600px;border-color:#3DDC97;color:#3DDC97;background:rgba(61,220,151,.12)">0 = 0 ✓</div>
+</div>
+
+<!-- S6 verdict -->
+<div class="sc" id="s6">
+ <div class="el chip" data-at="0" data-fx="fade">VERDICT</div>
+ <div class="el" data-at="w:careless" data-fx="fade" style="left:0;top:330px;width:1080px;text-align:center;font-weight:600;font-size:46px;color:#FF8FA3;text-decoration:line-through;text-decoration-thickness:5px">Careless slip?</div>
+ <div class="el stamp c" data-at="w:concept" data-fx="stamp" style="left:190px;top:420px;width:700px">CONCEPT<br>NOT CLEAR</div>
+ <div class="el card" data-at="w:do" data-fx="pop" style="left:100px;top:780px;width:880px;padding:28px 44px">
+  <div style="font-size:28px;letter-spacing:.2em;font-weight:700;color:#6941C6;text-align:center">THE RULE</div>
+  <div style="font-weight:700;font-size:58px;margin-top:10px;color:#C4320A">✕ &nbsp;divide by x</div>
+  <div class="el" data-at="w:factorise" data-fx="up" style="position:relative;font-weight:700;font-size:58px;color:#1F9E68">✓ &nbsp;factorise: x(x − 5)</div></div>
+</div>
+
+<!-- S7 BMI -->
+<div class="sc" id="s7">
+ <svg class="el" data-at="0" data-fx="pop" style="left:400px;top:240px" width="280" height="320" viewBox="0 0 280 320">
+  <defs><linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9B7BEA"/><stop offset="1" stop-color="#4A2F95"/></linearGradient></defs>
+  <path d="M140 8 L268 52 C268 180 220 262 140 312 C60 262 12 180 12 52 Z" fill="url(#sh)" stroke="#FFD66B" stroke-width="8"/>
+  <path d="M140 34 L244 70 C244 176 204 242 140 284 C76 242 36 176 36 70 Z" fill="#24164D"/>
+  <text x="140" y="190" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="84" fill="#fff">BMI</text></svg>
+ <div class="el c" data-at="w:bureau" data-fx="up" style="left:190px;top:590px;width:700px;padding:14px 20px;border-radius:999px;background:#FFD66B;color:#24164D;font-weight:700;font-size:38px">Bureau of Math Investigation</div>
+ <div class="el c" data-at="w:finds" data-fx="up" style="left:40px;top:690px;width:1000px;font-weight:700;font-size:46px">Finds the <span class="o">reason</span> behind every lost mark</div>
+ <div class="el" data-at="w:finds" data-fx="up" style="left:90px;top:800px;width:900px;display:grid;grid-template-columns:1fr 1fr;gap:18px">
+  <div class="type on"><b>1</b>Concept not clear</div><div class="type"><b>2</b>Did not read carefully</div>
+  <div class="type"><b>3</b>Copied a wrong value</div><div class="type"><b>4</b>Calculation mistake</div>
+  <div class="type"><b>5</b>Bad presentation</div><div class="type"><b>6</b>Ran out of time</div></div>
+</div>
+
+<!-- S8 end -->
+<div class="sc" id="s8">
+ <div class="el c" data-at="0" data-fx="up" style="left:110px;top:270px;width:860px;padding:34px;border-radius:30px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.16)">
+  <div style="font-weight:700;font-size:32px">BMI · <span class="y">Bureau of Math Investigation</span></div>
+  <div style="font-size:24px;letter-spacing:.2em;font-weight:600;color:#A99FCC;margin-top:8px">CASE 3 · CLOSED</div>
+  <div class="h" style="font-size:64px;margin-top:8px">The answer that <span class="r">vanished</span></div>
+  <div style="font-weight:700;font-size:56px;margin-top:14px">x = <span class="g">0</span> or x = <span class="g">5</span></div>
+  <div style="font-weight:600;font-size:30px;color:#C8B8FA;margin-top:10px">Mistake type: Concept Not Clear</div></div>
+ <div class="el c" data-at="w:follow" data-fx="pop" style="left:240px;top:800px;width:600px;padding:22px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:38px;box-shadow:0 16px 40px rgba(234,75,13,.45)">+ Follow for the next case</div>
+</div>
+
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
+function at(si,key){const s=TL.scenes[si];if(si===0)return -1;if(!key.startsWith('w:'))return s.t0+parseFloat(key);
+ let [w,n]=key.slice(2).split('#');n=n?parseInt(n):1;let c=0;
+ for(let i=0;i<s.words.length;i++){if(norm(s.words[i])===w){c++;if(c===n)return s.t0+s.w[i];}}return s.t0;}
+window.draw=t=>{
+ TL.scenes.forEach((s,si)=>{const el=document.getElementById('s'+si);
+  const fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===TL.scenes.length-1?1:cl((TL.scenes[si+1].t0-t)/0.25);
+  const o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';
+  el.querySelectorAll('.el').forEach(e=>{const t0=at(si,e.dataset.at),p=cl((t-t0)/0.35),fx=e.dataset.fx;
+   const base=e.classList.contains('chip')?'translateX(-50%) ':'';let tr='';
+   if(fx==='up')tr=`translateY(${(1-eOut(p))*50}px)`;else if(fx==='left')tr=`translateX(${(1-eOut(p))*-80}px)`;
+   else if(fx==='pop')tr=`scale(${0.6+0.4*eBack(p)})`;else if(fx==='drop')tr=`translateY(${(1-eOut(p))*-120}px) rotate(${(1-eOut(p))*-8}deg)`;
+   else if(fx==='stamp')tr=`rotate(-6deg) scale(${1+0.8*(1-eOut(cl((t-t0)/0.25)))})`;
+   e.style.opacity=fx==='stamp'?cl((t-t0)/0.12):p;e.style.transform=base+tr;});});
+ const el=document.getElementById('caps');const W=[],T=[];TL.scenes.forEach(s=>s.words.forEach((w,i)=>{W.push(w);T.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];W.forEach((w,i)=>{cur.push(i);if(/[.,?:]$/.test(w)||cur.length>=4){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=T[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>T[g[g.length-1]]+1.0&&(gi===G.length-1||t<T[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=T[i]-0.05)ci=i;});
+ const fmt=w=>w.replace(/'/g,'’');
+ el.innerHTML=g.map(i=>`<span style="display:inline-block;margin:0 9px;opacity:${t>=T[i]-0.05?1:0};color:${i===ci?'#FFD66B':'#fff'}">${fmt(W[i])}</span>`).join('');};
+</script></body></html>
