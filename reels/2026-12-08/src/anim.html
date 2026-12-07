@@ -1,0 +1,152 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#0B2230}
+*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;
+ background:radial-gradient(ellipse 80% 50% at 50% 28%,#1E5165 0%,#123646 45%,#0B2230 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:72px 72px}
+#mark{position:absolute;left:52px;top:80px;height:100px;z-index:5}
+#tag{position:absolute;right:52px;top:104px;z-index:5;padding:10px 22px;border-radius:12px;background:#FF7A3D;color:#fff;font-weight:700;font-size:26px;letter-spacing:.12em}
+.sc{position:absolute;inset:0;opacity:0}
+.el{position:absolute;opacity:0}
+.c{text-align:center}
+.o{color:#FF7A3D}.r{color:#FF6B6B}.g{color:#4BE0A0}.p{color:#C8B8FA}.y{color:#FFD66B}.cr{color:#FFF4E0}
+.h{font-weight:700;line-height:1.08}
+.chip{left:50%;top:230px;transform:translateX(-50%);padding:10px 28px;border-radius:999px;background:rgba(255,122,61,.14);border:3px solid #FF7A3D;color:#FFD1B8;font-weight:700;font-size:27px;letter-spacing:.14em;white-space:nowrap}
+.blk{position:absolute;height:120px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:40px;color:#123646;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.b1{background:#FFF4E0}.b2{background:#FFD66B}.b3{background:#FF9A6B}.b4{background:#C8B8FA}
+.crack{background:repeating-linear-gradient(135deg,#FFF4E0 0 26px,#FFE1D2 26px 30px);border:5px dashed #FF6B6B;color:#C4320A}
+.card{background:#FFF4E0;color:#123646;border-radius:28px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.row{display:flex;align-items:center;justify-content:space-between;padding:22px 34px;border-bottom:3px solid #F1DFC4;font-weight:700;font-size:42px}
+.row:last-child{border-bottom:none}
+.row span:first-child{font-weight:600;font-size:32px;color:#5B6F78}
+.big{font-weight:700;font-size:150px;line-height:1}
+.paper{background:#FFFDF6;color:#1D2340;border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.45);
+ background-image:repeating-linear-gradient(180deg,transparent 0,transparent 62px,#D5E1F2 62px,#D5E1F2 65px)}
+.mk{position:absolute;font-weight:700;color:#D7263D;font-family:Poppins}
+.bar{position:absolute;left:0;height:90px;border-radius:0 16px 16px 0}
+.lab{position:absolute;font-weight:700;font-size:36px}
+#caps{position:absolute;left:80px;top:1340px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.75);z-index:6}
+</style></head><body><div id="stage"><div class="grid"></div><img id="mark" src="mark_white.png"><div id="tag">WINTER BREAK</div>
+
+<!-- S0 hook: full at frame 0 -->
+<div class="sc" id="s0">
+ <div class="el h c" data-at="0" data-fx="up" style="left:40px;top:240px;width:1000px;font-size:84px">Dubai winter break:<br><span class="o">don't race ahead.</span><br>Fix term 1 first.</div>
+ <!-- staircase -->
+ <div class="el" data-at="0" data-fx="pop" style="left:90px;top:620px;width:900px;height:640px">
+  <div class="blk b1" style="left:0;top:480px;width:300px">Term 1</div>
+  <div class="blk crack" style="left:300px;top:360px;width:300px">missing step</div>
+  <div class="blk b1" style="left:300px;top:480px;width:300px">Term 1</div>
+  <div class="blk b3" style="left:600px;top:240px;width:300px">Term 2</div>
+  <div class="blk b1" style="left:600px;top:360px;width:300px">Term 1</div>
+  <div class="blk b1" style="left:600px;top:480px;width:300px">Term 1</div>
+  <svg style="position:absolute;left:60px;top:40px" width="760" height="320" viewBox="0 0 760 320"><path d="M20 300 C 220 40, 520 0, 720 160" fill="none" stroke="#FF6B6B" stroke-width="10" stroke-dasharray="26 18"/><path d="M690 120 L736 172 L670 182 Z" fill="#FF6B6B"/></svg>
+  <div class="c" style="position:absolute;left:250px;top:0;width:420px;font-weight:700;font-size:34px;color:#FF9AAB">jumping over the gap?</div>
+ </div>
+</div>
+
+<!-- S1 dates -->
+<div class="sc" id="s1">
+ <div class="el chip" data-at="0" data-fx="fade">DUBAI SCHOOLS · 2026–27</div>
+ <div class="el card" data-at="0.05" data-fx="pop" style="left:110px;top:340px;width:860px">
+  <div class="row"><span>Last school day</span><b>Fri 11 Dec</b></div>
+  <div class="row"><span>Winter break</span><b>14 Dec – 3 Jan</b></div>
+  <div class="row el" data-at="w:fourth" data-fx="up" style="position:relative"><span>Term 2 starts</span><b style="color:#EA4B0D">Mon 4 Jan</b></div>
+ </div>
+ <div class="el c" data-at="w:3" data-fx="pop" style="left:0;top:780px;width:1080px"><div class="big y">3 weeks</div><div style="font-weight:600;font-size:34px;color:#C9DCE3;margin-top:14px">most September-start schools</div></div>
+</div>
+
+<!-- S2 built in steps -->
+<div class="sc" id="s2">
+ <div class="el chip" data-at="0" data-fx="fade">MATHS IS BUILT IN STEPS</div>
+ <div class="el blk b1" data-at="w:built" data-fx="up" style="left:190px;top:1080px;width:700px">Numbers</div>
+ <div class="el blk b2" data-at="w:built" data-fx="up" style="left:230px;top:950px;width:620px;transition:none">Fractions</div>
+ <div class="el blk b3" data-at="w:each" data-fx="drop" style="left:270px;top:820px;width:540px">Equations</div>
+ <div class="el blk b4" data-at="w:old" data-fx="drop" style="left:310px;top:690px;width:460px">Term 2 topic</div>
+ <div class="el c" data-at="0.05" data-fx="up" style="left:60px;top:340px;width:960px;font-weight:700;font-size:62px;line-height:1.15">Each new topic stands<br>on the <span class="o">old ones</span></div>
+</div>
+
+<!-- S3 example fractions -->
+<div class="sc" id="s3">
+ <div class="el chip" data-at="0" data-fx="fade">EXAMPLE</div>
+ <div class="el card c" data-at="0.05" data-fx="pop" style="left:110px;top:340px;width:860px;padding:30px">
+  <div style="font-weight:600;font-size:30px;letter-spacing:.14em;color:#5B6F78">TERM 1 · FRACTIONS</div>
+  <div class="h" style="font-size:86px;margin-top:6px">½ + ⅓ = <span style="color:#EA4B0D">?</span></div></div>
+ <div class="el c" data-at="w:find" data-fx="up" style="left:0;top:640px;width:1080px;font-weight:700;font-size:56px;color:#FFD66B">↓ needed for</div>
+ <div class="el card c" data-at="w:equations" data-fx="pop" style="left:110px;top:740px;width:860px;padding:30px;background:#E9E2FF">
+  <div style="font-weight:600;font-size:30px;letter-spacing:.14em;color:#5B4A99">LATER · EQUATIONS</div>
+  <div class="h" style="font-size:86px;margin-top:6px">x/2 + x/3 = 5</div></div>
+ <div class="el c" data-at="w:hard" data-fx="pop" style="left:290px;top:1080px;width:500px;padding:16px;border-radius:999px;background:#FF6B6B;font-weight:700;font-size:44px">gap = hard</div>
+</div>
+
+<!-- S4 get the tests -->
+<div class="sc" id="s4">
+ <div class="el chip" data-at="0" data-fx="fade">STEP 1 · TERM 1 TESTS</div>
+ <div class="el paper" data-at="w:get" data-fx="left" style="left:140px;top:350px;width:640px;height:700px;transform:rotate(-4deg)"></div>
+ <div class="el paper" data-at="w:get" data-fx="left" style="left:260px;top:330px;width:680px;height:740px">
+  <div style="position:absolute;left:40px;top:28px;font-weight:700;font-size:40px">Maths test · Term 1</div>
+  <div style="position:absolute;left:40px;top:120px;font-size:34px;line-height:65px;color:#33405C">Q1 ............................<br>Q2 ............................<br>Q3 ............................<br>Q4 ............................<br>Q5 ............................<br>Q6 ............................<br>Q7 ............................<br>Q8 ............................</div>
+  <div class="mk el" data-at="w:every" data-fx="pop" style="left:520px;top:178px;font-size:52px">−2</div>
+  <div class="mk el" data-at="w:mark" data-fx="pop" style="left:520px;top:308px;font-size:52px">−3</div>
+  <div class="mk el" data-at="w:lost" data-fx="pop" style="left:520px;top:503px;font-size:52px">−1</div>
+ </div>
+ <div class="el c" data-at="w:every" data-fx="up" style="left:0;top:1110px;width:1080px;font-weight:700;font-size:50px">Find <span class="y">every</span> lost mark</div>
+</div>
+
+<!-- S5 pick one topic -->
+<div class="sc" id="s5">
+ <div class="el chip" data-at="0" data-fx="fade">STEP 2 · ASK WHY</div>
+ <div class="el c" data-at="0.05" data-fx="up" style="left:0;top:330px;width:1080px;font-weight:700;font-size:52px">Lost marks by topic <span style="font-weight:600;font-size:34px;color:#9FBCC8">(example)</span></div>
+ <div class="el" data-at="w:pick" data-fx="left" style="left:110px;top:460px;width:860px;height:560px">
+  <div class="lab" style="left:0;top:20px">Fractions</div><div class="bar" style="top:70px;width:810px;background:#FF7A3D"></div><div class="lab" style="left:750px;top:90px;color:#fff">9</div>
+  <div class="lab" style="left:0;top:200px">Geometry</div><div class="bar" style="top:250px;width:360px;background:#5E8796"></div><div class="lab" style="left:300px;top:270px">4</div>
+  <div class="lab" style="left:0;top:380px">Decimals</div><div class="bar" style="top:430px;width:270px;background:#5E8796"></div><div class="lab" style="left:210px;top:450px">3</div>
+ </div>
+ <div class="el c" data-at="w:most" data-fx="pop" style="left:190px;top:1080px;width:700px;padding:18px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:44px">Fix this one first</div>
+</div>
+
+<!-- S6 break plan -->
+<div class="sc" id="s6">
+ <div class="el chip" data-at="0" data-fx="fade">STEP 3 · THE BREAK</div>
+ <div class="el c" data-at="0.05" data-fx="up" style="left:0;top:330px;width:1080px;font-weight:700;font-size:56px">Short practice, <span class="y">every day</span></div>
+ <div class="el" data-at="w:fix" data-fx="pop" style="left:90px;top:470px;width:900px;height:420px">
+  <div style="position:absolute;left:0;top:0;width:900px;display:flex;justify-content:space-between;font-weight:600;font-size:30px;color:#9FBCC8"><span>14 Dec</span><span>3 Jan</span></div>
+  <div style="position:absolute;left:0;top:56px;width:690px;height:150px;border-radius:22px 0 0 22px;background:#FF7A3D;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:48px">Fix the gap</div>
+  <div class="el" data-at="w:end" data-fx="fade" style="left:700px;top:56px;width:200px;height:150px;border-radius:0 22px 22px 0;background:#C8B8FA;color:#24164D;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:30px;line-height:1.1">Look at<br>term 2</div>
+ </div>
+ <div class="el c" data-at="w:only" data-fx="up" style="left:60px;top:760px;width:960px;font-weight:600;font-size:40px;color:#C9DCE3">New topics only near the end</div>
+</div>
+
+<!-- S7 end -->
+<div class="sc" id="s7">
+ <div class="el c" data-at="0" data-fx="up" style="left:90px;top:280px;width:900px;padding:40px;border-radius:30px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.16)">
+  <div class="h" style="font-size:78px">Fix the <span class="o">gap</span> first.</div>
+  <div class="h" style="font-size:78px;margin-top:6px">Then move <span class="g">ahead</span>.</div>
+  <div style="font-weight:600;font-size:32px;color:#C9DCE3;margin-top:22px">Math Quotient · Dubai centre + online</div></div>
+ <div class="el c" data-at="w:follow" data-fx="pop" style="left:180px;top:760px;width:720px;padding:24px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:40px;box-shadow:0 16px 40px rgba(234,75,13,.45)">+ Follow for more maths tips</div>
+</div>
+
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
+function at(si,key){const s=TL.scenes[si];if(si===0)return -1;if(!key.startsWith('w:'))return s.t0+parseFloat(key);
+ let [w,n]=key.slice(2).split('#');n=n?parseInt(n):1;let c=0;
+ for(let i=0;i<s.words.length;i++){if(norm(s.words[i])===w){c++;if(c===n)return s.t0+s.w[i];}}return s.t0;}
+window.draw=t=>{
+ TL.scenes.forEach((s,si)=>{const el=document.getElementById('s'+si);
+  const fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===TL.scenes.length-1?1:cl((TL.scenes[si+1].t0-t)/0.25);
+  const o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';
+  el.querySelectorAll('.el').forEach(e=>{const t0=at(si,e.dataset.at),p=cl((t-t0)/0.35),fx=e.dataset.fx;
+   const base=e.classList.contains('chip')?'translateX(-50%) ':'';let tr='';
+   if(fx==='up')tr=`translateY(${(1-eOut(p))*50}px)`;else if(fx==='left')tr=`translateX(${(1-eOut(p))*-80}px)`;
+   else if(fx==='pop')tr=`scale(${0.6+0.4*eBack(p)})`;else if(fx==='drop')tr=`translateY(${(1-eOut(p))*-160}px)`;
+   e.style.opacity=p;e.style.transform=base+tr;});});
+ const el=document.getElementById('caps');const W=[],T=[];TL.scenes.forEach(s=>s.words.forEach((w,i)=>{W.push(w);T.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];W.forEach((w,i)=>{cur.push(i);if(/[.,?:]$/.test(w)||cur.length>=4){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=T[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>T[g[g.length-1]]+1.0&&(gi===G.length-1||t<T[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=T[i]-0.05)ci=i;});
+ const fmt=w=>w.replace(/'/g,'’');
+ el.innerHTML=g.map(i=>`<span style="display:inline-block;margin:0 9px;opacity:${t>=T[i]-0.05?1:0};color:${i===ci?'#FFD66B':'#fff'}">${fmt(W[i])}</span>`).join('');};
+</script></body></html>

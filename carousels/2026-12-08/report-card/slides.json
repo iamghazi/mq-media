@@ -1,0 +1,56 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "DUBAI PARENTS · REPORT CARD",
+"title": "Same <o>75%</o>.\nTwo different problems.",
+"sub": "What the % does not tell you, and what to ask."
+},
+{
+"type": "text",
+"title": "Two children. Same test. Same <o>75%</o>.",
+"text": "Both lost 25 marks out of 100.\n\n<b>Child A:</b> all 25 on one topic, fractions.\n<g>Needs:</g> that topic taught again.\n\n<b>Child B:</b> 25 marks all over the paper. Misread questions, small slips, last page not finished.\n<g>Needs:</g> reading, checking and timing habits.\n\n<p>Same score. Different help.</p>"
+},
+{
+"type": "list",
+"title": "What the <o>%</o> does not show",
+"items": [
+"Which topics are strong and which are weak",
+"Why the marks were lost",
+"If your child finished the paper",
+"Which right answers were lucky guesses",
+"What changed since the last test"
+]
+},
+{
+"type": "step",
+"n": "1",
+"title": "Ask to see the <o>marked papers</o>",
+"text": "The report card is a summary. The marked papers show the detail.\nAsk the teacher if you can see them, or take photos at the parent meeting."
+},
+{
+"type": "step",
+"n": "2",
+"title": "Ask the teacher <o>3 questions</o>",
+"text": "1. Which topic lost the most marks?\n2. Did my child finish the paper?\n3. What should we practise at home?"
+},
+{
+"type": "step",
+"n": "3",
+"title": "Look at the <o>topic</o>, not only the number",
+"text": "A drop from 85% to 75% can come from one new, hard topic.\nFind that topic first. Do not decide your child is \"weak at maths\" from one number."
+},
+{
+"type": "text",
+"title": "Want the <o>full picture</o>?",
+"text": "Our Free Maths Assessment (BMI = Bureau of Math Investigation) finds your child's real level and the reason behind each mistake.\nOne-on-one, at our Dubai centre or online."
+},
+{
+"type": "cta",
+"title": "Save this for <o>report card day</o>",
+"text": "Share it with a Dubai parent who looks only at the %.",
+"button": "Save · Share",
+"note": "Math Quotient · Dubai centre + online"
+}
+]
+}
