@@ -6,6 +6,6 @@
   Name files `<source>-<photographer>-<what>.jpg`, e.g. `unsplash-jane-doe-homework-table.jpg`.
   Never present a stock child as an MQ student. Add `"credit": "Photo: Jane Doe / Unsplash"` on the slide.
 
-Upload: GitHub web page > this folder > Add file > Upload files. Any size; the carousel tool crops to 1080 x 1350.
+Getting photos in: list them in `urls.txt` in the folder (see toolkit README, fetch-images), or upload: GitHub web page > this folder > Add file > Upload files. Any size; the carousel tool crops to 1080 x 1350.
 In slides.json: `{"type":"photo","img":"../../../photos/stock/<file>.jpg","title":"...","sub":"...","credit":"..."}`
 (`img` is relative to the slides.json file), or add `"img"` to a cover slide.

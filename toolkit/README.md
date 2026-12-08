@@ -27,7 +27,7 @@ Work in a new folder, for example `/tmp/build/<date>-reel/`. Copy `reel/*` and `
 `node carousel/carousel.js slides.json out/` → `out/01.jpg ...`. It prints `OVERFLOW slide N` if text does not fit and `WORDY slide N` if a slide has too many words. Fix both before review.
 Word limits (kicker and chat labels not counted): cover and photo 14, chat 30, every other slide 25. One idea per slide. Detail goes in the caption, not on the slides.
 Slide types: `cover` (kicker, title, sub, img?), `one` (title, text: one big line), `chat` (title, lines[{who:"kid"|"parent", text}], text, kidLabel?, parentLabel?), `photo` (img, title, sub, credit, pos?), `list` (title, items[] — max 5 items, max 5 words each), `step` (n, title, text), `quiz` (title, q, opts[], note), `big` (title, value, text), `text` (title, text), `cta` (title, text, button, note). Inline: `<o>orange</o> <p>purple</p> <g>green</g> <r>red</r> <b>bold</b>`, `\n` = new line.
-Any slide with `img` gets the photo look (image path relative to slides.json). Photos come from `photos/mq/` (real, use first) or `photos/stock/` (see `photos/README.md`). At most 2 photo slides per carousel; no photo is better than a wrong one.
+Any slide with `img` gets the photo look (image path relative to slides.json). Photos come from `photos/mq/gbp/` (268 real MQ photos; pick from `photos/mq/gbp/INDEX.md` and look at the photo first) or `photos/stock/` (see `photos/README.md`). At most 2 photo slides per carousel; no photo is better than a wrong one.
 Example: `examples/carousel-chat-homework.json`.
 Slide 1 = the hook in the parent's own words. Slide 2 must be strong (Instagram may show slide 2 to people who skipped slide 1). Last slide = save/share ask.
 
@@ -44,3 +44,8 @@ Commit files to this repo: `reels/<YYYY-MM-DD>/<name>.mp4`, `carousels/<YYYY-MM-
 - Instagram carousel: metadata `{"instagram":{"type":"post","shouldShareToFeed":true}}`, one image asset per slide (in order), each with alt text.
 - GBP card: metadata `{"google":{"type":"whats_new","detailsWhatsNew":{"button":"learn_more","link":"<Instagram reel URL>"}}}`, one image, text without phone numbers or hashtags. Post it only after the Reel is live (it needs the Reel's link).
 - YouTube Short: metadata `{"youtube":{"type":"short","title":"<title> #Shorts","categoryId":"27","privacy":"public","madeForKids":false,"notifySubscribers":true,"isAiGenerated":true}}`. YouTube fails a 3rd upload inside any 24 hours: keep Shorts about 24 h apart (13:30 daily).
+
+## Getting images the workspace cannot download (Google, Unsplash, Pexels)
+The workspace network blocks those image hosts; GitHub does not. Write `photos/<folder>/urls.txt` (one line per image: `<name>.jpg <https url>`), commit and push.
+The `fetch-images` GitHub workflow downloads every listed image that is missing and commits it (about 1 minute for a few images). Then `gh run watch` the run and `git pull`.
+Stock: find photos on unsplash.com or pexels.com (WebSearch/WebFetch or the Unsplash connector), use the image URL, credit the photographer on the slide. Not Unsplash+ (paid) photos.
