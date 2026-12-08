@@ -1,10 +1,80 @@
-{"slides":[
-{"type":"cover","kicker":"DUBAI PARENTS · HOMEWORK","title":"“I don't get it!”\nat <o>7 pm</o>.\nNow what?","sub":"Say these 4 lines instead."},
-{"type":"chat","title":"What most of us say","lines":[{"who":"kid","text":"I don't get it. I'm bad at maths!"},{"who":"parent","text":"It's easy! Here, I'll do it."}],"text":"Kind. But it teaches: <r>wait, and a parent does it</r>."},
-{"type":"chat","title":"<o>1.</o> Start from what they know","lines":[{"who":"parent","text":"Show me the part you <b>do</b> get."}]},
-{"type":"chat","title":"<o>2.</o> Slow the reading down","lines":[{"who":"parent","text":"Read the question to me. Slowly."}],"text":"Many “I don't get it” moments are reading problems."},
-{"type":"chat","title":"<o>3.</o> Go back to class","lines":[{"who":"parent","text":"What did your teacher do first?"}]},
-{"type":"chat","title":"<o>4.</o> They try, you check","lines":[{"who":"parent","text":"Try one. Then we check it together."}]},
-{"type":"one","title":"Tonight's <g>win</g> is not the right answer.","text":"It's: <b>“I tried, and I can say why.”</b>"},
-{"type":"cta","title":"Save this for the next <o>7 pm meltdown</o>","text":"Share it with a parent who has been there.","button":"Save · Share"}
-]}
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "DUBAI PARENTS · HOMEWORK",
+   "title": "“I don't get it!”\nat <o>7 pm</o>.\nNow what?",
+   "sub": "Say these 4 lines instead.",
+   "img": "../../../photos/stock/unsplash-alexey-demidov-head-on-book.jpg",
+   "pos": "center 30%",
+   "credit": "Photo: Alexey Demidov / Unsplash"
+  },
+  {
+   "type": "chat",
+   "title": "What most of us say",
+   "lines": [
+    {
+     "who": "kid",
+     "text": "I don't get it. I'm bad at maths!"
+    },
+    {
+     "who": "parent",
+     "text": "It's easy! Here, I'll do it."
+    }
+   ],
+   "text": "Kind. But it teaches: <r>wait, and a parent does it</r>."
+  },
+  {
+   "type": "chat",
+   "title": "<o>1.</o> Start from what they know",
+   "lines": [
+    {
+     "who": "parent",
+     "text": "Show me the part you <b>do</b> get."
+    }
+   ]
+  },
+  {
+   "type": "chat",
+   "title": "<o>2.</o> Slow the reading down",
+   "lines": [
+    {
+     "who": "parent",
+     "text": "Read the question to me. Slowly."
+    }
+   ],
+   "text": "Many “I don't get it” moments are reading problems."
+  },
+  {
+   "type": "chat",
+   "title": "<o>3.</o> Go back to class",
+   "lines": [
+    {
+     "who": "parent",
+     "text": "What did your teacher do first?"
+    }
+   ]
+  },
+  {
+   "type": "chat",
+   "title": "<o>4.</o> They try, you check",
+   "lines": [
+    {
+     "who": "parent",
+     "text": "Try one. Then we check it together."
+    }
+   ]
+  },
+  {
+   "type": "one",
+   "title": "Tonight's <g>win</g> is not the right answer.",
+   "text": "It's: <b>“I tried, and I can say why.”</b>"
+  },
+  {
+   "type": "cta",
+   "title": "Save this for the next <o>7 pm meltdown</o>",
+   "text": "Share it with a parent who has been there.",
+   "button": "Save · Share"
+  }
+ ]
+}
