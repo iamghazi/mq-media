@@ -13,10 +13,11 @@ html,body{margin:0;background:#0B1C24}*{box-sizing:border-box}
 .o{color:#FF7A3D}.p{color:#C8B8FA}.g{color:#3DDC97}.r{color:#FF6B81}
 .kick{display:inline-block;align-self:flex-start;padding:10px 24px;border-radius:999px;border:3px solid rgba(200,184,250,.7);color:#D6C7FB;font-weight:700;font-size:28px;letter-spacing:.14em;margin-bottom:34px}
 .t1{font-weight:700;font-size:96px;line-height:1.05}
-.t2{font-weight:700;font-size:68px;line-height:1.1;margin-bottom:34px}
-.sub{font-weight:500;font-size:38px;line-height:1.35;color:#D8E1E6;margin-top:30px}
+.t2{font-weight:700;font-size:76px;line-height:1.08;margin-bottom:34px}
+.t0{font-weight:700;font-size:88px;line-height:1.08}
+.sub{font-weight:500;font-size:46px;line-height:1.3;color:#D8E1E6;margin-top:30px}
 .items{display:flex;flex-direction:column;gap:22px}
-.it{display:flex;gap:24px;align-items:flex-start;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);border-radius:26px;padding:24px 28px;font-size:36px;line-height:1.3;font-weight:500}
+.it{display:flex;gap:24px;align-items:flex-start;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);border-radius:26px;padding:26px 30px;font-size:44px;line-height:1.25;font-weight:500}
 .it b.n{flex:none;width:58px;height:58px;border-radius:50%;background:#7F56D9;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700}
 .it strong{font-weight:700}
 .stepn{font-weight:700;font-size:200px;line-height:1;color:#FF7A3D}
@@ -27,13 +28,27 @@ html,body{margin:0;background:#0B1C24}*{box-sizing:border-box}
 .big{font-weight:700;font-size:170px;line-height:1;color:#FF7A3D}
 .btn{display:inline-block;align-self:flex-start;margin-top:40px;padding:26px 44px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:40px;box-shadow:0 16px 40px rgba(234,75,13,.45)}
 .note{margin-top:26px;font-size:28px;font-weight:600;color:#9AA9B2}
-</style></head><body><div id="s"><div class="grid"></div><img id="mark" src="../assets/mark_white.png"><div id="count"></div><div id="body"></div>
+
+.chat{display:flex;flex-direction:column;gap:30px}
+.bub{max-width:80%;padding:28px 36px;border-radius:40px;font-size:50px;line-height:1.22;font-weight:600}
+.bub.kid{align-self:flex-start;background:#FAF7F2;color:#112F3B;border-bottom-left-radius:10px}
+.bub.parent{align-self:flex-end;background:#7F56D9;color:#fff;border-bottom-right-radius:10px}
+.who{font-size:26px;font-weight:700;letter-spacing:.12em;color:#9AA9B2;margin-bottom:-18px}
+.who.r{align-self:flex-end}
+#ph{position:absolute;inset:0;background-size:cover;background-position:center;display:none}
+#ph::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,28,36,.55) 0%,rgba(11,28,36,0) 28%,rgba(11,28,36,0) 42%,rgba(11,28,36,.92) 78%,#0B1C24 100%)}
+#s.photo #body{justify-content:flex-end;bottom:150px}
+#s.photo .grid{display:none}
+.credit{position:absolute;right:60px;bottom:100px;font-size:20px;color:rgba(255,255,255,.55);font-weight:500}
+</style></head><body><div id="s"><div id="ph"></div><div class="grid"></div><div class="credit" id="cr"></div><img id="mark" src="../assets/mark_white.png"><div id="count"></div><div id="body"></div>
 <div id="foot"><span>Math Quotient · Dubai · Online</span><span class="sw" id="sw">Swipe →</span></div></div>
 <script>
+// Slide types: cover, list, step, quiz, big, text, cta, one (one big line), chat (kid/parent bubbles), photo (full-bleed image + short title).
 // Inline markup in text: <o>orange</o> <p>purple</p> <g>green</g> <r>red</r> <b>bold</b>
 const fx=s=>(s||'').replace(/<o>/g,'<span class="o">').replace(/<\/o>/g,'</span>').replace(/<p>/g,'<span class="p">').replace(/<\/p>/g,'</span>').replace(/<g>/g,'<span class="g">').replace(/<\/g>/g,'</span>').replace(/<r>/g,'<span class="r">').replace(/<\/r>/g,'</span>').replace(/<b>/g,'<strong>').replace(/<\/b>/g,'</strong>').replace(/\n/g,'<br>');
 window.render=(sl,i,n)=>{const B=document.getElementById('body');document.getElementById('count').textContent=`${i+1} / ${n}`;
  document.getElementById('sw').style.visibility=i<n-1?'visible':'hidden';let h='';
+ const S=document.getElementById('s'),P=document.getElementById('ph');S.classList.toggle('photo',!!sl.img);P.style.display=sl.img?'block':'none';P.style.backgroundImage=sl.img?`url('${sl.img}')`:'';P.style.backgroundPosition=sl.pos||'center';document.getElementById('cr').textContent=sl.credit||'';
  if(sl.kicker)h+=`<div class="kick">${fx(sl.kicker)}</div>`;
  if(sl.type==='cover'){h+=`<div class="t1">${fx(sl.title)}</div>`+(sl.sub?`<div class="sub">${fx(sl.sub)}</div>`:'');}
  else if(sl.type==='list'){h+=`<div class="t2">${fx(sl.title)}</div><div class="items">`+sl.items.map((x,k)=>`<div class="it">${sl.numbered===false?'':`<b class="n">${k+1}</b>`}<div>${fx(x)}</div></div>`).join('')+'</div>';}
@@ -42,5 +57,8 @@ window.render=(sl,i,n)=>{const B=document.getElementById('body');document.getEle
  else if(sl.type==='big'){h+=(sl.title?`<div class="t2">${fx(sl.title)}</div>`:'')+`<div class="big">${fx(sl.value)}</div>`+(sl.text?`<div class="sub">${fx(sl.text)}</div>`:'');}
  else if(sl.type==='text'){h+=`<div class="t2">${fx(sl.title)}</div><div class="sub" style="margin-top:0">${fx(sl.text)}</div>`;}
  else if(sl.type==='cta'){h+=`<div class="t2">${fx(sl.title)}</div>`+(sl.text?`<div class="sub" style="margin-top:0">${fx(sl.text)}</div>`:'')+(sl.button?`<div class="btn">${fx(sl.button)}</div>`:'')+(sl.note?`<div class="note">${fx(sl.note)}</div>`:'');}
+ else if(sl.type==='one'){h+=`<div class="t0">${fx(sl.title)}</div>`+(sl.text?`<div class="sub">${fx(sl.text)}</div>`:'');}
+ else if(sl.type==='chat'){h+=(sl.title?`<div class="t2" style="font-size:60px">${fx(sl.title)}</div>`:'')+`<div class="chat">`+sl.lines.map(l=>`<div class="who${l.who==='parent'?' r':''}">${l.who==='parent'?(sl.parentLabel||'YOU'):(sl.kidLabel||'YOUR CHILD')}</div><div class="bub ${l.who}">${fx(l.text)}</div>`).join('')+`</div>`+(sl.text?`<div class="sub">${fx(sl.text)}</div>`:'');}
+ else if(sl.type==='photo'){h+=`<div class="t1" style="font-size:92px">${fx(sl.title)}</div>`+(sl.sub?`<div class="sub">${fx(sl.sub)}</div>`:'');}
  B.innerHTML=h;};
 </script></body></html>
