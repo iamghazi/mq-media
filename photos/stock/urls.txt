@@ -1,0 +1,3 @@
+# Unsplash photos (free licence). Name: unsplash-<photographer>-<what>.jpg. URL from the connector's download_asset, with &w=2000.
+# Credit on the slide: "Photo: <Name> / Unsplash".
+unsplash-alexey-demidov-head-on-book.jpg https://images.unsplash.com/photo-1649234576428-8b741da5d5c8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
