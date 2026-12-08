@@ -1,3 +1,5 @@
 # Unsplash photos (free licence). Name: unsplash-<photographer>-<what>.jpg. URL from the connector's download_asset, with &w=2000.
 # Credit on the slide: "Photo: <Name> / Unsplash".
 unsplash-alexey-demidov-head-on-book.jpg https://images.unsplash.com/photo-1649234576428-8b741da5d5c8?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+unsplash-riyas-mohammed-burj-khalifa.jpg https://images.unsplash.com/photo-1635857161777-2383f2e4a82d?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+unsplash-damian-kamp-burj-khalifa-palms.jpg https://images.unsplash.com/photo-1772175125684-4b42083464fa?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
