@@ -23,10 +23,13 @@ Work in a new folder, for example `/tmp/build/<date>-reel/`. Copy `reel/*` and `
    `ffmpeg -i work/mix_raw.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null -` then the second pass with the measured values, `-ar 44100 work/mix.wav`.
 8. Join: concat `work/part0..3.mp4` with `-c copy`, add `work/mix.wav` as AAC 128k, `-movflags +faststart`. Check frame 0 and 3 mid frames of the final file.
 
-## Build a carousel (1080 x 1350, 5–8 slides)
-`node carousel/carousel.js slides.json out/` → `out/01.jpg ...`. It prints `OVERFLOW slide N` if text does not fit (shorten it).
-Slide types: `cover` (kicker, title, sub), `list` (title, items[]), `step` (n, title, text), `quiz` (title, q, opts[], note), `big` (title, value, text), `text` (title, text), `cta` (title, text, button, note). Inline: `<o>orange</o> <p>purple</p> <g>green</g> <r>red</r> <b>bold</b>`, `\n` = new line.
-Slide 1 = the hook. Slide 2 must be strong (Instagram may show slide 2 to people who skipped slide 1). Last slide = save/share ask.
+## Build a carousel (1080 x 1350, 6–8 slides) — v2, 8 Dec: less text
+`node carousel/carousel.js slides.json out/` → `out/01.jpg ...`. It prints `OVERFLOW slide N` if text does not fit and `WORDY slide N` if a slide has too many words. Fix both before review.
+Word limits (kicker and chat labels not counted): cover and photo 14, chat 30, every other slide 25. One idea per slide. Detail goes in the caption, not on the slides.
+Slide types: `cover` (kicker, title, sub, img?), `one` (title, text: one big line), `chat` (title, lines[{who:"kid"|"parent", text}], text, kidLabel?, parentLabel?), `photo` (img, title, sub, credit, pos?), `list` (title, items[] — max 5 items, max 5 words each), `step` (n, title, text), `quiz` (title, q, opts[], note), `big` (title, value, text), `text` (title, text), `cta` (title, text, button, note). Inline: `<o>orange</o> <p>purple</p> <g>green</g> <r>red</r> <b>bold</b>`, `\n` = new line.
+Any slide with `img` gets the photo look (image path relative to slides.json). Photos come from `photos/mq/` (real, use first) or `photos/stock/` (see `photos/README.md`). At most 2 photo slides per carousel; no photo is better than a wrong one.
+Example: `examples/carousel-chat-homework.json`.
+Slide 1 = the hook in the parent's own words. Slide 2 must be strong (Instagram may show slide 2 to people who skipped slide 1). Last slide = save/share ask.
 
 ## GBP card (1200 x 900)
 `gbp/card.html` + `gbp/card.js`: put a crop of the Reel's hook frame as `card_photo.jpg` (crop 40,180,1040,1430 of a 1080 x 1920 frame), change the kicker, headline and sub line, set the output name in card.js.
