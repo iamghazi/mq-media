@@ -1,0 +1,47 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "A DUBAI PARENT · GOOGLE REVIEW",
+   "title": "“Now maths is his <o>favorite</o> subject.”",
+   "sub": "Real words from parents. Swipe →"
+  },
+  {
+   "type": "text",
+   "title": "“Before joining this institute my son had least interest in the maths … Now maths is his <o>favorite subject</o>.”",
+   "text": "<p>Parent, Google review</p>"
+  },
+  {
+   "type": "text",
+   "title": "“As a parent, I’ve seen such a <o>positive change</o> in my daughter’s confidence and understanding of maths.”",
+   "text": "<p>Parent, Google review</p>"
+  },
+  {
+   "type": "text",
+   "title": "“As a parent, I was genuinely worried about his progress in Math … From an average score of 4/8, [he] has now touched <o>7/8</o>”",
+   "text": "<p>Parent, Google review</p>"
+  },
+  {
+   "type": "text",
+   "title": "“they try to make <o>complicated math easy</o> for my child in every possible way.”",
+   "text": "<p>Parent, Google review</p>"
+  },
+  {
+   "type": "list",
+   "title": "How we <o>work</o>",
+   "items": [
+    "Every session is one-on-one",
+    "At our Dubai centre or online",
+    "Each student has their own WhatsApp group",
+    "It starts with a Free Maths Assessment (BMI = Bureau of Math Investigation)"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Read all our reviews on <o>Google</o>",
+   "text": "Search “Math Quotient Training Institute” on Google Maps.\nSave this, and share it with a Dubai parent.",
+   "button": "Save · Share",
+   "note": "Math Quotient · Dubai centre + online"
+  }
+ ]
+}
