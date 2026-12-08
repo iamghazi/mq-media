@@ -21,16 +21,21 @@ svg{overflow:visible}
 <div id="ground"></div>
 <img id="mark" src="mark_white.png">
 
-<!-- S0 hook: everything visible at frame 0 -->
+<!-- S0 hook: real photo, everything visible at frame 0 -->
 <div class="sc" id="s0">
- <div class="abs chip">DUBAI · BURJ KHALIFA</div>
- <div class="abs h c" style="left:0;top:320px;width:1080px;font-size:190px;color:#FF9A5C;letter-spacing:-.02em">828 m.</div>
- <div class="abs h c" style="left:60px;top:530px;width:960px;font-size:70px">How tall is the<br>Burj Khalifa, <span class="y">really?</span></div>
- <svg class="abs" id="t0" style="left:470px;top:740px" width="140" height="545"></svg>
- <div class="abs" style="left:640px;top:740px;width:6px;height:545px;background:#FFD66B;border-radius:3px"></div>
- <div class="abs" style="left:628px;top:740px;width:30px;height:6px;background:#FFD66B"></div>
- <div class="abs" style="left:628px;top:1279px;width:30px;height:6px;background:#FFD66B"></div>
- <div class="abs lbl y" style="left:670px;top:985px;font-size:44px">828 m</div>
+ <div class="abs" id="ph0" style="left:0;top:0;width:1080px;height:1920px;transform-origin:540px 900px">
+  <div class="abs" style="left:-82px;top:0;width:1245px;height:1920px;background:url(burj.jpg) center/cover"></div>
+  <div class="abs" style="left:770px;top:64px;width:6px;height:1640px;background:#FFD66B;border-radius:3px;box-shadow:0 0 12px rgba(0,0,0,.5)"></div>
+  <div class="abs" style="left:756px;top:62px;width:34px;height:6px;background:#FFD66B"></div>
+  <div class="abs" style="left:756px;top:1700px;width:34px;height:6px;background:#FFD66B"></div>
+  <div class="abs lbl" style="left:800px;top:1000px;font-size:48px;color:#FFD66B;text-shadow:0 3px 14px rgba(0,0,0,.9)">828 m</div>
+ </div>
+ <div class="abs" style="left:0;top:0;width:1080px;height:820px;background:linear-gradient(180deg,rgba(18,12,51,.85) 0%,rgba(18,12,51,.55) 60%,rgba(18,12,51,0) 100%)"></div>
+ <div class="abs" style="left:0;top:1250px;width:1080px;height:670px;background:linear-gradient(180deg,rgba(14,10,34,0) 0%,rgba(14,10,34,.75) 45%,rgba(14,10,34,.9) 100%)"></div>
+ <div class="abs chip" style="left:60px;transform:none">DUBAI · BURJ KHALIFA</div>
+ <div class="abs h" style="left:60px;top:300px;font-size:170px;color:#FF9A5C;letter-spacing:-.02em;text-shadow:0 6px 24px rgba(0,0,0,.6)">828 m.</div>
+ <div class="abs h" style="left:60px;top:490px;width:480px;font-size:64px;text-shadow:0 4px 18px rgba(0,0,0,.8)">How tall is the Burj Khalifa, <span class="y">really?</span></div>
+ <div class="abs" style="left:60px;top:1270px;font-size:22px;color:rgba(255,255,255,.7)">Photo: Riyas Mohammed / Unsplash</div>
 </div>
 
 <!-- S1 Eiffel stack -->
@@ -65,25 +70,8 @@ svg{overflow:visible}
   <div style="font-size:34px;font-weight:600;color:#55666E">about 1 minute</div></div>
 </div>
 
-<!-- S4 horizon -->
-<div class="sc" id="s4"><div class="abs chip">HOW FAR CAN YOU SEE?</div>
- <svg class="abs" id="earth" style="left:0;top:300px" width="1080" height="700" viewBox="0 0 1080 700">
-  <defs><linearGradient id="eg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3DDC97"/><stop offset="1" stop-color="#127A52"/></linearGradient></defs>
-  <path d="M-200 700 Q540 170 1280 700 Z" fill="url(#eg)" opacity=".9"/>
-  <path id="sight" d="" stroke="#FFD66B" stroke-width="6" stroke-dasharray="18 12" fill="none"/>
-  <circle id="hz" cx="0" cy="0" r="16" fill="#FFD66B"/>
- </svg>
- <svg class="abs" id="t4" style="left:215px;top:300px" width="80" height="300"></svg>
- <div class="abs lbl" id="deck" style="left:40px;top:250px">555 m deck</div>
- <div class="abs h" id="km" style="left:610px;top:420px;font-size:84px;color:#FFD66B;text-shadow:0 6px 20px rgba(0,0,0,.5)">84 km</div>
- <div class="abs card c" id="frm" style="left:110px;top:900px;width:860px;padding:26px 30px">
-  <div class="h" style="font-size:60px">d ≈ √(2 × R × h)</div>
-  <div style="font-size:34px;font-weight:600;color:#55666E;margin-top:10px">R = 6,371 km (Earth) · h = 0.555 km</div>
-  <div class="h" style="font-size:50px;color:#1F9E68;margin-top:8px">d ≈ 84 km</div></div>
-</div>
-
 <!-- S5 sunset -->
-<div class="sc" id="s5"><div class="abs chip">RAMADAN IN THE SKY</div>
+<div class="sc" id="s4"><div class="abs chip">RAMADAN IN THE SKY</div>
  <div class="abs" id="sun" style="left:110px;top:900px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,#FFE9A8 0%,#FFB44D 55%,#FF7A3D 100%);box-shadow:0 0 90px rgba(255,170,80,.8)"></div>
  <svg class="abs" id="t5" style="left:520px;top:330px" width="200" height="955"></svg>
  <div class="abs" style="left:620px;top:925px;width:60px;height:4px;background:#FFD66B"></div>
@@ -95,16 +83,16 @@ svg{overflow:visible}
 </div>
 
 <!-- S6 your turn -->
-<div class="sc" id="s6"><div class="abs chip">YOUR TURN</div>
+<div class="sc" id="s5"><div class="abs chip">ASK YOUR CHILD TONIGHT</div>
  <div class="abs c" id="plane" style="left:0;top:330px;width:1080px;font-size:150px;line-height:1">✈️</div>
  <div class="abs h c" style="left:0;top:540px;width:1080px;font-size:66px">Plane at <span class="o">10,000 m</span></div>
  <div class="abs card c" style="left:140px;top:670px;width:800px;padding:34px"><div class="h" style="font-size:80px">10,000 ÷ 828 = <span style="color:#C4320A">?</span></div>
-  <div style="font-size:36px;font-weight:600;color:#55666E;margin-top:10px">How many Burj Khalifas?</div></div>
- <div class="abs h c" id="cm" style="left:0;top:960px;width:1080px;font-size:52px;opacity:0">Comment your answer 👇</div>
+  <div style="font-size:36px;font-weight:600;color:#55666E;margin-top:10px">About how many Burj Khalifas? (Grades 5–7)</div></div>
+ <div class="abs h c" id="cm" style="left:0;top:960px;width:1080px;font-size:52px;opacity:0">Comment their answer 👇</div>
 </div>
 
 <!-- S7 end -->
-<div class="sc" id="s7">
+<div class="sc" id="s6">
  <div id="e2" class="abs c" style="left:0;top:420px;width:1080px;opacity:0"><img src="logo_light.png" style="height:190px;filter:brightness(10)"></div>
  <div id="e1" class="abs h c" style="left:0;top:700px;width:1080px;font-size:56px;opacity:0">Maths is all around Dubai.</div>
  <div id="e3" class="abs c" style="left:140px;top:860px;width:800px;padding:26px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:44px;white-space:nowrap;box-shadow:0 16px 40px rgba(234,75,13,.45);opacity:0">+ Follow for more Dubai maths</div></div>
@@ -120,7 +108,7 @@ function up(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;
 const TW=[[60,1000],[60,860],[50,860],[50,720],[41,720],[41,590],[32,590],[32,470],[23,470],[23,370],[14,370],[14,290],[6,290],[4,120],[1,0]];
 function towerPath(W,H){const sx=W/120,sy=H/1000;const R=TW.map(([x,y])=>[(60+x)*sx,y*sy]),L=TW.slice().reverse().map(([x,y])=>[(60-x)*sx,y*sy]);return 'M'+R.concat(L).map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' L')+'Z';}
 function tower(id,W,H,col){$(id).innerHTML=`<defs><linearGradient id="g${id}" x1="0" x2="1"><stop offset="0" stop-color="#E9F1F7"/><stop offset=".5" stop-color="#B8C7D6"/><stop offset="1" stop-color="#7F93A8"/></linearGradient></defs><path d="${towerPath(W,H)}" fill="${col||'url(#g'+id+')'}" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>`;}
-tower('t0',140,545);tower('t1',180,785);tower('t4',80,300);tower('t5',200,955,'#160F33');
+tower('t1',180,785);tower('t5',200,955,'#160F33');
 // lying tower (rotated)
 (()=>{const s=$('t2');s.innerHTML=`<defs><linearGradient id="gl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9F1F7"/><stop offset="1" stop-color="#7F93A8"/></linearGradient></defs><g transform="matrix(0,-1,-1,0,946,120)"><path d="${towerPath(120,946)}" fill="url(#gl)"/></g>`;})();
 // eiffel shapes, 330 m each, same scale as t1 (785 px = 828 m)
@@ -133,6 +121,7 @@ const PW=946/828*105;(()=>{let h='';for(let k=0;k<8;k++)h+=`<div class="abs" id=
 (()=>{let h='',s=7;const r=()=>(s=(s*9301+49297)%233280)/233280;for(let i=0;i<70;i++)h+=`<circle cx="${r()*1080}" cy="${r()*900}" r="${1+r()*2.2}" fill="#fff" opacity="${.25+r()*.5}"/>`;$('stars').innerHTML=h;})();
 window.draw=t=>{window._t=t;const S=TL.scenes;
  S.forEach((s,si)=>{const el=$('s'+si),fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===S.length-1?1:cl((S[si+1].t0-t)/0.25),o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';});
+ $('ph0').style.transform=`scale(${1+0.05*cl(t/Math.max(1,S[1].t0))})`;
  // S1: three eiffels, the third shown half (clip)
  [W(1,'eiffel'),W(1,'need'),W(1,'half')].forEach((a,k)=>{const e=$('ef'+k),p=cl((t-a+0.1)/0.35);e.style.opacity=p;e.style.transform=`translateY(${(1-eOut(p))*-60}px)`;});
  $('ef2').style.clipPath='inset(50% 0 0 0)';
@@ -144,22 +133,15 @@ window.draw=t=>{window._t=t;const S=TL.scenes;
  // S3: lift rises, clock counts to 60
  const s3=S[3],lpr=cl((t-W(3,'lifts'))/(W(3,'minute')-W(3,'lifts')+0.3));$('car').style.top=(1150-800*eOut(lpr))+'px';
  pop('spd',W(3,'10')-0.15);pop('clock',W(3,'level')-0.15);$('secs').textContent=Math.round(60*cl((t-W(3,'level'))/(W(3,'minute')-W(3,'level')+0.2)));
- // S4: line of sight from deck to the horizon point
- const a4=cl((t-W(4,'horizon')+0.2)/0.8);const x0=255,y0=0,x1=255+(760-255)*eOut(a4);const hy=(x)=>{const u=(x+200)/1480;return (1-u)*(1-u)*700+2*(1-u)*u*170+u*u*700;};
- // find curve y at x via param search
- const cy=x=>{let lo=0,hi=1;for(let i=0;i<30;i++){const m=(lo+hi)/2;const X=(1-m)*(1-m)*-200+2*(1-m)*m*540+m*m*1280;if(X<x)lo=m;else hi=m;}const m=lo;return (1-m)*(1-m)*700+2*(1-m)*m*170+m*m*700;};
- const yd=cy(255)-300+40,yh=cy(760);$('t4').style.top=(300+cy(255)-300+6)+'px';$('deck').style.top=(300+cy(255)-300+40-50)+'px';
- $('sight').setAttribute('d',`M${x0} ${yd} L${x1} ${yd+(yh-yd)*(x1-x0)/(760-x0)}`);$('hz').setAttribute('cx',760);$('hz').setAttribute('cy',yh);$('hz').style.opacity=a4>0.95?1:0;
- pop('km',W(4,'84')-0.1);up('frm',W(4,'horizon')+0.3);
  // S5: sun sinks; floor tags
- const sp=cl((t-S[5].t0)/S[5].dur);$('sun').style.top=(740+210*sp)+'px';
- pop('f80',W(5,'80th')-0.1);pop('f150',W(5,'150th')-0.1);up('f0',W(5,'ramadan'));
+ const sp=cl((t-S[4].t0)/S[4].dur);$('sun').style.top=(740+210*sp)+'px';
+ pop('f80',W(4,'80th')-0.1);pop('f150',W(4,'150th')-0.1);up('f0',W(4,'ramadan'));
  // S6
- $('plane').style.transform=`translateX(${Math.sin(t*1.3)*30}px)`;up('cm',W(6,'comment')-0.1);
+ $('plane').style.transform=`translateX(${Math.sin(t*1.3)*30}px)`;up('cm',W(5,'comment')-0.1);
  // S7
- pop('e2',S[7].t0+0.05);up('e1',S[7].t0+0.25);up('e3',W(7,'follow'));
+ pop('e2',S[6].t0+0.05);up('e1',S[6].t0+0.25);up('e3',W(6,'follow'));
  // captions
- const el=$('caps');if(t>=S[7].t0-0.05){el.innerHTML='';return;}
+ const el=$('caps');if(t>=S[6].t0-0.05){el.innerHTML='';return;}
  const Wd=[],Tm=[];S.forEach(s=>s.words.forEach((w,i)=>{Wd.push(w);Tm.push(s.t0+s.w[i]);}));
  const G=[];let cur=[];Wd.forEach((w,i)=>{cur.push(i);if(/[.,?:!]$/.test(w)||(cur.length>=4&&!(/[.,?:!]$/.test(Wd[i+1]||'')&&cur.length<6))){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
  let gi=-1;G.forEach((g,i)=>{if(t>=Tm[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}

@@ -1,47 +1,10 @@
-{
- "slides": [
-  {
-   "type": "cover",
-   "kicker": "A DUBAI PARENT · GOOGLE REVIEW",
-   "title": "“Now maths is his <o>favorite</o> subject.”",
-   "sub": "Real words from parents. Swipe →"
-  },
-  {
-   "type": "text",
-   "title": "“Before joining this institute my son had least interest in the maths … Now maths is his <o>favorite subject</o>.”",
-   "text": "<p>Parent, Google review</p>"
-  },
-  {
-   "type": "text",
-   "title": "“As a parent, I’ve seen such a <o>positive change</o> in my daughter’s confidence and understanding of maths.”",
-   "text": "<p>Parent, Google review</p>"
-  },
-  {
-   "type": "text",
-   "title": "“As a parent, I was genuinely worried about his progress in Math … From an average score of 4/8, [he] has now touched <o>7/8</o>”",
-   "text": "<p>Parent, Google review</p>"
-  },
-  {
-   "type": "text",
-   "title": "“they try to make <o>complicated math easy</o> for my child in every possible way.”",
-   "text": "<p>Parent, Google review</p>"
-  },
-  {
-   "type": "list",
-   "title": "How we <o>work</o>",
-   "items": [
-    "Every session is one-on-one",
-    "At our Dubai centre or online",
-    "Each student has their own WhatsApp group",
-    "It starts with a Free Maths Assessment (BMI = Bureau of Math Investigation)"
-   ]
-  },
-  {
-   "type": "cta",
-   "title": "Read all our reviews on <o>Google</o>",
-   "text": "Search “Math Quotient Training Institute” on Google Maps.\nSave this, and share it with a Dubai parent.",
-   "button": "Save · Share",
-   "note": "Math Quotient · Dubai centre + online"
-  }
- ]
-}
+{"slides":[
+{"type":"cover","kicker":"REAL GOOGLE REVIEWS · DUBAI PARENTS","title":"From <r>4/8</r> to <g>7/8</g>.","sub":"What changed, in parents' own words.","img":"cover-photo.jpg","pos":"center 40%"},
+{"type":"text","title":"<r>Before</r>","text":"“As a parent, I was genuinely worried about his progress in Math …”\n\n<g>After</g>\n“From an average score of 4/8, [he] has now touched <g>7/8</g>”"},
+{"type":"text","title":"<r>Before</r>","text":"“my son had least interest in the maths …”\n\n<g>After</g>\n“Now maths is his <g>favorite subject</g>.”"},
+{"type":"one","title":"“such a <g>positive change</g> in my daughter’s confidence”","text":"A Dubai parent, Google review"},
+{"type":"photo","title":"<o>How?</o>","sub":"“they try to make complicated math easy for my child in every possible way.”","img":"../../../photos/mq/gbp/gbp-006.jpg","pos":"center 30%"},
+{"type":"list","title":"How a session <o>works</o>","numbered":false,"items":["One tutor, one child","Dubai centre or online","Same tutor every time","First: Free Maths Assessment"]},
+{"type":"big","title":"Google rating","value":"4.8 ★","text":"from 284 reviews. Search “Math Quotient Training Institute”."},
+{"type":"cta","title":"Save this. Share it with a <o>worried parent</o>.","text":"Free Maths Assessment: one-on-one, Dubai centre or online.","button":"Save · Share"}
+]}

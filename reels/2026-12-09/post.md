@@ -1,6 +1,6 @@
 # Reel, Wed 9 Dec 2026, 13:30 Dubai: Burj Khalifa maths (DRAFT, waits for Ghazi)
 
-File: reels/2026-12-09/mq-burj-khalifa-828.mp4 (54.7 s, 1080x1920, hm_omega 1.1, -14 LUFS). Source: reels/2026-12-09/src/.
+File (v2, 9 Dec): reels/2026-12-09/mq-burj-khalifa-828-v2.mp4 (47.7 s; real Burj Khalifa photo on frame 0, Photo: Riyas Mohammed / Unsplash; horizon scene removed; ends with "Ask your child tonight"). v1: mq-burj-khalifa-828.mp4 (54.7 s, 1080x1920, hm_omega 1.1, -14 LUFS). Source: reels/2026-12-09/src/.
 
 ## Hook (chosen, score 10/10)
 - Frame 0 text: "828 m. How tall is the Burj Khalifa, really?" + tower drawing with an 828 m ruler.
@@ -12,10 +12,11 @@ Dubai's Burj Khalifa is 828 m tall. How tall is that, really? 🏙️
 🔸 The Eiffel Tower is 330 m. 828 ÷ 330 ≈ 2.5, so you need 2 and a half Eiffel Towers.
 🔸 Lay the tower down: 828 ÷ 105 ≈ 7.9. That is almost 8 football pitches.
 🔸 The fast lifts go up at 10 m/s. Level 124 takes about 1 minute.
-🔸 From the level 148 deck (555 m), the horizon is about 84 km away: d ≈ √(2 × 6,371 km × 0.555 km).
 🔸 In Ramadan, people above the 80th floor break their fast 2 minutes later. Above the 150th floor, it is 3 minutes later.
 
-Your turn: a plane flies at 10,000 m. How many Burj Khalifas is that? Ask your child, then comment 👇
+Ask your child tonight (Grades 5–7): a plane flies at 10,000 m. About how many Burj Khalifas is that? Comment their answer 👇
+
+Photo: Riyas Mohammed / Unsplash
 
 Follow for more Dubai maths!
 
@@ -29,10 +30,11 @@ Dubai's Burj Khalifa is 828 m tall. How tall is that, really?
 The Eiffel Tower is 330 m. 828 ÷ 330 ≈ 2.5, so you need 2 and a half Eiffel Towers.
 Lay the tower down: 828 ÷ 105 ≈ 7.9. That is almost 8 football pitches.
 The fast lifts go up at 10 m/s. Level 124 takes about 1 minute.
-From the level 148 deck (555 m), the horizon is about 84 km away: d ≈ √(2 × 6,371 km × 0.555 km).
 In Ramadan, people above the 80th floor break their fast 2 minutes later. Above the 150th floor, it is 3 minutes later.
 
-Your turn: a plane flies at 10,000 m. How many Burj Khalifas is that? Comment your answer.
+Ask your child tonight (Grades 5–7): a plane flies at 10,000 m. About how many Burj Khalifas is that? Comment their answer.
+
+Photo: Riyas Mohammed / Unsplash
 
 Subscribe for more Dubai maths.
 
