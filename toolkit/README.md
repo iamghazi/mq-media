@@ -41,6 +41,7 @@ Commit files to this repo: `reels/<YYYY-MM-DD>/<name>.mp4`, `carousels/<YYYY-MM-
 ## Buffer
 - Org 6add0b165aed43c633b008c3. Channels: Instagram 6adf7e302f1f5ed648db3197, GBP 6aefbbf3e29c69a1719c6310, YouTube 6b04271e8541f09ecb74f8a8. Time zone +04:00.
 - Free plan: 10 scheduled posts per channel. Count before you add.
+- Media (since 9 Dec): upload every file first with `upload_asset` (organizationId + the commit-pinned raw GitHub URL); it returns an asset id. Then attach by id: `{"video":{"id":...,"metadata":{"thumbnailOffset":100}}}` or `{"image":{"id":...,"metadata":{"altText":...}}}`. One upload_asset call per slide. If upload_asset says the connector needs more permissions, stop and tell Ghazi to reconnect Buffer.
 - Instagram Reel: metadata `{"instagram":{"type":"reel","shouldShareToFeed":true,"isAiGenerated":true}}`, video asset with `metadata.thumbnailOffset: 100`.
 - Instagram carousel: metadata `{"instagram":{"type":"post","shouldShareToFeed":true}}`, one image asset per slide (in order), each with alt text.
 - GBP card: metadata `{"google":{"type":"whats_new","detailsWhatsNew":{"button":"learn_more","link":"<Instagram reel URL>"}}}`, one image, text without phone numbers or hashtags. Post it only after the Reel is live (it needs the Reel's link).
