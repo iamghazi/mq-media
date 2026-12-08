@@ -1,0 +1,35 @@
+# Downloads images listed in any photos/**/urls.txt and commits them next to the list.
+# urls.txt format: one image per line: "<file-name.jpg> <https url>". Lines starting with # are skipped.
+# Used because the build workspace cannot reach Google Photos / Unsplash / Pexels; GitHub can.
+name: fetch-images
+on:
+  push:
+    paths: ['photos/**/urls.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download listed images
+        run: |
+          set -u
+          ok=0; bad=0
+          for list in $(find photos -name urls.txt); do
+            dir=$(dirname "$list")
+            while read -r name url; do
+              [ -z "${name:-}" ] && continue
+              case "$name" in \#*) continue;; esac
+              [ -s "$dir/$name" ] && continue
+              if curl -fsSL --retry 3 -m 60 -o "$dir/$name" "$url"; then ok=$((ok+1)); else bad=$((bad+1)); echo "FAILED $dir/$name"; rm -f "$dir/$name"; fi
+            done < "$list"
+          done
+          echo "downloaded=$ok failed=$bad"
+      - name: Commit
+        run: |
+          git config user.name "mq-fetch-images"
+          git config user.email "actions@users.noreply.github.com"
+          git add photos
+          git diff --cached --quiet && echo "nothing new" || (git commit -m "Fetch images listed in photos/**/urls.txt" && git push)
