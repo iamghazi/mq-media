@@ -21,6 +21,11 @@ for line in open(os.path.join(M, 'lexicon-us-en.txt'), encoding='utf-8'):
 CUSTOM = {
     'pythagoras': 'pəθˈæɡəɹəs', "can't": 'kˈænt', 'unsee': 'ʌnsˈi', 'maths': 'mˈæθs', 'bmi': 'bˌiˌɛmˈI', 'existed': 'ɪɡzˈɪstɪd', '3200': 'θˈɜɹɾi tˈu hˈʌndɹəd', '148': 'ɐ hˈʌndɹəd ænd fˈɔɹɾi ˈAt', 'iit': 'ˌIˌIˈti', 'whatsapp': 'wˈʌtsˌæp', 'dirham': 'dˈɪɹhʌm', 'dirhams': 'dˈɪɹhʌmz', 'dsf': 'dˌiˌɛsˈɛf', 'karak': 'kˈʌɹʌk', 
 }
+
+def _lx(ws): return ''.join(LEX[w] for w in ws.split())
+CUSTOM.update({'burj':'bˈʊɹʤ','khalifa':'kəlˈifə','khalifas':'kəlˈifəz','eiffel':'ˈIfəl','kilometres':'kɪlˈɑməɾəɹz',
+ '828':_lx('eight hundred and twenty eight'),'10000':_lx('ten thousand'),'80th':_lx('eightieth'),'150th':_lx('one hundred and fiftieth'),
+ '124':_lx('a hundred and twenty four'),'555':_lx('five hundred and fifty five'),'hatta':'hˈæɾə'})
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
 def n2w(n):

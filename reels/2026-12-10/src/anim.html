@@ -1,0 +1,186 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#0E2A33}*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;
+ background:linear-gradient(180deg,#0B4F5C 0%,#14707A 28%,#E9A96B 62%,#F4C68A 72%,#F4C68A 100%)}
+#sun{position:absolute;left:760px;top:760px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,#FFF4C9 0%,#FFD27A 60%,#FFB04D 100%);box-shadow:0 0 120px rgba(255,200,110,.9)}
+#mtn{position:absolute;left:0;top:930px;z-index:1}
+#ground{position:absolute;left:0;top:1285px;width:1080px;height:635px;background:linear-gradient(180deg,#4A2C1C 0%,#24140D 100%);z-index:2}
+#mark{position:absolute;left:52px;top:80px;height:110px;z-index:9}
+.abs{position:absolute}.c{text-align:center}.o{color:#FF8A4C}.y{color:#FFD66B}.p{color:#D6C7FB}.g{color:#3DDC97}.r{color:#FF5A5A}.h{font-weight:700;line-height:1.08}
+.sc{position:absolute;inset:0;opacity:0;z-index:3}
+.chip{left:50%;top:235px;transform:translateX(-50%);padding:8px 26px;border-radius:999px;background:rgba(8,40,48,.55);border:2px solid rgba(255,255,255,.4);font-weight:700;font-size:28px;letter-spacing:.14em;white-space:nowrap}
+.card{background:#FFFBF4;color:#112F3B;border-radius:30px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.pill{display:inline-block;padding:12px 28px;border-radius:999px;font-weight:700;font-size:44px;white-space:nowrap;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.orn{background:linear-gradient(180deg,#FF7A3D,#EA4B0D)}.pur{background:linear-gradient(180deg,#9E77ED,#6941C6)}.grn{background:linear-gradient(180deg,#3DDC97,#1A9E63)}
+.bub{position:absolute;padding:24px 34px;border-radius:34px;font-weight:700;font-size:50px;box-shadow:0 14px 34px rgba(0,0,0,.3)}
+.sh{text-shadow:0 4px 18px rgba(0,40,50,.75)}
+#caps{position:absolute;left:80px;top:1340px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.7);z-index:8}
+svg{overflow:visible}
+</style></head><body><div id="stage">
+<div id="sun"></div>
+<svg id="mtn" width="1080" height="370" viewBox="0 0 1080 370">
+ <path fill="#B5653F" d="M0 370 V200 L90 120 L170 175 L260 70 L350 150 L430 95 L520 170 L610 60 L700 140 L790 90 L880 165 L960 110 L1080 180 V370Z"/>
+ <path fill="#8A4A2E" d="M0 370 V260 L120 190 L220 240 L330 170 L450 245 L560 185 L680 250 L800 195 L920 255 L1080 215 V370Z"/>
+ <path fill="#5E321F" d="M0 370 V320 L160 280 L300 315 L470 275 L640 318 L820 285 L1080 320 V370Z"/>
+</svg>
+<div id="ground"></div>
+<img id="mark" src="mark_white.png">
+
+<!-- S0 hook: full text + road picture at frame 0 -->
+<div class="sc" id="s0">
+ <div class="abs chip" style="left:60px;transform:none">DUBAI → HATTA · ROAD TRIP</div>
+ <div class="abs h sh" style="left:60px;top:300px;font-size:190px;color:#FFD66B;letter-spacing:-.02em">1.3 hours</div>
+ <div class="abs h sh" style="left:60px;top:520px;width:960px;font-size:84px">is <span style="color:#FF5A5A">not</span> 1 hour<br>30 minutes.</div>
+ <svg class="abs" id="road0" style="left:0;top:960px" width="1080" height="330">
+  <path d="M540 330 C 520 250, 700 220, 640 150 C 590 95, 470 90, 520 20" fill="none" stroke="#2B2B33" stroke-width="70" stroke-linecap="round"/>
+  <path d="M540 330 C 520 250, 700 220, 640 150 C 590 95, 470 90, 520 20" fill="none" stroke="#FFD66B" stroke-width="5" stroke-dasharray="26 22"/>
+ </svg>
+ <div class="abs" id="car0" style="left:470px;top:1170px;width:130px;height:84px">
+  <div style="position:absolute;left:0;top:26px;width:130px;height:46px;border-radius:16px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D)"></div>
+  <div style="position:absolute;left:24px;top:2px;width:82px;height:34px;border-radius:14px 14px 4px 4px;background:#FF8A4C"></div>
+  <div style="position:absolute;left:34px;top:8px;width:62px;height:22px;border-radius:8px;background:#BFE6F0"></div>
+  <div style="position:absolute;left:14px;top:62px;width:26px;height:26px;border-radius:50%;background:#1D1D24"></div>
+  <div style="position:absolute;left:90px;top:62px;width:26px;height:26px;border-radius:50%;background:#1D1D24"></div></div>
+</div>
+
+<!-- S1 map -->
+<div class="sc" id="s1"><div class="abs chip">THE DRIVE</div>
+ <div class="abs card" style="left:60px;top:320px;width:960px;height:560px;overflow:hidden;background:#FFF6E6">
+  <svg class="abs" style="left:0;top:0" width="960" height="560">
+   <path d="M600 0 L960 0 L960 560 L760 560 C740 420 820 300 700 200 C640 150 640 60 600 0Z" fill="#E7C9A2"/>
+   <path id="rpath" d="M130 410 C 300 430, 380 300, 520 300 C 660 300, 700 200, 830 170" fill="none" stroke="#2B2B33" stroke-width="22" stroke-linecap="round"/>
+   <path d="M130 410 C 300 430, 380 300, 520 300 C 660 300, 700 200, 830 170" fill="none" stroke="#FFD66B" stroke-width="4" stroke-dasharray="18 14"/>
+   <circle cx="130" cy="410" r="22" fill="#6941C6"/><circle cx="830" cy="170" r="22" fill="#EA4B0D"/>
+  </svg>
+  <div class="abs h" style="left:70px;top:450px;font-size:48px;color:#6941C6">Dubai</div>
+  <div class="abs h" style="left:760px;top:70px;font-size:48px;color:#C4320A">Hatta</div>
+  <div class="abs" id="car1" style="left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#FF7A3D;border:6px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.4)"></div>
+ </div>
+ <div class="abs" id="km1" style="left:140px;top:930px"><span class="pill pur">about 130 km</span></div>
+ <div class="abs" id="sp1" style="left:580px;top:930px"><span class="pill orn">100 km/h</span></div>
+</div>
+
+<!-- S2 divide -->
+<div class="sc" id="s2"><div class="abs chip">TIME = DISTANCE ÷ SPEED</div>
+ <div class="abs card c" id="dv2" style="left:90px;top:360px;width:900px;padding:50px 30px">
+  <div class="h" style="font-size:96px">130 ÷ 100</div>
+  <div class="h" id="eq2" style="font-size:150px;color:#C4320A;margin-top:20px">= 1.3 h</div></div>
+ <div class="abs h c sh" id="q2" style="left:0;top:780px;width:1080px;font-size:64px">So how long is <span class="y">1.3 hours?</span></div>
+</div>
+
+<!-- S3 the mistake -->
+<div class="sc" id="s3"><div class="abs chip">THE COMMON MISTAKE</div>
+ <div class="abs h" style="left:70px;top:330px;font-size:30px;letter-spacing:.14em;color:#fff" >YOUR CHILD</div>
+ <div class="bub" id="kid3" style="left:60px;top:380px;background:#FFFBF4;color:#112F3B">“1 hour 30 minutes!”</div>
+ <div class="abs h" id="x3" style="left:820px;top:350px;font-size:150px;color:#FF5A5A;text-shadow:0 6px 20px rgba(0,0,0,.4)">✗</div>
+ <div class="abs card c" id="r3" style="left:120px;top:600px;width:840px;padding:36px">
+  <div class="h" style="font-size:80px">1 hour = <span style="color:#1A9E63">60</span> min</div>
+  <div class="h" style="font-size:56px;color:#C4320A;margin-top:10px">not 100 min</div></div>
+</div>
+
+<!-- S4 fix -->
+<div class="sc" id="s4"><div class="abs chip">DO IT RIGHT</div>
+ <div class="abs card c" id="m4" style="left:120px;top:340px;width:840px;padding:36px"><div class="h" style="font-size:100px">0.3 × 60 = <span style="color:#C4320A">18</span></div></div>
+ <svg class="abs" id="clk4" style="left:90px;top:620px" width="320" height="320"></svg>
+ <div class="abs h sh" id="a4" style="left:450px;top:680px;font-size:110px;color:#3DDC97">1 h 18 min</div>
+ <div class="abs h sh" id="t4" style="left:450px;top:820px;font-size:90px;color:#3DDC97">✓</div>
+</div>
+
+<!-- S5 drive home -->
+<div class="sc" id="s5"><div class="abs chip">THE DRIVE HOME</div>
+ <div class="abs" style="left:0;top:350px;width:1080px;height:130px;background:#2B2B33"></div>
+ <div class="abs" style="left:0;top:412px;width:1080px;height:6px;background:repeating-linear-gradient(90deg,#FFD66B 0 40px,transparent 40px 70px)"></div>
+ <div class="abs" id="traf" style="left:0;top:368px;width:1080px;height:100px"></div>
+ <div class="abs" id="sp5" style="left:60px;top:540px"><span class="pill pur">traffic: 60 km/h</span></div>
+ <div class="abs card c" id="m5" style="left:120px;top:680px;width:840px;padding:36px">
+  <div class="h" style="font-size:80px">130 ÷ 60 =</div>
+  <div class="h" style="font-size:96px;color:#6941C6;margin-top:6px">2 h 10 min</div></div>
+</div>
+
+<!-- S6 average -->
+<div class="sc" id="s6"><div class="abs chip">AVERAGE SPEED?</div>
+ <div class="abs h c sh" id="h6" style="left:0;top:330px;width:1080px;font-size:72px">Average speed for<br>the <span class="y">whole trip?</span></div>
+ <div class="abs card c" id="w6" style="left:120px;top:540px;width:840px;padding:36px">
+  <div style="font-size:34px;font-weight:700;letter-spacing:.12em;color:#55666E">MOST PEOPLE SAY</div>
+  <div class="h" style="font-size:84px;position:relative;display:inline-block">(100 + 60) ÷ 2 = 80<div id="st6" style="position:absolute;left:-10px;top:48%;height:10px;background:#FF5A5A;border-radius:5px;width:0"></div></div></div>
+ <div class="abs h c sh" id="a6" style="left:0;top:850px;width:1080px;font-size:200px;color:#3DDC97">75 km/h</div>
+</div>
+
+<!-- S7 why -->
+<div class="sc" id="s7"><div class="abs chip">WHY 75?</div>
+ <div class="abs card c" id="m7" style="left:80px;top:330px;width:920px;padding:30px">
+  <div class="h" style="font-size:64px">260 km ÷ 3 h 28 min</div>
+  <div class="h" style="font-size:84px;color:#1A9E63;margin-top:6px">= 75 km/h</div></div>
+ <div class="abs h sh" style="left:60px;top:640px;font-size:36px;letter-spacing:.1em">WHERE THE TIME GOES</div>
+ <div class="abs" id="bar7" style="left:60px;top:700px;width:960px;height:120px;border-radius:20px;overflow:hidden;background:rgba(0,0,0,.25)">
+  <div id="b7a" class="abs" style="left:0;top:0;height:120px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D)"></div>
+  <div id="b7b" class="abs" style="top:0;height:120px;background:linear-gradient(180deg,#9E77ED,#6941C6)"></div></div>
+ <div class="abs h sh" id="l7a" style="left:60px;top:840px;font-size:38px">1 h 18 min<br><span class="o">at 100</span></div>
+ <div class="abs h sh" id="l7b" style="left:600px;top:840px;font-size:38px">2 h 10 min<br><span class="p">at 60</span></div>
+</div>
+
+<!-- S8 your turn -->
+<div class="sc" id="s8"><div class="abs chip">ASK YOUR CHILD TONIGHT</div>
+ <div class="abs card c" id="q8" style="left:100px;top:340px;width:880px;padding:40px">
+  <div class="h" style="font-size:80px">65 km at 100 km/h</div>
+  <div class="h" style="font-size:92px;color:#C4320A;margin-top:10px">= ? minutes</div>
+  <div style="font-size:38px;font-weight:600;color:#55666E;margin-top:14px">Grades 6–7</div></div>
+ <div class="abs h c sh" id="cm8" style="left:0;top:800px;width:1080px;font-size:56px;opacity:0">Comment their answer 👇</div>
+</div>
+
+<!-- S9 end -->
+<div class="sc" id="s9">
+ <div id="e2" class="abs c" style="left:0;top:400px;width:1080px;opacity:0"><img src="logo_light.png" style="height:190px;filter:brightness(10)"></div>
+ <div id="e1" class="abs h c sh" style="left:0;top:680px;width:1080px;font-size:58px;opacity:0">Maths is all around Dubai.</div>
+ <div id="e3" class="abs c" style="left:140px;top:840px;width:800px;padding:26px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:44px;white-space:nowrap;box-shadow:0 16px 40px rgba(234,75,13,.45);opacity:0">+ Follow for more Dubai maths</div></div>
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;const $=id=>document.getElementById(id);
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9'.]/g,'').replace(/\.$/,'');
+function W(si,w,n=1){const s=TL.scenes[si];let c=0;for(let i=0;i<s.words.length;i++)if(norm(s.words[i])===w&&++c===n)return s.t0+s.w[i];return s.t0;}
+function pop(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`scale(${0.6+0.4*eBack(p)})`;}
+function up(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`translateY(${(1-eOut(p))*50}px)`;}
+// traffic cars
+(()=>{let h='';const cols=['#E9E4F7','#FF8A4C','#9E77ED','#3DDC97','#FFD66B','#BFE6F0','#FF5A5A'];for(let k=0;k<9;k++)h+=`<div class="abs" style="left:${k*125+10}px;top:${k%2?52:6}px;width:96px;height:42px;border-radius:12px;background:${cols[k%7]};box-shadow:0 4px 10px rgba(0,0,0,.4)"></div>`;$('traf').innerHTML=h;})();
+// clock for S4
+function clock(min){const cx=160,cy=160,R=140;let s=`<circle cx="${cx}" cy="${cy}" r="${R}" fill="#FFFBF4" stroke="#112F3B" stroke-width="8"/>`;
+ const a=min/60*2*Math.PI;if(min>0){const x=cx+R*.92*Math.sin(a),y=cy-R*.92*Math.cos(a);s+=`<path d="M${cx} ${cy} L${cx} ${cy-R*.92} A${R*.92} ${R*.92} 0 ${a>Math.PI?1:0} 1 ${x.toFixed(1)} ${y.toFixed(1)}Z" fill="#3DDC97" opacity=".8"/>`;}
+ for(let i=0;i<12;i++){const b=i/12*2*Math.PI;s+=`<line x1="${cx+R*.8*Math.sin(b)}" y1="${cy-R*.8*Math.cos(b)}" x2="${cx+R*.92*Math.sin(b)}" y2="${cy-R*.92*Math.cos(b)}" stroke="#112F3B" stroke-width="6"/>`;}
+ s+=`<line x1="${cx}" y1="${cy}" x2="${cx+R*.75*Math.sin(a)}" y2="${cy-R*.75*Math.cos(a)}" stroke="#C4320A" stroke-width="10" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="12" fill="#112F3B"/>`;$('clk4').innerHTML=s;}
+window.draw=t=>{window._t=t;const S=TL.scenes;
+ S.forEach((s,si)=>{const el=$('s'+si),fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===S.length-1?1:cl((S[si+1].t0-t)/0.25),o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';});
+ $('sun').style.top=(905+70*cl(t/55))+'px';
+ // S0: car drives up the road a little
+ const c0=cl(t/S[1].t0);$('car0').style.transform=`translate(${-10*c0}px,${-40*c0}px) scale(${1-0.15*c0})`;
+ // S1: car along the map road
+ const rp=document.getElementById('rpath'),L=rp.getTotalLength(),pr=eOut(cl((t-W(1,'drive'))/(S[2].t0-W(1,'drive')))),pt=rp.getPointAtLength(L*pr);
+ $('car1').style.left=pt.x+'px';$('car1').style.top=pt.y+'px';
+ pop('km1',W(1,'130')-0.1);pop('sp1',W(1,'100')-0.1);
+ // S2
+ pop('dv2',S[2].t0+0.05);pop('eq2',W(2,'1.3')-0.1);up('q2',W(2,'hours')+0.2);
+ // S3
+ pop('kid3',W(3,'say')-0.1);pop('x3',W(3,'but')-0.1);up('r3',W(3,'60')-0.2);
+ // S4
+ pop('m4',S[4].t0+0.05);const cm=18*cl((t-W(4,'18'))/0.8);clock(cm);up('clk4',W(4,'so')-0.3);pop('a4',W(4,'18',2)-0.1);pop('t4',W(4,'minutes')+0.1);
+ // S5
+ $('traf').style.transform=`translateX(${-((t*40)%125)}px)`;pop('sp5',W(5,'60')-0.1);up('m5',W(5,'that')-0.2);
+ // S6
+ up('h6',S[6].t0+0.05);pop('w6',W(6,'most')-0.1);$('st6').style.width=(cl((t-W(6,'it')+0.1)/0.3)*104)+'%';pop('a6',W(6,'75')-0.1);
+ // S7
+ up('m7',S[7].t0+0.05);const bp=eOut(cl((t-W(7,'more'))/1.0)),A=960*78/208,B=960*130/208;
+ $('b7a').style.width=(A*bp)+'px';$('b7b').style.left=A+'px';$('b7b').style.width=(B*bp)+'px';
+ up('l7a',W(7,'more')+0.3);up('l7b',W(7,'slow')-0.1);
+ // S8
+ pop('q8',W(8,'65')-0.15);up('cm8',W(8,'how')+0.3);
+ // S9
+ pop('e2',S[9].t0+0.05);up('e1',S[9].t0+0.25);up('e3',W(9,'follow'));
+ // captions
+ const el=$('caps');if(t>=S[9].t0-0.05){el.innerHTML='';return;}
+ const Wd=[],Tm=[];S.forEach(s=>s.words.forEach((w,i)=>{Wd.push(w);Tm.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];Wd.forEach((w,i)=>{cur.push(i);if(/[.,?:!]$/.test(w)||(cur.length>=4&&!(/[.,?:!]$/.test(Wd[i+1]||'')&&cur.length<6))){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=Tm[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>Tm[g[g.length-1]]+1.0&&(gi===G.length-1||t<Tm[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=Tm[i]-0.05)ci=i;});
+ el.innerHTML=g.map(i=>{let w=Wd[i].replace(/'/g,'’');return `<span style="display:inline-block;margin:0 9px;opacity:${t>=Tm[i]-0.05?1:0};color:${i===ci?'#FFB36B':'#fff'}">${w}</span>`}).join('');};
+</script></body></html>
