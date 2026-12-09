@@ -1,0 +1,141 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#FFF8EC}*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#1D1A3A;font-family:Poppins,sans-serif;background:#FFF8EC}
+#paper{position:absolute;inset:0;background-image:linear-gradient(rgba(105,65,198,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(105,65,198,.07) 2px,transparent 2px);background-size:54px 54px}
+#margin{position:absolute;left:36px;top:0;width:4px;height:1290px;background:rgba(234,75,13,.25)}
+#band{position:absolute;left:0;top:1290px;width:1080px;height:630px;background:linear-gradient(180deg,#3B2A86 0%,#1E1550 100%);z-index:2}
+#mark{position:absolute;left:880px;top:70px;height:110px;z-index:9;filter:brightness(0) saturate(100%) invert(27%) sepia(64%) saturate(2400%) hue-rotate(250deg)}
+.abs{position:absolute}.c{text-align:center}.o{color:#EA4B0D}.p{color:#6941C6}.g{color:#12A15F}.r{color:#D92D20}.h{font-weight:700;line-height:1.08}
+.sc{position:absolute;inset:0;opacity:0;z-index:3}
+.chip{left:60px;top:90px;padding:8px 26px;border-radius:999px;background:#6941C6;color:#fff;font-weight:700;font-size:28px;letter-spacing:.14em;white-space:nowrap}
+.card{background:#fff;border-radius:30px;box-shadow:0 18px 50px rgba(60,40,120,.18);border:3px solid #E9D7FE}
+.tag{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:700;font-size:44px;white-space:nowrap;color:#fff;box-shadow:0 10px 26px rgba(60,40,120,.25)}
+.orn{background:linear-gradient(180deg,#FF7A3D,#EA4B0D)}.pur{background:linear-gradient(180deg,#9E77ED,#6941C6)}.grn{background:linear-gradient(180deg,#3DDC97,#12A15F)}
+#cal{position:absolute;left:60px;width:960px;z-index:3}
+.cell{position:absolute;width:126px;height:118px;border-radius:18px;background:#fff;border:3px solid #E9D7FE;font-weight:700;font-size:40px;color:#1D1A3A;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.cell small{font-size:22px;color:#8A84A8;font-weight:600}
+.cell.we{background:#F3EFFA;color:#B5AFD0}
+.wk{position:absolute;left:-4px;width:968px;height:134px;border-radius:24px;border:6px solid #EA4B0D;opacity:0}
+#caps{position:absolute;left:80px;top:1340px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.5);z-index:8}
+</style></head><body><div id="stage">
+<div id="paper"></div><div id="margin"></div><div id="band"></div>
+<img id="mark" src="mark_white.png">
+
+<!-- persistent calendar (moves between scenes) -->
+<div id="cal"><div class="abs h" id="calhd" style="left:0;top:-70px;font-size:40px;color:#6941C6">14 Dec – 3 Jan</div><div id="cells"></div>
+ <div class="wk" id="wk0" style="top:-8px"></div><div class="wk" id="wk1" style="top:126px"></div><div class="wk" id="wk2" style="top:260px"></div></div>
+
+<!-- S0 hook -->
+<div class="sc" id="s0">
+ <div class="abs chip">DUBAI · WINTER BREAK</div>
+ <div class="abs h" style="left:60px;top:180px;width:960px;font-size:108px">Schools close <span class="o">Friday.</span></div>
+ <div class="abs h" style="left:60px;top:430px;width:960px;font-size:72px;color:#6941C6">3-week maths plan.<br><span class="o">20 min</span> a day.</div>
+</div>
+
+<!-- S1 week 1 -->
+<div class="sc" id="s1"><div class="abs chip">EXAMPLE: GRADE 6</div>
+ <div class="abs h" style="left:60px;top:180px;font-size:84px"><span class="o">Week 1</span></div>
+ <div class="abs h" style="left:60px;top:285px;width:960px;font-size:56px">Get the term 1 maths test.<br>Look at every lost mark.</div>
+ <div class="abs card" id="paper1" style="left:620px;top:800px;width:380px;height:450px;padding:26px;overflow:hidden;transform:rotate(3deg)">
+  <div class="h" style="font-size:30px;color:#8A84A8">TERM 1 TEST</div>
+  <div id="ln1"></div>
+ </div>
+</div>
+
+<!-- S2 why -->
+<div class="sc" id="s2"><div class="abs chip">WHY WAS IT LOST?</div>
+ <div class="abs" id="w2a" style="left:60px;top:200px"><span class="tag pur">A wrong method?</span></div>
+ <div class="abs" id="w2b" style="left:60px;top:320px"><span class="tag pur">A copy mistake?</span></div>
+ <div class="abs" id="w2c" style="left:60px;top:440px"><span class="tag pur">No time?</span></div>
+ <div class="abs h" style="left:60px;top:610px;font-size:46px">Marks lost, by topic</div>
+ <div class="abs" id="bars" style="left:60px;top:690px;width:960px;height:520px"></div>
+</div>
+
+<!-- S3 week 2 -->
+<div class="sc" id="s3"><div class="abs chip">EXAMPLE: GRADE 6</div>
+ <div class="abs h" style="left:60px;top:180px;font-size:84px"><span class="o">Week 2</span></div>
+ <div class="abs h" style="left:60px;top:285px;width:960px;font-size:56px">10 fraction questions a day.<br>Start easy. Check together.</div>
+ <div class="abs card c" id="q3" style="left:200px;top:900px;width:680px;padding:34px"><div class="h" style="font-size:110px">3/4 + 1/8</div></div>
+</div>
+
+<!-- S4 week 3 -->
+<div class="sc" id="s4"><div class="abs chip">EXAMPLE: GRADE 6</div>
+ <div class="abs h" style="left:60px;top:180px;font-size:84px"><span class="o">Week 3</span></div>
+ <div class="abs h" style="left:60px;top:285px;width:960px;font-size:56px">1 timed 20-minute set a day.<br>Mixed topics, like a real test.</div>
+ <div class="abs card c" id="tm4" style="left:290px;top:900px;width:500px;padding:26px"><div style="font-size:30px;font-weight:700;letter-spacing:.14em;color:#6941C6">⏱ TIMER</div><div class="h" id="clock4" style="font-size:120px">20:00</div></div>
+</div>
+
+<!-- S5 total -->
+<div class="sc" id="s5"><div class="abs chip">THE TOTAL</div>
+ <div class="abs card c" id="m5" style="left:90px;top:220px;width:900px;padding:40px">
+  <div class="h" style="font-size:84px">15 days × 20 min</div>
+  <div class="h" style="font-size:120px;color:#EA4B0D;margin-top:14px">= 5 hours</div></div>
+ <div class="abs card c" id="t5" style="left:190px;top:620px;width:700px;padding:30px;border-color:#3DDC97">
+  <div style="font-size:30px;font-weight:700;letter-spacing:.14em;color:#12A15F">TERM 2 STARTS</div>
+  <div class="h" style="font-size:80px">Mon 4 January</div></div>
+</div>
+
+<!-- S6 your turn -->
+<div class="sc" id="s6"><div class="abs chip">ASK YOUR CHILD TONIGHT</div>
+ <div class="abs card c" id="q6" style="left:110px;top:300px;width:860px;padding:44px">
+  <div class="h" style="font-size:112px;white-space:nowrap">3/4 + 1/8 = <span class="o">?</span></div>
+  <div style="font-size:40px;font-weight:600;color:#6B6690;margin-top:14px">Grades 5–6</div></div>
+ <div class="abs h c" id="cm6" style="left:0;top:720px;width:1080px;font-size:58px;color:#6941C6;opacity:0">Comment their answer 👇</div>
+</div>
+
+<!-- S7 end -->
+<div class="sc" id="s7">
+ <div id="e2" class="abs c" style="left:0;top:380px;width:1080px;opacity:0"><img src="logo_light.png" style="height:190px;filter:brightness(0) saturate(100%) invert(27%) sepia(64%) saturate(2400%) hue-rotate(250deg)"></div>
+ <div id="e1" class="abs h c" style="left:0;top:660px;width:1080px;font-size:58px;opacity:0">One-on-one maths.<br>Dubai centre + online.</div>
+ <div id="e3" class="abs c" style="left:140px;top:820px;width:800px;padding:26px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);color:#fff;font-weight:700;font-size:42px;white-space:nowrap;box-shadow:0 16px 40px rgba(234,75,13,.35);opacity:0">+ Follow for Dubai maths tips</div></div>
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;const $=id=>document.getElementById(id);
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9'.]/g,'').replace(/\.$/,'');
+function W(si,w,n=1){const s=TL.scenes[si];let c=0;for(let i=0;i<s.words.length;i++)if(norm(s.words[i])===w&&++c===n)return s.t0+s.w[i];return s.t0;}
+function pop(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`scale(${0.6+0.4*eBack(p)})`;}
+function up(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`translateY(${(1-eOut(p))*50}px)`;}
+// calendar 14 Dec (Mon) to 3 Jan (Sun)
+(()=>{const D=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];let h='',d=new Date(2026,11,14);
+ for(let w=0;w<3;w++)for(let k=0;k<7;k++){const we=k>4;h+=`<div class="cell${we?' we':''}" id="c${w}_${k}" style="left:${k*139}px;top:${w*134}px"><small>${D[k]}</small>${d.getDate()}<span class="dot" style="font-size:20px;color:#EA4B0D;height:22px">${we?'':'●'}</span></div>`;d.setDate(d.getDate()+1);}
+ $('cells').innerHTML=h;})();
+// test paper lines with red marks
+(()=>{let h='';for(let i=0;i<6;i++){const bad=[1,3,4].includes(i);h+=`<div style="display:flex;align-items:center;gap:14px;margin-top:8px;height:52px"><div style="height:12px;width:${180+((i*37)%90)}px;border-radius:6px;background:#E4E0F0"></div><div class="mk" id="mk${i}" style="font-size:40px;font-weight:700;color:${bad?'#D92D20':'#12A15F'};opacity:0">${bad?'✗':'✓'}</div></div>`;}$('ln1').innerHTML=h;})();
+// topic bars
+const TOP=[['Fractions',8,'#EA4B0D'],['Decimals',3,'#9E77ED'],['Angles',2,'#9E77ED'],['Ratio',1,'#9E77ED']];
+(()=>{let h='';TOP.forEach((x,i)=>{h+=`<div class="abs h" style="left:0;top:${i*120}px;font-size:40px;width:230px">${x[0]}</div><div class="abs" id="bar${i}" style="left:240px;top:${i*120+4}px;height:66px;border-radius:14px;background:${x[2]};width:0"></div><div class="abs h" id="bl${i}" style="top:${i*120+10}px;font-size:40px;opacity:0">${x[1]}</div>`;});$('bars').innerHTML=h;})();
+window.draw=t=>{window._t=t;const S=TL.scenes;
+ S.forEach((s,si)=>{const el=$('s'+si),fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===S.length-1?1:cl((S[si+1].t0-t)/0.25),o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';});
+ // calendar: visible in S0, S1, S3, S4 (moves down); hidden in S2, S5, S6, S7
+ const calOn=[1,1,0,1,1,0,0,0];let co=0;S.forEach((s,si)=>{if(!calOn[si])return;const fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===S.length-1?1:cl((S[si+1].t0-t)/0.25);co=Math.max(co,Math.min(fin,fout));});
+ const cal=$('cal');$('calhd').style.opacity=t<S[1].t0-0.2?1:0;cal.style.opacity=co;cal.style.top=(t<S[1].t0-0.2?720:470)+'px';
+ const scale=t<S[1].t0-0.2?1:0.62;cal.style.transform=`scale(${scale})`;cal.style.transformOrigin='0 0';
+ // week highlight
+ const wkOn=[[S[1].t0,S[2].t0],[S[3].t0,S[4].t0],[S[4].t0,S[5].t0]];
+ wkOn.forEach((r,i)=>{$('wk'+i).style.opacity=(t>=r[0]+0.2&&t<r[1])?1:0;});
+ // S1 marks
+ for(let i=0;i<6;i++){const a=W(1,'every')-0.3+i*0.18,e=$('mk'+i);e.style.opacity=cl((t-a)/0.2);}
+ up('paper1',W(1,'get')-0.1);$('paper1').style.transform+=' rotate(3deg)';
+ // S2
+ pop('w2a',W(2,'wrong')-0.1);pop('w2b',W(2,'copy')-0.1);pop('w2c',W(2,'no')-0.1);
+ TOP.forEach((x,i)=>{const p=eOut(cl((t-W(2,'find')-i*0.12)/0.6));const w=600*x[1]/8*p;$('bar'+i).style.width=w+'px';const l=$('bl'+i);l.style.left=(255+w)+'px';l.style.opacity=p;});
+ // S3
+ pop('q3',W(3,'like')-0.1);
+ // S4 timer counts down
+ const tp=cl((t-W(4,'timed'))/4.5);const sec=Math.round(1200-tp*1200*0.25);$('clock4').textContent=`${Math.floor(sec/60)}:${String(sec%60).padStart(2,'0')}`;pop('tm4',W(4,'timed')-0.2);
+ // S5
+ pop('m5',S[5].t0+0.05);up('t5',W(5,'term')-0.1);
+ // S6
+ pop('q6',S[6].t0+0.05);up('cm6',W(6,'comment')-0.1);
+ // S7
+ pop('e2',S[7].t0+0.05);up('e1',S[7].t0+0.25);up('e3',W(7,'follow')+0.2);
+ // captions
+ const el=$('caps');if(t>=S[7].t0-0.05){el.innerHTML='';return;}
+ const Wd=[],Tm=[];S.forEach(s=>s.words.forEach((w,i)=>{Wd.push(w);Tm.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];Wd.forEach((w,i)=>{cur.push(i);if(/[.,?:!]$/.test(w)||(cur.length>=4&&!(/[.,?:!]$/.test(Wd[i+1]||'')&&cur.length<6))){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=Tm[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>Tm[g[g.length-1]]+1.0&&(gi===G.length-1||t<Tm[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=Tm[i]-0.05)ci=i;});
+ el.innerHTML=g.map(i=>{let w=Wd[i].replace(/'/g,'’');return `<span style="display:inline-block;margin:0 9px;opacity:${t>=Tm[i]-0.05?1:0};color:${i===ci?'#FFB36B':'#fff'}">${w}</span>`}).join('');};
+</script></body></html>

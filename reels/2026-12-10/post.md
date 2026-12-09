@@ -1,4 +1,4 @@
-# Reel, Thu 10 Dec 2026, 13:30 Dubai: Hatta road trip maths (DRAFT, waits for Ghazi)
+# Reel draft: Hatta road trip (NOT USED on 10 Dec: Ghazi, 9 Dec, "discard 10 dec reel"; Reels moved one day earlier, so Hatta now sits on 12 Dec and this draft can be used then)
 
 Calendar row: [film] student story (female, new). No new footage in Drive on 9 Dec, so the row's fallback is used: Hatta road trip Reel.
 File: reels/2026-12-10/mq-hatta-road-trip.mp4 (54.9 s, 1080x1920, 30 fps, hm_omega 1.1, -14.0 LUFS). Source: reels/2026-12-10/src/.
