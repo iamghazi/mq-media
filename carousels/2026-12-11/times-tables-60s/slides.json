@@ -4,7 +4,10 @@
 "type": "cover",
 "kicker": "DUBAI PARENTS · GRADES 3–5",
 "title": "Car quiz:\n5 times tables\nin <o>60 seconds</o>.",
-"sub": "They answer. You swipe to check."
+"sub": "They answer. You swipe to check.",
+"img": "../../../photos/stock/unsplash-sam-melchor-dubai-night-drive-crop.jpg",
+"credit": "Photo: Sam Melchor / Unsplash",
+"pos": "center top"
 },
 {
 "type": "big",
@@ -44,9 +47,11 @@
 },
 {
 "type": "cta",
-"title": "Do it tonight: <o>60 seconds</o>",
-"text": "Time the 5 questions in the car or at dinner. Tomorrow, try to beat the time.",
-"button": "Save · Share"
+"title": "Time it <o>tonight</o>.",
+"text": "Beat the time tomorrow.\nOne-on-one help: Dubai centre or online.",
+"button": "Save · Share",
+"img": "bg-08-gbp-094.jpg",
+"pos": "center top"
 }
 ]
 }
