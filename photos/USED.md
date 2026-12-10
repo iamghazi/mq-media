@@ -1,0 +1,19 @@
+# Photo use log: every photo goes out only once
+
+Rule (Ghazi, 10 Dec 2026): never use the same photo in two posts. Before you put a photo on a carousel, Reel or GBP card, check this list.
+After a post is scheduled, add one row per photo (newest at the bottom).
+Check: `python3 toolkit/photo_check.py carousels/<date>/<name>/slides.json` prints USED for any photo already in this list.
+Photo ID = `gbp-NNN` for MQ photos (`photos/mq/gbp/`) or the file name without `.jpg` and without `-crop` for stock photos (`photos/stock/`). Crops and edits of a photo count as the same photo.
+Reel frames used as GBP cards are not photos and are not listed.
+
+| Photo ID | First used (Dubai date) | Post | Where in the post | Note |
+|---|---|---|---|---|
+| gbp-094 | 9 Dec 2026 | Carousel "What Dubai parents say" (carousels/2026-12-09/parent-reviews/) | slide 1 cover (cover-photo.jpg, cropped) | one-on-one at the centre, back views |
+| gbp-006 | 9 Dec 2026 | Carousel "What Dubai parents say" (carousels/2026-12-09/parent-reviews/) | slide 5 | tutor at the whiteboard |
+| unsplash-riyas-mohammed-burj-khalifa | 9 Dec 2026 | Reel "Burj Khalifa 828 m" v2 (reels/2026-12-09/) | frame 0 | Photo: Riyas Mohammed / Unsplash |
+| unsplash-alexey-demidov-head-on-book | 10 Dec 2026 | Carousel "I don't get it! Fractions, 7 pm" (carousels/2026-12-10/homework-7pm/) | slide 1 cover | Photo: Alexey Demidov / Unsplash |
+| unsplash-sam-melchor-dubai-night-drive | 11 Dec 2026 | Carousel "Car quiz: 5 times tables" (carousels/2026-12-11/times-tables-60s/) | slide 1 cover (cropped + brightened) | Photo: Sam Melchor / Unsplash |
+| gbp-025 | 11 Dec 2026 | Carousel "Car quiz: 5 times tables" (carousels/2026-12-11/times-tables-60s/) | slide 8 (bg-08-gbp-025.jpg) | founder at the whiteboard; replaced gbp-094 on 10 Dec because gbp-094 was already used on 9 Dec |
+
+Downloaded but not used yet: unsplash-damian-kamp-burj-khalifa-palms, unsplash-eliza-cemme-reading-in-car.
+Posts before 9 Dec (5–8 Dec carousels, older Reels) used no library photos. The 7 Dec Ridhima carousel used her own student-story slides (not from this library).

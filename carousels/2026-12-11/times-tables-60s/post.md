@@ -1,6 +1,6 @@
 # Carousel, Fri 11 Dec 2026, 19:30 Dubai: Car quiz, 5 times tables in 60 seconds (DRAFT, waits for Ghazi)
 
-Slides: 01.jpg ... 08.jpg (toolkit v2; word limits OK, no OVERFLOW). v2 (Ghazi, 10 Dec: add images): cover photo Sam Melchor / Unsplash (Dubai night skyline from a car, cropped + brightened: photos/stock/unsplash-sam-melchor-dubai-night-drive-crop.jpg); last slide MQ photo gbp-094 (one-on-one at the centre, bg-08-gbp-094.jpg).
+Slides: 01.jpg ... 08.jpg (toolkit v2; word limits OK, no OVERFLOW). v2 (Ghazi, 10 Dec: add images): cover photo Sam Melchor / Unsplash (Dubai night skyline from a car, cropped + brightened: photos/stock/unsplash-sam-melchor-dubai-night-drive-crop.jpg); last slide MQ photo gbp-025 (founder at the whiteboard, bg-08-gbp-025.jpg). gbp-094 was tried first but it went out on 9 Dec, so it was replaced (Ghazi, 10 Dec: no repeated photos; see photos/USED.md).
 Grades: 3–5. Real example: 7 × 8 (choices 54, 56, 63), 6 × 9, 8 × 7, 12 × 4, 9 × 6; each answer with a trick on the next slide, plus the next question.
 One-sentence takeaway: read 5 times-table questions in the car, your child answers out loud, then you check the answer and the trick together, and tomorrow they try to beat the time.
 
@@ -35,7 +35,7 @@ All arithmetic checked in Python (56, 54, 56, 48, 54; 40 + 8; 60 − 6).
 5. 8 times 7 is 56. Flip it: 8 times 7 is the same as 7 times 8. Question 4: 12 times 4.
 6. 12 times 4 is 48. Split 12: 10 times 4 plus 2 times 4 is 40 plus 8. Question 5: 9 times 6.
 7. 9 times 6 is 54. Flip it: same as 6 times 9. Or 10 times 6 minus 6 is 60 minus 6.
-8. A Math Quotient tutor in a one-on-one session at the Dubai centre. Text: Time it tonight. Beat the time tomorrow. One-on-one help: Dubai centre or online. Save and share.
+8. A Math Quotient tutor at a whiteboard with graphs at the Dubai centre. Text: Time it tonight. Beat the time tomorrow. One-on-one help: Dubai centre or online. Save and share.
 
 ## Instagram caption
 Dubai car quiz: 5 times tables in 60 seconds (Grades 3–5) 🚗
