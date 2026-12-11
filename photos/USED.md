@@ -14,6 +14,8 @@ Reel frames used as GBP cards are not photos and are not listed.
 | unsplash-alexey-demidov-head-on-book | 10 Dec 2026 | Carousel "I don't get it! Fractions, 7 pm" (carousels/2026-12-10/homework-7pm/) | slide 1 cover | Photo: Alexey Demidov / Unsplash |
 | unsplash-sam-melchor-dubai-night-drive | 11 Dec 2026 | Carousel "Car quiz: 5 times tables" (carousels/2026-12-11/times-tables-60s/) | slide 1 cover (cropped + brightened) | Photo: Sam Melchor / Unsplash |
 | gbp-025 | 11 Dec 2026 | Carousel "Car quiz: 5 times tables" (carousels/2026-12-11/times-tables-60s/) | slide 8 (bg-08-gbp-025.jpg) | founder at the whiteboard; replaced gbp-094 on 10 Dec because gbp-094 was already used on 9 Dec |
+| unsplash-marissa-grootes-calendar | 12 Dec 2026 | Carousel "3 weeks off. 20 minutes a day." (carousels/2026-12-12/winter-plan-grade6/) | slide 1 cover (cropped to hide the printed year) | Photo: Marissa Grootes / Unsplash |
+| gbp-012 | 12 Dec 2026 | Carousel "3 weeks off. 20 minutes a day." (carousels/2026-12-12/winter-plan-grade6/) | slide 8 (bg-08-gbp-012.jpg) | empty centre room, no people |
 
 Downloaded but not used yet: unsplash-damian-kamp-burj-khalifa-palms, unsplash-eliza-cemme-reading-in-car.
 Posts before 9 Dec (5–8 Dec carousels, older Reels) used no library photos. The 7 Dec Ridhima carousel used her own student-story slides (not from this library).
