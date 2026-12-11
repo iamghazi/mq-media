@@ -1,0 +1,76 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "DUBAI PARENTS · GRADE 6",
+   "title": "3 weeks off.\n<o>20 minutes</o> a day.",
+   "sub": "One Grade 6 child, week by week.",
+   "img": "../../../photos/stock/unsplash-marissa-grootes-calendar-crop.jpg",
+   "credit": "Photo: Marissa Grootes / Unsplash",
+   "pos": "center top"
+  },
+  {
+   "type": "list",
+   "title": "Week 1: mark the term 1 test.\nExample: <o>26/40</o>.",
+   "items": [
+    "Fractions: lost <r>8</r>",
+    "Decimals: lost 3",
+    "Angles: lost 2",
+    "Ratio: lost 1"
+   ]
+  },
+  {
+   "type": "chat",
+   "title": "Week 1: ask <o>why</o>",
+   "lines": [
+    {
+     "who": "parent",
+     "text": "Show me question 4."
+    },
+    {
+     "who": "kid",
+     "text": "3/4 + 1/8 = 4/12."
+    },
+    {
+     "who": "parent",
+     "text": "3/4 is 6/8. So 6/8 + 1/8?"
+    },
+    {
+     "who": "kid",
+     "text": "7/8!"
+    }
+   ]
+  },
+  {
+   "type": "step",
+   "n": "2",
+   "title": "Week 2: 10 fraction questions a day",
+   "text": "Monday: <b>3/4 + 1/8</b>.\nFriday: <b>2½ − 3/4</b>.\nCheck every answer together."
+  },
+  {
+   "type": "step",
+   "n": "3",
+   "title": "Week 3: a timed test, 20 minutes",
+   "text": "Mix the 4 topics, like a real test.\nThen count the lost marks again."
+  },
+  {
+   "type": "big",
+   "title": "15 weekdays × 20 min",
+   "value": "5 hours",
+   "text": "14 Dec to 1 Jan.\nTerm 2 starts Monday 4 January."
+  },
+  {
+   "type": "one",
+   "title": "Tonight, <g>10 minutes</g>:",
+   "text": "Find the term 1 maths test. Write the lost marks next to each topic."
+  },
+  {
+   "type": "cta",
+   "title": "Save this <o>plan</o>.",
+   "text": "Stuck on week 1? We help one-on-one: Dubai centre or online.",
+   "button": "Save · Share",
+   "img": "bg-08-gbp-012.jpg",
+   "pos": "center center"
+  }
+ ]
+}
