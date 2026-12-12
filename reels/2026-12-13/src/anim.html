@@ -1,0 +1,168 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#0B2E23}*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;background:radial-gradient(ellipse 90% 60% at 50% 35%,#21765A 0%,#14513C 55%,#0B2E23 100%)}
+#felt{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1.5px,transparent 2px);background-size:22px 22px}
+#rim{position:absolute;left:24px;top:24px;right:24px;height:1250px;border:4px solid rgba(255,214,120,.25);border-radius:44px}
+#band{position:absolute;left:0;top:1290px;width:1080px;height:630px;background:linear-gradient(180deg,#6941C6 0%,#3B2A86 100%);z-index:2}
+#mark{position:absolute;left:900px;top:70px;height:100px;z-index:9;opacity:.9}
+.abs{position:absolute}.c{text-align:center}.o{color:#FFB547}.p{color:#D6C7FB}.g{color:#5EF0AE}.h{font-weight:700;line-height:1.08}
+.sc{position:absolute;inset:0;opacity:0;z-index:3}
+.chip{left:60px;top:90px;padding:8px 26px;border-radius:999px;background:#EA4B0D;color:#fff;font-weight:700;font-size:28px;letter-spacing:.14em;white-space:nowrap}
+.pc{position:absolute;background:#fff;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.4);color:#1A1A1A;font-family:Poppins,'DejaVu Sans',sans-serif;font-weight:700}
+.pc .r1{position:absolute;left:11%;top:5%;line-height:1;text-align:center}.pc .r2{position:absolute;right:11%;bottom:5%;line-height:1;transform:rotate(180deg)}
+.pc .su{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'DejaVu Sans',sans-serif}
+.pc.red{color:#D92D20}
+.pc.back{background:repeating-linear-gradient(45deg,#7F56D9 0 14px,#6941C6 14px 28px);border:8px solid #fff}
+.die{position:absolute;background:#fff;border-radius:22%;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.pip{position:absolute;width:20%;height:20%;border-radius:50%;background:#112F3B}
+.glow{box-shadow:0 0 0 9px #FFB547,0 14px 34px rgba(0,0,0,.4)}
+.tag{display:inline-block;padding:12px 30px;border-radius:999px;font-weight:700;font-size:46px;white-space:nowrap;color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.orn{background:linear-gradient(180deg,#FF7A3D,#EA4B0D)}.pur{background:linear-gradient(180deg,#9E77ED,#6941C6)}.grn{background:linear-gradient(180deg,#3DDC97,#12A15F)}
+.panel{position:absolute;background:rgba(255,255,255,.10);border:3px solid rgba(255,255,255,.25);border-radius:30px}
+.eq{font-weight:700;font-size:96px;line-height:1.1;white-space:nowrap}
+#caps{position:absolute;left:80px;top:1340px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.5);z-index:8}
+</style></head><body><div id="stage">
+<div id="felt"></div><div id="rim"></div><div id="band"></div>
+<img id="mark" src="mark_white.png">
+
+<!-- S0 hook -->
+<div class="sc" id="s0"><div class="abs chip">DUBAI · WINTER BREAK</div>
+ <div class="abs h" style="left:60px;top:250px;width:960px;font-size:104px">Winter break starts <span class="o">tomorrow.</span></div>
+ <div class="abs h" style="left:60px;top:500px;width:960px;font-size:80px">3 maths games.<br><span class="g">No screens.</span></div>
+ <div id="fan0" class="abs" style="left:0;top:0;width:1080px;height:1290px"></div>
+</div>
+
+<!-- S1 make 10 setup -->
+<div class="sc" id="s1"><div class="abs chip">GAME 1 · GRADES 2–3</div>
+ <div class="abs h" style="left:60px;top:180px;font-size:120px">Make <span class="o">10</span></div>
+ <div class="abs h p" id="r1" style="left:60px;top:330px;font-size:50px">Ace to 9 only · Ace = 1</div>
+ <div id="grid1" class="abs" style="left:0;top:0;width:1080px;height:1290px"></div>
+</div>
+
+<!-- S2 make 10 pairs -->
+<div class="sc" id="s2"><div class="abs chip">GAME 1 · GRADES 2–3</div>
+ <div class="abs h" style="left:60px;top:180px;font-size:120px">Make <span class="o">10</span></div>
+ <div class="abs" id="t2a" style="left:60px;top:330px;opacity:0"><span class="tag orn">3 + 7 = 10</span></div>
+ <div class="abs" id="t2b" style="left:470px;top:330px;opacity:0"><span class="tag orn">4 + 6 = 10</span></div>
+ <div id="grid2" class="abs" style="left:0;top:0;width:1080px;height:1290px"></div>
+ <div class="abs c" id="t2c" style="left:0;top:1170px;width:1080px;opacity:0;z-index:5"><span class="tag grn">Most pairs wins</span></div>
+</div>
+
+<!-- S3 dice war -->
+<div class="sc" id="s3"><div class="abs chip">GAME 2 · GRADES 3–5</div>
+ <div class="abs h" style="left:60px;top:180px;font-size:120px">Dice <span class="o">war</span></div>
+ <div class="abs h p" id="r3" style="left:60px;top:330px;font-size:50px;opacity:0">Roll 2 dice. Multiply.</div>
+ <div class="panel" style="left:60px;top:450px;width:465px;height:640px"></div>
+ <div class="panel" style="left:555px;top:450px;width:465px;height:640px"></div>
+ <div class="abs h c" style="left:60px;top:480px;width:465px;font-size:38px;letter-spacing:.12em;color:#D6C7FB">PLAYER 1</div>
+ <div class="abs h c" style="left:555px;top:480px;width:465px;font-size:38px;letter-spacing:.12em;color:#D6C7FB">PLAYER 2</div>
+ <div id="dA1" class="die" style="left:105px;top:580px;width:170px;height:170px"></div>
+ <div id="dA2" class="die" style="left:310px;top:580px;width:170px;height:170px"></div>
+ <div id="dB1" class="die" style="left:600px;top:580px;width:170px;height:170px"></div>
+ <div id="dB2" class="die" style="left:805px;top:580px;width:170px;height:170px"></div>
+ <div class="abs eq c" id="eA" style="left:60px;top:820px;width:465px;font-size:80px;opacity:0">4 × 6 = <span class="o">24</span></div>
+ <div class="abs eq c" id="eB" style="left:555px;top:820px;width:465px;font-size:80px;opacity:0">5 × 5 = <span class="o">25</span></div>
+ <div class="abs c" id="wB" style="left:555px;top:960px;width:465px;opacity:0"><span class="tag grn">Wins +1</span></div>
+</div>
+
+<!-- S4 24 game rules -->
+<div class="sc" id="s4"><div class="abs chip">GAME 3 · GRADE 5+</div>
+ <div class="abs h" style="left:60px;top:180px;font-size:120px">The <span class="o">24</span> game</div>
+ <div id="row4" class="abs" style="left:0;top:0;width:1080px;height:1290px"></div>
+ <div class="abs" id="u4a" style="left:60px;top:800px;opacity:0"><span class="tag pur">Use each card 1 time</span></div>
+ <div class="abs h" id="u4b" style="left:60px;top:930px;font-size:110px;opacity:0;letter-spacing:.12em">+ − × ÷</div>
+ <div class="abs" id="u4c" style="left:60px;top:1110px;opacity:0"><span class="tag orn" style="font-size:64px">Make 24</span></div>
+</div>
+
+<!-- S5 24 game example -->
+<div class="sc" id="s5"><div class="abs chip">GAME 3 · EXAMPLE</div>
+ <div id="row5" class="abs" style="left:0;top:0;width:1080px;height:1290px"></div>
+ <div class="abs h" style="left:120px;top:450px;font-size:56px;color:#D6C7FB">Cards 2, 3, 4, 5. Make <span class="o">24</span>.</div>
+ <div class="abs eq" id="q5a" style="left:120px;top:560px;opacity:0">5 + 3 = <span class="p">8</span></div>
+ <div class="abs eq" id="q5b" style="left:120px;top:740px;opacity:0">8 − 2 = <span class="p">6</span></div>
+ <div class="abs eq" id="q5c" style="left:120px;top:920px;opacity:0">6 × 4 = <span class="o" style="font-size:130px">24</span></div>
+</div>
+
+<!-- S6 ask -->
+<div class="sc" id="s6"><div class="abs chip">ASK YOUR CHILD TONIGHT</div>
+ <div class="abs c" id="q6" style="left:90px;top:200px;width:900px;height:900px;background:#fff;border-radius:34px;color:#112F3B;box-shadow:0 18px 50px rgba(0,0,0,.35)">
+  <div style="margin-top:44px;font-size:38px;font-weight:700;letter-spacing:.14em;color:#6941C6">GRADE 5 · THE 24 GAME</div>
+  <div id="row6" style="position:relative;height:300px;margin-top:40px"></div>
+  <div class="h" style="font-size:92px;margin-top:40px">Make <span style="color:#EA4B0D">24</span></div>
+  <div class="h" style="font-size:46px;margin-top:20px;color:#475467">Use each card 1 time.<br>+ − × ÷</div></div>
+ <div class="abs h c" id="cm6" style="left:0;top:1150px;width:1080px;font-size:58px;opacity:0">Comment their answer 👇</div>
+</div>
+
+<!-- S7 end -->
+<div class="sc" id="s7">
+ <div id="e2" class="abs c" style="left:0;top:380px;width:1080px;opacity:0"><img src="logo_light.png" style="height:190px;filter:brightness(0) invert(1)"></div>
+ <div id="e1" class="abs h c" style="left:0;top:660px;width:1080px;font-size:58px;opacity:0">One-on-one maths.<br>Dubai centre + online.</div>
+ <div id="e3" class="abs c" style="left:140px;top:840px;width:800px;padding:26px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);color:#fff;font-weight:700;font-size:42px;white-space:nowrap;box-shadow:0 16px 40px rgba(234,75,13,.35);opacity:0">+ Follow for Dubai maths</div></div>
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;const $=id=>document.getElementById(id);
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9'.]/g,'').replace(/\.$/,'');
+function W(si,w,n=1){const s=TL.scenes[si];let c=0;for(let i=0;i<s.words.length;i++)if(norm(s.words[i])===w&&++c===n)return s.t0+s.w[i];return s.t0;}
+function pop(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`scale(${0.6+0.4*eBack(p)})`;}
+function up(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`translateY(${(1-eOut(p))*50}px)`;}
+const RED={'♥':1,'♦':1};
+function card(id,rank,suit,x,y,w){const h=Math.round(w*1.4);
+ return `<div class="pc${RED[suit]?' red':''}" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px">
+ <div class="r1" style="font-size:${w*0.24}px">${rank}<br><span style="font-family:'DejaVu Sans';font-size:${w*0.18}px">${suit}</span></div>
+ <div class="su" style="font-size:${w*0.5}px">${suit}</div>
+ <div class="r2" style="font-size:${w*0.24}px">${rank}</div></div>`;}
+function backCard(id,x,y,w){return `<div class="pc back" id="${id}" style="left:${x}px;top:${y}px;width:${w}px;height:${Math.round(w*1.4)}px"></div>`;}
+const PIPS={1:[[.5,.5]],2:[[.27,.27],[.73,.73]],3:[[.25,.25],[.5,.5],[.75,.75]],4:[[.27,.27],[.73,.27],[.27,.73],[.73,.73]],5:[[.25,.25],[.75,.25],[.5,.5],[.25,.75],[.75,.75]],6:[[.27,.22],[.73,.22],[.27,.5],[.73,.5],[.27,.78],[.73,.78]]};
+function die(id,n){$(id).innerHTML=PIPS[n].map(p=>`<div class="pip" style="left:${p[0]*100-10}%;top:${p[1]*100-10}%"></div>`).join('');}
+const FAN=[['A','♥'],['7','♠'],['3','♦'],['9','♣'],['4','♥']];
+(()=>{let h='';
+ FAN.forEach((c,i)=>{h+=card('f'+i,c[0],c[1],425+(i-2)*120,760+Math.abs(i-2)*30,230);});
+ h+=`<div id="fd1" class="die" style="left:90px;top:1080px;width:150px;height:150px;transform:rotate(-12deg)"></div><div id="fd2" class="die" style="left:760px;top:1100px;width:130px;height:130px;transform:rotate(14deg)"></div>`;
+ $('fan0').innerHTML=h;die('fd1',6);die('fd2',4);})();
+const G12=[['3','♠'],['8','♥'],['A','♣'],['5','♦'],['9','♠'],['7','♦'],['2','♣'],['4','♥'],['6','♠'],['8','♣'],['5','♥'],['A','♦']];
+function grid12(cont,pre,top){let h='';G12.forEach((c,i)=>{const col=i%4,row=Math.floor(i/4);h+=card(pre+i,c[0],c[1],95+col*230,top+row*262,180);});$(cont).innerHTML=h;}
+grid12('grid1','a',450);grid12('grid2','b',450);
+(()=>{const R=[['2','♥'],['3','♣'],['4','♦'],['5','♠']];let h='';R.forEach((c,i)=>{const x=95+i*230;h+=backCard('k'+i,x,420,190)+card('m'+i,c[0],c[1],x,420,190);});$('row4').innerHTML=h;
+ let g='';R.forEach((c,i)=>{g+=card('n'+i,c[0],c[1],150+i*210,190,160);});$('row5').innerHTML=g;
+ const Q=[['6','♥'],['6','♣'],['3','♠'],['A','♦']];let q='';Q.forEach((c,i)=>{q+=card('o'+i,c[0],c[1],70+i*200,0,160);});$('row6').innerHTML=q;})();
+window.draw=t=>{window._t=t;const S=TL.scenes;
+ S.forEach((s,si)=>{const el=$('s'+si),fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===S.length-1?1:cl((S[si+1].t0-t)/0.25),o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';});
+ for(let i=0;i<5;i++){$('f'+i).style.transform=`rotate(${(i-2)*12}deg) translateY(${Math.sin(t*1.6+i)*6}px)`;}
+ // S1: cards dealt from the start of the scene, rule line on "use"
+ up('r1',W(1,'use')-0.1);
+ for(let i=0;i<12;i++){const e=$('a'+i),a=S[1].t0+0.1+i*0.08,p=cl((t-a)/0.25);e.style.opacity=p;e.style.transform=`translateY(${(1-eOut(p))*-80}px)`;}
+ // S2 pairs
+ const pA=t>=W(2,'3')-0.05,pB=t>=W(2,'4')-0.05;
+ [0,5].forEach(i=>$('b'+i).classList.toggle('glow',pA));[7,8].forEach(i=>$('b'+i).classList.toggle('glow',pB));
+ up('t2a',W(2,'3')-0.05);up('t2b',W(2,'4')-0.05);up('t2c',W(2,'most')-0.1);
+ // S3 dice
+ up('r3',W(3,'roll')-0.1);
+ const roll=W(3,'roll'),land=W(3,'multiply')-0.1;
+ const rnd=k=>1+Math.floor(Math.abs(Math.sin(Math.floor(t*14)*12.9898+k*78.233))*43758.5453)%6;
+ if(t<roll){die('dA1',3);die('dA2',1);die('dB1',2);die('dB2',6);}
+ else if(t<land){die('dA1',rnd(1));die('dA2',rnd(2));die('dB1',rnd(3));die('dB2',rnd(4));}
+ else{die('dA1',4);die('dA2',6);die('dB1',5);die('dB2',5);}
+ ['dA1','dA2','dB1','dB2'].forEach((d,k)=>{const sp=t>=roll&&t<land?Math.sin(t*30+k)*18:0;$(d).style.transform=`rotate(${sp}deg)`;});
+ up('eA',W(3,'4')-0.05);up('eB',W(3,'5',2)-0.05);pop('wB',W(3,'25',2)-0.05);
+ // S4 flip
+ for(let i=0;i<4;i++){const a=W(4,'turn')+i*0.18,p=cl((t-a)/0.3),k=$('k'+i),m=$('m'+i);
+  if(p<0.5){k.style.transform=`scaleX(${1-2*p})`;k.style.opacity=1;m.style.opacity=0;}else{k.style.opacity=0;m.style.opacity=1;m.style.transform=`scaleX(${2*p-1})`;}}
+ up('u4a',W(4,'use')-0.1);up('u4b',W(4,'plus')-0.1);pop('u4c',W(4,'make')-0.05);
+ // S5
+ up('q5a',W(5,'plus')-0.3);up('q5b',W(5,'minus')-0.1);up('q5c',W(5,'times')-0.1);
+ const used=[t>=W(5,'minus'),t>=W(5,'plus'),t>=W(5,'times'),t>=W(5,'plus')];
+ for(let i=0;i<4;i++)$('n'+i).style.opacity=used[i]?0.35:1;
+ // S6
+ pop('q6',S[6].t0+0.05);up('cm6',W(6,'make')+0.6);
+ // S7
+ pop('e2',S[7].t0+0.05);up('e1',S[7].t0+0.25);up('e3',W(7,'follow')+0.2);
+ // captions
+ const el=$('caps');if(t>=S[7].t0-0.05){el.innerHTML='';return;}
+ const Wd=[],Tm=[];S.forEach(s=>s.words.forEach((w,i)=>{Wd.push(w);Tm.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];Wd.forEach((w,i)=>{cur.push(i);if(/[.,?:!]$/.test(w)||(cur.length>=4&&!(/[.,?:!]$/.test(Wd[i+1]||'')&&cur.length<6))){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=Tm[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>Tm[g[g.length-1]]+1.0&&(gi===G.length-1||t<Tm[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=Tm[i]-0.05)ci=i;});
+ el.innerHTML=g.map(i=>{let w=Wd[i].replace(/'/g,'’');return `<span style="display:inline-block;margin:0 9px;opacity:${t>=Tm[i]-0.05?1:0};color:${i===ci?'#FFB36B':'#fff'}">${w}</span>`}).join('');};
+</script></body></html>

@@ -26,6 +26,7 @@ def _lx(ws): return ''.join(LEX[w] for w in ws.split())
 CUSTOM.update({'burj':'bˈʊɹʤ','khalifa':'kəlˈifə','khalifas':'kəlˈifəz','eiffel':'ˈIfəl','kilometres':'kɪlˈɑməɾəɹz',
  '828':_lx('eight hundred and twenty eight'),'10000':_lx('ten thousand'),'80th':_lx('eightieth'),'150th':_lx('one hundred and fiftieth'),
  '124':_lx('a hundred and twenty four'),'555':_lx('five hundred and fifty five'),'hatta':'hˈæɾə'})
+CUSTOM.update({'multiplies':'mˈʌltəplˌIz'})
 CUSTOM.update({'6670':_lx('six thousand six hundred and seventy'),'2012':_lx('twenty twelve')})
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()

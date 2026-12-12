@@ -1,0 +1,60 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "DUBAI PARENTS · WINTER TRAVEL",
+   "title": "Flying to India?\nThe maths session <o>comes too</o>.",
+   "sub": "Online, one-on-one. Step by step.",
+   "img": "../../../photos/stock/unsplash-felirbe-airplane-window.jpg",
+   "credit": "Photo: @felirbe / Unsplash",
+   "pos": "center center"
+  },
+  {
+   "type": "big",
+   "title": "India is 1.5 hours ahead",
+   "value": "4:00 → 5:30 pm",
+   "text": "A 4 pm session in Dubai is 5:30 pm in India.\nSame tutor, same day."
+  },
+  {
+   "type": "step",
+   "n": "1",
+   "title": "Before you fly",
+   "text": "Send us the city and the dates on WhatsApp.\nPick your session times."
+  },
+  {
+   "type": "photo",
+   "img": "bg-04-gbp-021.jpg",
+   "title": "On the day: a <o>live</o> video call",
+   "sub": "One-on-one. Any device with video calls works.",
+   "pos": "center top"
+  },
+  {
+   "type": "chat",
+   "title": "Grade 6, live from India",
+   "parentLabel": "TUTOR",
+   "lines": [
+    {"who": "parent", "text": "What is 0.5 + 0.25?"},
+    {"who": "kid", "text": "0.30?"},
+    {"who": "parent", "text": "Write 0.5 as 0.50. Now add."},
+    {"who": "kid", "text": "0.75!"}
+   ]
+  },
+  {
+   "type": "step",
+   "n": "2",
+   "title": "After the session",
+   "text": "Each student has their own WhatsApp group.\nNotes come there after each session."
+  },
+  {
+   "type": "one",
+   "title": "Tonight, <g>10 minutes</g>:",
+   "text": "Test the laptop camera and microphone. Write the India session time on the calendar."
+  },
+  {
+   "type": "cta",
+   "title": "Save this for <o>your trip</o>.",
+   "text": "One-on-one maths: Dubai centre or online, from any city.",
+   "button": "Save · Share"
+  }
+ ]
+}
