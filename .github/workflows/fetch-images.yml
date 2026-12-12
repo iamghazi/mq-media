@@ -4,7 +4,7 @@
 name: fetch-images
 on:
   push:
-    paths: ['photos/**/urls.txt']
+    paths: ['photos/**/urls.txt', 'footage/**/urls.txt']
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,13 +17,13 @@ jobs:
         run: |
           set -u
           ok=0; bad=0
-          for list in $(find photos -name urls.txt); do
+          for list in $(find photos footage -name urls.txt 2>/dev/null); do
             dir=$(dirname "$list")
             while read -r name url; do
               [ -z "${name:-}" ] && continue
               case "$name" in \#*) continue;; esac
               [ -s "$dir/$name" ] && continue
-              if curl -fsSL --retry 3 -m 60 -o "$dir/$name" "$url"; then ok=$((ok+1)); else bad=$((bad+1)); echo "FAILED $dir/$name"; rm -f "$dir/$name"; fi
+              if curl -fsSL --retry 3 -m 300 -o "$dir/$name" "$url"; then ok=$((ok+1)); else bad=$((bad+1)); echo "FAILED $dir/$name"; rm -f "$dir/$name"; fi
             done < "$list"
           done
           echo "downloaded=$ok failed=$bad"
@@ -31,5 +31,5 @@ jobs:
         run: |
           git config user.name "mq-fetch-images"
           git config user.email "actions@users.noreply.github.com"
-          git add photos
+          git add photos footage 2>/dev/null || git add photos
           git diff --cached --quiet && echo "nothing new" || (git commit -m "Fetch images listed in photos/**/urls.txt" && git push)
