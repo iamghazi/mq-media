@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,66,&H0066D6FF,&H00FFFFFF,&H00261012,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,8,60,60,995,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.13,0:00:01.80,Cap,,0,0,0,,{\k20}Your {\k23}child {\k16}got
+Dialogue: 0,0:00:01.72,0:00:02.22,Cap,,0,0,0,,{\k20}this {\k23}wrong.
+Dialogue: 0,0:00:02.83,0:00:03.43,Cap,,0,0,0,,{\k15}But {\k18}they {\k18}knew
+Dialogue: 0,0:00:03.35,0:00:03.92,Cap,,0,0,0,,{\k15}how {\k12}to {\k21}solve
+Dialogue: 0,0:00:03.84,0:00:04.04,Cap,,0,0,0,,{\k12}it.
+Dialogue: 0,0:00:04.54,0:00:05.25,Cap,,0,0,0,,{\k22}Here's {\k14}the {\k27}question.
+Dialogue: 0,0:00:05.67,0:00:06.59,Cap,,0,0,0,,{\k28}Three {\k32}school {\k24}bags,
+Dialogue: 0,0:00:06.84,0:00:07.97,Cap,,0,0,0,,{\k22}48 {\k50}dirhams {\k33}each.
+Dialogue: 0,0:00:08.16,0:00:08.74,Cap,,0,0,0,,{\k17}How {\k20}much {\k13}in
+Dialogue: 0,0:00:08.66,0:00:08.97,Cap,,0,0,0,,{\k23}total?
+Dialogue: 0,0:00:09.47,0:00:10.82,Cap,,0,0,0,,{\k38}Your {\k45}child {\k45}wrote
+Dialogue: 0,0:00:10.74,0:00:11.14,Cap,,0,0,0,,{\k32}252.
+Dialogue: 0,0:00:11.67,0:00:12.53,Cap,,0,0,0,,{\k27}Let's {\k51}investigate.
+Dialogue: 0,0:00:12.98,0:00:14.87,Cap,,0,0,0,,{\k50}252 {\k90}divided {\k40}by
+Dialogue: 0,0:00:14.79,0:00:15.97,Cap,,0,0,0,,{\k30}3 {\k40}is {\k40}84.
+Dialogue: 0,0:00:16.33,0:00:17.27,Cap,,0,0,0,,{\k20}So {\k25}the {\k40}method
+Dialogue: 0,0:00:17.19,0:00:17.87,Cap,,0,0,0,,{\k25}was {\k35}right.
+Dialogue: 0,0:00:17.79,0:00:18.77,Cap,,0,0,0,,{\k25}The {\k35}child {\k30}just
+Dialogue: 0,0:00:18.69,0:00:19.58,Cap,,0,0,0,,{\k40}copied {\k20}48 {\k20}as
+Dialogue: 0,0:00:19.50,0:00:19.78,Cap,,0,0,0,,{\k20}84.
+Dialogue: 0,0:00:20.36,0:00:21.23,Cap,,0,0,0,,{\k23}In {\k28}our {\k28}BMI
+Dialogue: 0,0:00:21.15,0:00:22.20,Cap,,0,0,0,,{\k40}check, {\k23}we {\k34}call
+Dialogue: 0,0:00:22.12,0:00:22.82,Cap,,0,0,0,,{\k34}this {\k28}CWV:
+Dialogue: 0,0:00:23.11,0:00:24.01,Cap,,0,0,0,,{\k36}Copied {\k14}a {\k32}Wrong
+Dialogue: 0,0:00:23.93,0:00:24.33,Cap,,0,0,0,,{\k32}Value.
+Dialogue: 0,0:00:24.78,0:00:25.85,Cap,,0,0,0,,{\k25}BMI {\k35}means {\k40}Bureau
+Dialogue: 0,0:00:25.77,0:00:27.09,Cap,,0,0,0,,{\k20}of {\k30}Math {\k74}Investigation.
+Dialogue: 0,0:00:27.52,0:00:28.24,Cap,,0,0,0,,{\k23}The {\k23}fix {\k18}is
+Dialogue: 0,0:00:28.16,0:00:29.12,Cap,,0,0,0,,{\k23}one {\k32}small {\k32}habit.
+Dialogue: 0,0:00:29.63,0:00:30.38,Cap,,0,0,0,,{\k27}Before {\k17}you {\k23}solve,
+Dialogue: 0,0:00:30.57,0:00:31.22,Cap,,0,0,0,,{\k24}point {\k13}at {\k20}each
+Dialogue: 0,0:00:31.14,0:00:31.79,Cap,,0,0,0,,{\k27}number {\k13}in {\k17}the
+Dialogue: 0,0:00:31.71,0:00:32.13,Cap,,0,0,0,,{\k34}question.
+Dialogue: 0,0:00:32.83,0:00:33.49,Cap,,0,0,0,,{\k21}Then {\k24}check {\k14}it
+Dialogue: 0,0:00:33.41,0:00:34.04,Cap,,0,0,0,,{\k14}on {\k21}your {\k21}page.
+Dialogue: 0,0:00:34.84,0:00:35.43,Cap,,0,0,0,,{\k19}Want {\k13}to {\k19}know
+Dialogue: 0,0:00:35.35,0:00:35.95,Cap,,0,0,0,,{\k23}which {\k13}of {\k16}the
+Dialogue: 0,0:00:35.87,0:00:36.56,Cap,,0,0,0,,{\k10}6 {\k32}mistakes {\k19}your
+Dialogue: 0,0:00:36.48,0:00:37.01,Cap,,0,0,0,,{\k23}child {\k23}makes?
+Dialogue: 0,0:00:37.51,0:00:38.18,Cap,,0,0,0,,{\k24}Book {\k12}a {\k24}Free
+Dialogue: 0,0:00:38.10,0:00:38.93,Cap,,0,0,0,,{\k28}Maths {\k47}Assessment.
+Dialogue: 0,0:00:39.25,0:00:40.37,Cap,,0,0,0,,{\k55}Message {\k24}us {\k24}on
+Dialogue: 0,0:00:40.29,0:00:40.98,Cap,,0,0,0,,{\k61}WhatsApp.
