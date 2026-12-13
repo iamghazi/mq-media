@@ -1,0 +1,185 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#0E1638}*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;background:linear-gradient(180deg,#0E1638 0%,#23245E 38%,#5B2F7A 62%,#C2563A 82%,#F08A3C 100%)}
+#stars{position:absolute;left:0;top:0;width:1080px;height:700px;background-image:radial-gradient(rgba(255,255,255,.55) 1.4px,transparent 2px),radial-gradient(rgba(255,255,255,.3) 1px,transparent 1.6px);background-size:140px 120px,90px 70px;background-position:20px 30px,60px 10px;opacity:.6}
+#band{position:absolute;left:0;top:1290px;width:1080px;height:630px;background:linear-gradient(180deg,#14163A 0%,#0B0C24 100%);z-index:2;border-top:5px solid #FF7A3D}
+#mark{position:absolute;left:900px;top:70px;height:100px;z-index:9;opacity:.9}
+.abs{position:absolute}.c{text-align:center}.o{color:#FFB547}.p{color:#D6C7FB}.g{color:#5EF0AE}.h{font-weight:700;line-height:1.08}
+.sc{position:absolute;inset:0;opacity:0;z-index:3}
+.chip{left:60px;top:90px;padding:8px 26px;border-radius:999px;background:#EA4B0D;color:#fff;font-weight:700;font-size:28px;letter-spacing:.14em;white-space:nowrap}
+.tag{display:inline-block;padding:12px 30px;border-radius:999px;font-weight:700;font-size:46px;white-space:nowrap;color:#fff;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+.orn{background:linear-gradient(180deg,#FF7A3D,#EA4B0D)}.pur{background:linear-gradient(180deg,#9E77ED,#6941C6)}.grn{background:linear-gradient(180deg,#3DDC97,#12A15F)}
+.card{position:absolute;background:#fff;border-radius:34px;color:#112F3B;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.clock{position:absolute;width:360px;height:360px;border-radius:50%;background:#fff;box-shadow:0 0 0 12px rgba(255,255,255,.18),0 20px 50px rgba(0,0,0,.4)}
+.tk{position:absolute;left:176px;top:14px;width:8px;height:30px;background:#112F3B;border-radius:4px;transform-origin:4px 166px}
+.hand{position:absolute;left:50%;bottom:50%;border-radius:8px;transform-origin:50% 100%}
+.lbl{position:absolute;font-weight:700;font-size:44px;letter-spacing:.12em;text-align:center;width:360px}
+.bar{position:absolute;height:110px;border-radius:24px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:48px;white-space:nowrap}
+.step{position:absolute;left:60px;width:960px;height:200px;background:rgba(255,255,255,.12);border:3px solid rgba(255,255,255,.28);border-radius:30px}
+.step .n{position:absolute;left:30px;top:40px;width:120px;height:120px;border-radius:50%;background:#FF7A3D;font-weight:700;font-size:70px;display:flex;align-items:center;justify-content:center}
+.step .t{position:absolute;left:180px;top:0;height:200px;width:750px;display:flex;align-items:center;font-weight:700;font-size:50px;line-height:1.15}
+.bub{position:absolute;padding:22px 30px;border-radius:26px;font-size:40px;font-weight:600;line-height:1.25;max-width:640px}
+#caps{position:absolute;left:80px;top:1340px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.5);z-index:8}
+</style></head><body><div id="stage">
+<div id="stars"></div><div id="band"></div>
+<img id="mark" src="mark_white.png">
+
+<!-- S0 hook -->
+<div class="sc" id="s0"><div class="abs chip">DUBAI → INDIA · WINTER BREAK</div>
+ <div class="abs h" style="left:60px;top:210px;width:1000px;font-size:112px;white-space:nowrap">Flying to <span class="o">India?</span></div>
+ <div class="abs h" style="left:60px;top:360px;width:960px;font-size:92px">Maths sessions<br><span class="g">come too.</span></div>
+ <svg class="abs" style="left:0;top:560px" width="1080" height="720" viewBox="0 0 1080 720">
+  <path id="arc0" d="M 150 560 Q 540 80 930 480" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="7" stroke-dasharray="4 22" stroke-linecap="round"/>
+  <circle cx="150" cy="560" r="22" fill="#FF7A3D"/><circle cx="150" cy="560" r="40" fill="none" stroke="#FF7A3D" stroke-width="4" opacity=".6"/>
+  <circle cx="930" cy="480" r="22" fill="#5EF0AE"/><circle cx="930" cy="480" r="40" fill="none" stroke="#5EF0AE" stroke-width="4" opacity=".6"/>
+  <text x="150" y="650" fill="#fff" font-family="Poppins" font-weight="700" font-size="50" text-anchor="middle">DUBAI</text>
+  <text x="930" y="570" fill="#fff" font-family="Poppins" font-weight="700" font-size="50" text-anchor="middle">INDIA</text>
+  <g id="plane0"><path d="M -60 0 L 40 -8 Q 70 0 40 8 Z M -10 -6 L -40 -58 L -22 -58 L 22 -6 Z M -10 6 L -40 58 L -22 58 L 22 6 Z M -52 -4 L -66 -30 L -56 -30 L -38 -4 Z M -52 4 L -66 30 L -56 30 L -38 4 Z" fill="#fff"/></g>
+ </svg>
+ <div class="abs" id="lap0" style="left:390px;top:1000px;width:300px;height:250px">
+  <div style="position:absolute;left:30px;top:0;width:240px;height:160px;background:#112F3B;border:10px solid #E4E7EC;border-radius:16px;overflow:hidden">
+   <div style="position:absolute;left:10px;top:12px;width:100px;height:116px;background:#6941C6;border-radius:10px"></div>
+   <div style="position:absolute;left:120px;top:12px;width:100px;height:116px;background:#EA4B0D;border-radius:10px"></div>
+   <div style="position:absolute;left:38px;top:34px;width:44px;height:44px;border-radius:50%;background:#E9D7FE"></div>
+   <div style="position:absolute;left:148px;top:34px;width:44px;height:44px;border-radius:50%;background:#FFD6B8"></div></div>
+  <div style="position:absolute;left:0;top:160px;width:300px;height:22px;background:#E4E7EC;border-radius:0 0 18px 18px"></div></div>
+</div>
+
+<!-- S1 clocks -->
+<div class="sc" id="s1"><div class="abs chip">TIME DIFFERENCE</div>
+ <div class="abs h" style="left:60px;top:190px;width:960px;font-size:84px">India is <span class="o">1½ hours</span><br>ahead of Dubai</div>
+ <div class="clock" id="cA" style="left:90px;top:520px"></div>
+ <div class="clock" id="cB" style="left:630px;top:520px"></div>
+ <div class="lbl" style="left:90px;top:910px">DUBAI</div><div class="lbl" style="left:630px;top:910px">INDIA</div>
+ <div class="abs h c" id="tA" style="left:90px;top:975px;width:360px;font-size:80px">4:00 <span style="font-size:50px">pm</span></div>
+ <div class="abs h c o" id="tB" style="left:630px;top:975px;width:360px;font-size:80px;opacity:0">5:30 <span style="font-size:50px">pm</span></div>
+ <div class="abs h c" style="left:450px;top:640px;width:180px;font-size:90px" id="arr1">→</div>
+ <div class="abs c" id="g1" style="left:0;top:1140px;width:1080px;opacity:0"><span class="tag pur">+1 hour 30 minutes</span></div>
+</div>
+
+<!-- S2 Kochi example -->
+<div class="sc" id="s2"><div class="abs chip">EXAMPLE · GRADE 7</div>
+ <div class="abs h" style="left:60px;top:190px;width:960px;font-size:88px">In <span class="g">Kochi</span><br>for the break</div>
+ <div class="card" id="k2" style="left:90px;top:470px;width:900px;height:620px">
+  <div style="position:absolute;left:50px;top:44px;font-size:36px;font-weight:700;letter-spacing:.14em;color:#6941C6">MATHS SESSION · GRADE 7</div>
+  <div style="position:absolute;left:50px;top:120px;font-size:44px;font-weight:600;color:#667085">Before (Dubai time)</div>
+  <div id="old2" style="position:absolute;left:50px;top:175px;font-size:110px;font-weight:700;color:#112F3B">4:00 pm</div>
+  <div id="strike2" style="position:absolute;left:44px;top:250px;height:12px;width:0;background:#D92D20;border-radius:6px"></div>
+  <div style="position:absolute;left:50px;top:340px;font-size:44px;font-weight:600;color:#667085">Now (Kochi time)</div>
+  <div id="new2" style="position:absolute;left:50px;top:395px;font-size:130px;font-weight:700;color:#EA4B0D;opacity:0">5:30 pm</div>
+  <div style="position:absolute;right:50px;top:120px;width:150px;height:150px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#12A15F"></div>
+  <div style="position:absolute;right:98px;top:168px;width:54px;height:54px;border-radius:50%;background:#fff"></div></div>
+ <div class="abs c" id="g2" style="left:0;top:1140px;width:1080px;opacity:0"><span class="tag grn">Same session, new clock</span></div>
+</div>
+
+<!-- S3 online hours -->
+<div class="sc" id="s3"><div class="abs chip">ONLINE HOURS · EVERY DAY</div>
+ <div class="abs h" style="left:60px;top:190px;width:960px;font-size:92px">Online hours</div>
+ <div class="abs h p" style="left:60px;top:330px;font-size:46px">Same hours. Two clocks.</div>
+ <div class="abs h" style="left:60px;top:470px;font-size:46px;letter-spacing:.12em">DUBAI</div>
+ <div class="bar" id="b3a" style="left:60px;top:540px;width:780px;background:linear-gradient(90deg,#FF7A3D,#EA4B0D)">9:00 am – 5:00 pm</div>
+ <div class="abs h" id="l3b" style="left:60px;top:760px;font-size:46px;letter-spacing:.12em;opacity:0">INDIA</div>
+ <div class="bar" id="b3b" style="left:240px;top:830px;width:780px;background:linear-gradient(90deg,#3DDC97,#12A15F);opacity:0">10:30 am – 6:30 pm</div>
+ <div class="abs h c" id="s3n" style="left:0;top:1060px;width:1080px;font-size:46px;opacity:0;color:#FFE3C8">Pick a time inside these hours.</div>
+</div>
+
+<!-- S4 live one-on-one -->
+<div class="sc" id="s4"><div class="abs chip">HOW IT WORKS</div>
+ <div class="abs h" style="left:60px;top:190px;width:960px;font-size:92px">Live. <span class="o">One-on-one.</span></div>
+ <div class="abs" id="lap4" style="left:140px;top:380px;width:800px;height:560px">
+  <div style="position:absolute;left:60px;top:0;width:680px;height:440px;background:#112F3B;border:20px solid #E4E7EC;border-radius:30px;overflow:hidden">
+   <div style="position:absolute;left:20px;top:20px;width:300px;height:360px;background:linear-gradient(180deg,#9E77ED,#6941C6);border-radius:20px"></div>
+   <div style="position:absolute;left:340px;top:20px;width:300px;height:360px;background:linear-gradient(180deg,#FF9A5C,#EA4B0D);border-radius:20px"></div>
+   <div style="position:absolute;left:110px;top:90px;width:120px;height:120px;border-radius:50%;background:#E9D7FE"></div><div style="position:absolute;left:80px;top:220px;width:180px;height:110px;border-radius:90px 90px 0 0;background:#E9D7FE"></div>
+   <div style="position:absolute;left:430px;top:90px;width:120px;height:120px;border-radius:50%;background:#FFD6B8"></div><div style="position:absolute;left:400px;top:220px;width:180px;height:110px;border-radius:90px 90px 0 0;background:#FFD6B8"></div>
+   <div style="position:absolute;left:36px;top:330px;font-size:30px;font-weight:700">TUTOR</div><div style="position:absolute;left:356px;top:330px;font-size:30px;font-weight:700">YOUR CHILD</div>
+   <div id="live4" style="position:absolute;left:250px;top:32px;padding:4px 16px;border-radius:10px;background:#D92D20;font-size:26px;font-weight:700">● LIVE</div></div>
+  <div style="position:absolute;left:0;top:440px;width:800px;height:40px;background:#E4E7EC;border-radius:0 0 30px 30px"></div></div>
+ <div class="abs c" id="g4" style="left:0;top:1000px;width:1080px;opacity:0"><span class="tag pur">Any device with video calls</span></div>
+</div>
+
+<!-- S5 WhatsApp group -->
+<div class="sc" id="s5"><div class="abs chip">EACH STUDENT</div>
+ <div class="abs h" style="left:60px;top:190px;width:960px;font-size:84px">Own <span class="g">WhatsApp</span> group</div>
+ <div class="card" id="w5" style="left:140px;top:380px;width:800px;height:760px;background:#ECE5DD;overflow:hidden">
+  <div style="position:absolute;left:0;top:0;width:800px;height:130px;background:#075E54;color:#fff;display:flex;align-items:center;padding-left:40px;font-weight:700;font-size:40px">
+   <div style="width:80px;height:80px;border-radius:50%;background:#25D366;margin-right:26px"></div>Maths · Grade 7</div>
+  <div class="bub" id="m5a" style="left:30px;top:180px;background:#fff;opacity:0">Today's session:<br><b>5:30 pm</b> India time ✅</div>
+  <div class="bub" id="m5b" style="right:30px;top:420px;background:#DCF8C6;opacity:0">Thank you 👍</div>
+  <div class="bub" id="m5c" style="left:30px;top:570px;background:#fff;opacity:0">See you on the call!</div></div>
+</div>
+
+<!-- S6 offer -->
+<div class="sc" id="s6"><div class="abs chip">NEW TO MATH QUOTIENT?</div>
+ <div class="abs h c" id="o6a" style="left:0;top:300px;width:1080px;font-size:46px;letter-spacing:.2em;color:#FFB547">START HERE</div>
+ <div class="card c" id="o6" style="left:90px;top:400px;width:900px;height:560px">
+  <div style="margin-top:60px;display:inline-block;padding:10px 34px;border-radius:999px;background:#12A15F;color:#fff;font-weight:700;font-size:44px;letter-spacing:.1em">FREE</div>
+  <div class="h" style="font-size:96px;margin-top:40px">Maths<br>Assessment</div>
+  <div style="font-size:42px;font-weight:600;color:#6941C6;margin-top:36px">BMI = Bureau of Math Investigation</div></div>
+ <div class="abs c" id="g6" style="left:0;top:1030px;width:1080px;opacity:0"><span class="tag orn">Dubai centre or online</span></div>
+</div>
+
+<!-- S7 steps -->
+<div class="sc" id="s7"><div class="abs chip">FREE MATHS ASSESSMENT · ONLINE</div>
+ <div class="abs h" style="left:60px;top:190px;width:960px;font-size:84px">3 steps on <span class="g">WhatsApp</span></div>
+ <div class="step" id="p7a" style="top:380px;opacity:0"><div class="n">1</div><div class="t">We send the sheet on WhatsApp.</div></div>
+ <div class="step" id="p7b" style="top:610px;opacity:0"><div class="n">2</div><div class="t">Your child sends it back.</div></div>
+ <div class="step" id="p7c" style="top:840px;opacity:0"><div class="n" style="background:#12A15F">3</div><div class="t">Results + the reason for each mistake.</div></div>
+</div>
+
+<!-- S8 end -->
+<div class="sc" id="s8">
+ <div id="e2" class="abs c" style="left:0;top:200px;width:1080px;opacity:0"><img src="logo_light.png" style="height:170px;filter:brightness(0) invert(1)"></div>
+ <div id="e1" class="abs h c" style="left:0;top:440px;width:1080px;font-size:56px;opacity:0">Book the Free Maths Assessment</div>
+ <div id="e4" class="abs c" style="left:90px;top:560px;width:900px;padding:34px 20px;border-radius:34px;background:#25D366;color:#fff;font-weight:700;font-size:64px;white-space:nowrap;box-shadow:0 16px 40px rgba(0,0,0,.35);opacity:0">WhatsApp<br>+971 58 579 1397</div>
+ <div id="e5" class="abs h c" style="left:0;top:860px;width:1080px;font-size:48px;opacity:0">One-on-one. Dubai centre or online.</div>
+ <div id="e3" class="abs c" style="left:190px;top:1010px;width:700px;padding:24px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);color:#fff;font-weight:700;font-size:42px;white-space:nowrap;box-shadow:0 16px 40px rgba(234,75,13,.35);opacity:0">+ Follow for Dubai maths</div></div>
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;const $=id=>document.getElementById(id);
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9'.:]/g,'').replace(/[.:]$/,'');
+function W(si,w,n=1){const s=TL.scenes[si];let c=0;for(let i=0;i<s.words.length;i++)if(norm(s.words[i])===w&&++c===n)return s.t0+s.w[i];return s.t0;}
+function pop(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`scale(${0.6+0.4*eBack(p)})`;}
+function up(id,at,d=.35){const e=$(id),p=cl((window._t-at)/d);e.style.opacity=p;e.style.transform=`translateY(${(1-eOut(p))*50}px)`;}
+function clockFace(id){let h='';for(let i=0;i<12;i++)h+=`<div class="tk" style="transform:rotate(${i*30}deg)"></div>`;
+ h+=`<div class="hand" id="${id}h" style="width:16px;height:100px;margin-left:-8px;background:#112F3B"></div><div class="hand" id="${id}m" style="width:10px;height:140px;margin-left:-5px;background:#EA4B0D"></div><div style="position:absolute;left:162px;top:162px;width:36px;height:36px;border-radius:50%;background:#112F3B"></div>`;$(id).innerHTML=h;}
+clockFace('cA');clockFace('cB');
+function setClock(id,mins){$(id+'h').style.transform=`rotate(${(mins/60)*30}deg)`;$(id+'m').style.transform=`rotate(${(mins%60)*6}deg)`;}
+// quadratic bezier point for the plane
+function qb(p0,p1,p2,u){const a=(1-u)*(1-u),b=2*(1-u)*u,c=u*u;return [a*p0[0]+b*p1[0]+c*p2[0],a*p0[1]+b*p1[1]+c*p2[1]];}
+window.draw=t=>{window._t=t;const S=TL.scenes;
+ S.forEach((s,si)=>{const el=$('s'+si),fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===S.length-1?1:cl((S[si+1].t0-t)/0.25),o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';});
+ // S0 plane on the arc: starts at 55% (visible at frame 0), flies on
+ const u=Math.min(0.92,0.55+0.08*t),P=qb([150,560],[540,80],[930,480],u),P2=qb([150,560],[540,80],[930,480],u+0.01);
+ const ang=Math.atan2(P2[1]-P[1],P2[0]-P[0])*180/Math.PI;$('plane0').setAttribute('transform',`translate(${P[0]},${P[1]}) rotate(${ang}) scale(1.25)`);
+ $('lap0').style.transform=`translateY(${Math.sin(t*2)*6}px)`;
+ // S1 clocks
+ setClock('cA',16*60);const tb=W(1,'5:30')-0.1,p1=cl((t-tb)/0.8);setClock('cB',16*60+90*eOut(p1));
+ up('tB',tb);pop('g1',tb+0.6);
+ // S2 strike + new time
+ const st=W(2,'session')-0.2;$('strike2').style.width=(cl((t-st)/0.35)*470)+'px';pop('new2',W(2,'5:30')-0.1);up('g2',W(2,'5:30')+0.7);
+ // S3 bars
+ const ba=$('b3a'),pa=cl((t-(S[3].t0+0.2))/0.5);ba.style.clipPath=`inset(0 ${100-100*eOut(pa)}% 0 0)`;
+ up('l3b',W(3,'that')-0.2);const pb=cl((t-(W(3,'that')-0.1))/0.5);$('b3b').style.opacity=pb>0?1:0;$('b3b').style.clipPath=`inset(0 ${100-100*eOut(pb)}% 0 0)`;
+ up('s3n',W(3,'india')+0.3);
+ // S4
+ pop('lap4',S[4].t0+0.05);$('live4').style.opacity=0.6+0.4*Math.abs(Math.sin(t*3));up('g4',W(4,'any')-0.1);
+ // S5
+ pop('w5',S[5].t0+0.05);up('m5a',S[5].t0+0.4);up('m5b',S[5].t0+1.2);up('m5c',S[5].t0+2.0);
+ // S6
+ up('o6a',S[6].t0+0.1);pop('o6',W(6,'start')-0.1);up('g6',W(6,'bmi')+1.6);
+ // S7
+ up('p7a',W(7,'we')-0.1);up('p7b',W(7,'your')-0.1);up('p7c',W(7,'share')-0.1);
+ // S8
+ pop('e2',S[8].t0+0.05);up('e1',W(8,'book')-0.1);pop('e4',W(8,'whatsapp')-0.1);up('e5',W(8,'number')+0.3);up('e3',W(8,'screen')+0.5);
+ // captions
+ const el=$('caps');
+ const Wd=[],Tm=[];S.forEach(s=>s.words.forEach((w,i)=>{Wd.push(w);Tm.push(s.t0+s.w[i]);}));
+ const endp=w=>/[,?!]$/.test(w)||(/\.$/.test(w)&&!/^(a|p)\.m\.$/.test(w))||(/[.]$/.test(w)&&/^(a|p)\.m\.$/.test(w)&&false);
+ const G=[];let cur=[];Wd.forEach((w,i)=>{cur.push(i);if(endp(w)||/:$/.test(w)||(cur.length>=4&&!(endp(Wd[i+1]||'')&&cur.length<6))){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=Tm[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>Tm[g[g.length-1]]+1.0&&(gi===G.length-1||t<Tm[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=Tm[i]-0.05)ci=i;});
+ el.innerHTML=g.map(i=>{let w=Wd[i].replace(/'/g,'’').replace(/^a\.m\.?/,'am'+(Wd[i].endsWith('m.,')?',':'')).replace(/^p\.m\.?/,'pm'+(/,$/.test(Wd[i])?',':''));return `<span style="display:inline-block;margin:0 9px;opacity:${t>=Tm[i]-0.05?1:0};color:${i===ci?'#FFB36B':'#fff'}">${w}</span>`}).join('');};
+</script></body></html>
