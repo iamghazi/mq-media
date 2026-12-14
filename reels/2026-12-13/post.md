@@ -28,7 +28,7 @@ On-screen at frame 0: "Winter break starts tomorrow. 3 maths games. No screens."
 8. Follow for more maths from Dubai.
 
 ## Instagram caption
-Dubai winter break starts tomorrow: 3 maths games with no screens. You need only a deck of cards and 2 dice. 🃏🎲
+Dubai winter break starts today: 3 maths games with no screens. You need only a deck of cards and 2 dice. 🃏🎲
 
 🔸 Make 10 (Grades 2–3): use the cards from ace to 9 (ace = 1). Put 12 cards face up. Find 2 cards that add up to 10, like 3 + 7 or 4 + 6. Most pairs wins.
 🔸 Dice war (Grades 3–5): each player rolls 2 dice and multiplies. 4 × 6 = 24, 5 × 5 = 25. The bigger answer wins the point.
@@ -59,3 +59,6 @@ Math Quotient, Dubai: one-on-one maths sessions at our centre and online. https:
 - Winter break: Dubai private schools (September start) off Mon 14 Dec 2026 to Sun 3 Jan 2027, back Mon 4 Jan. Gulf News https://gulfnews.com/living-in-uae/education/uae-school-winter-break-2026-2027-calendar-1.500733406 ; What's On https://whatson.ae/2026/11/uae-school-winter-break-2026-2027-key-dates-to-know/ . "Starts tomorrow" is true on 13 Dec only (April-start schools differ).
 - All maths checked in Python (src/check_24_game.py, plus a full search: 2,3,4,5 has 40 ways to make 24; 6,6,3,1 has 82).
 - No history or other numbers in the Reel.
+
+## v2, 14 Dec 2026 (posted a day late, Ghazi: "post 13 dec posts within the next hr")
+mq-screen-free-games-v2.mp4 (54.7 s, -14.2 LUFS): only the first line changed, "Winter break starts tomorrow." → "Winter break starts today." (true on Mon 14 Dec, day 1 of the break). Frame 0 and frames at 16.6, 28, 46 s checked in the final mp4. Caption first line changed the same way.
