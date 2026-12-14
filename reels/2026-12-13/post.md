@@ -62,3 +62,4 @@ Math Quotient, Dubai: one-on-one maths sessions at our centre and online. https:
 
 ## v2, 14 Dec 2026 (posted a day late, Ghazi: "post 13 dec posts within the next hr")
 mq-screen-free-games-v2.mp4 (54.7 s, -14.2 LUFS): only the first line changed, "Winter break starts tomorrow." → "Winter break starts today." (true on Mon 14 Dec, day 1 of the break). Frame 0 and frames at 16.6, 28, 46 s checked in the final mp4. Caption first line changed the same way.
+YouTube version (19 Dec): mq-screen-free-games-yt.mp4 (54.3 s, -14.1 LUFS): first line "Winter break is here." so it stays true on 19 Dec. Frames 0, 16.6, 28, 46 s checked.
