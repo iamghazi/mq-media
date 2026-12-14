@@ -1,0 +1,84 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "DUBAI PARENTS · TEST PAPER DAY",
+   "title": "Grade 7 test\ncomes home: <o>62%</o>.",
+   "sub": "Say this first. Then find the lost marks.",
+   "img": "bg-01-unsplash-chris-liverani-math-exam-pencil.jpg",
+   "credit": "Photo: Chris Liverani / Unsplash"
+  },
+  {
+   "type": "chat",
+   "title": "<o>1.</o> Say this first",
+   "lines": [
+    {
+     "who": "kid",
+     "text": "I got 62%. I'm bad at maths."
+    },
+    {
+     "who": "parent",
+     "text": "Thank you for showing me."
+    },
+    {
+     "who": "parent",
+     "text": "Let's find where the marks went. Together."
+    }
+   ]
+  },
+  {
+   "type": "one",
+   "title": "Don't start with:",
+   "text": "<r>“Why not 90%?”</r>\nLook at the paper, not the grade."
+  },
+  {
+   "type": "big",
+   "title": "31 out of 50 = 62%",
+   "value": "19",
+   "text": "marks lost. Mark them with a pencil, one by one."
+  },
+  {
+   "type": "list",
+   "title": "<o>2.</o> Where the 19 marks went",
+   "items": [
+    "Ratio questions: <o>10 marks</o>",
+    "Copied a number wrong: <o>3</o>",
+    "Other questions: <o>6</o>"
+   ]
+  },
+  {
+   "type": "chat",
+   "title": "Q7: Share AED 60 in the ratio 2:3",
+   "lines": [
+    {
+     "who": "kid",
+     "text": "AED 30 and AED 20."
+    },
+    {
+     "who": "parent",
+     "text": "Add them. 60?"
+    },
+    {
+     "who": "kid",
+     "text": "No, 50!"
+    },
+    {
+     "who": "parent",
+     "text": "5 parts: 60 ÷ 5 = 12.\nAED 24 and AED 36."
+    }
+   ]
+  },
+  {
+   "type": "step",
+   "n": "3",
+   "title": "Tonight, 10 minutes",
+   "text": "Ask: “Share AED 50 in the ratio 2:3.”\nCheck: AED 20 + AED 30 = AED 50 <g>✓</g>"
+  },
+  {
+   "type": "cta",
+   "title": "Save this for the <o>next test</o>",
+   "text": "Share it with a Dubai parent.\nOne-on-one maths: our Dubai centre or online.",
+   "button": "Save · Share"
+  }
+ ]
+}
