@@ -1,0 +1,71 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "DUBAI PARENTS · JEE MAIN, 20 JAN",
+"title": "Mock test: <r>30/100</r> in maths.\n5 weeks left.",
+"sub": "What do you say tonight?",
+"img": "../../../photos/stock/unsplash-kevin-alloni-desk-lamp-night.jpg",
+"credit": "Photo: Kevin Yudhistira Alloni / Unsplash"
+},
+{
+"type": "chat",
+"title": "<o>Say 1 + 2:</o> thank them, ask for the paper",
+"lines": [
+{
+"who": "kid",
+"text": "30 in maths. I'm going to fail JEE."
+},
+{
+"who": "parent",
+"text": "Thank you for telling me. Can I see the paper?"
+}
+],
+"kidLabel": "YOUR TEEN"
+},
+{
+"type": "one",
+"title": "<r>Don't say:</r> “Your cousin got 90.”",
+"text": "Comparing ends the talk. Look at the paper, not the score."
+},
+{
+"type": "big",
+"title": "Where did the 30 come from?",
+"value": "36 − 6 = 30",
+"text": "9 right × 4 = 36\n6 wrong × −1 = −6\n10 blank = 0"
+},
+{
+"type": "list",
+"title": "Example mock: right answers by chapter",
+"items": [
+"Calculus 2/8",
+"Algebra 3/7",
+"Coordinate geometry 3/5",
+"Vectors, 3D 1/3",
+"Other 0/2"
+]
+},
+{
+"type": "chat",
+"title": "<o>Say 3:</o> pick one chapter",
+"lines": [
+{
+"who": "parent",
+"text": "Calculus lost the most marks. Shall we start there this week?"
+}
+],
+"text": "One chapter a week. Not the whole syllabus."
+},
+{
+"type": "one",
+"title": "<o>Tonight, 10 minutes:</o> circle the 6 wrong answers.",
+"text": "Ask: “Did I not know it, or did I guess?”"
+},
+{
+"type": "cta",
+"title": "Save this for <o>mock test night</o>",
+"text": "Share it with a JEE parent. One-on-one JEE Main maths at our Dubai centre or online.",
+"button": "Save · Share"
+}
+]
+}
