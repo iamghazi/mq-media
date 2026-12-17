@@ -20,6 +20,7 @@ Reel frames used as GBP cards are not photos and are not listed.
 | gbp-021 | 14 Dec 2026 | Carousel "Flying to India? The maths session comes too." (carousels/2026-12-13/india-online/) | slide 4 (bg-04-gbp-021.jpg) | founder on a video call with a headset, no child |
 | unsplash-chris-liverani-math-exam-pencil | 15 Dec 2026 | Carousel "Grade 7 test comes home: 62%." (carousels/2026-12-15/grade7-test-62/) | slide 1 cover | Photo: Chris Liverani / Unsplash |
 | unsplash-kelly-sikkema-comp-book-pencils | 16 Dec 2026 | Carousel "Winter Maths Challenge #1" (carousels/2026-12-16/winter-challenge-1/) | slide 1 cover | Photo: Kelly Sikkema / Unsplash |
+| unsplash-kevin-alloni-desk-lamp-night | 17 Dec 2026 | Carousel "Mock test: 30/100 in maths" (carousels/2026-12-17/jee-mock-30/) | slide 1 cover | Photo: Kevin Yudhistira Alloni / Unsplash |
 
 Downloaded but not used yet: unsplash-damian-kamp-burj-khalifa-palms, unsplash-eliza-cemme-reading-in-car.
 Posts before 9 Dec (5–8 Dec carousels, older Reels) used no library photos. The 7 Dec Ridhima carousel used her own student-story slides (not from this library).
