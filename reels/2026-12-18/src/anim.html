@@ -1,0 +1,158 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#1A1020}
+*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;
+ background:radial-gradient(ellipse 70% 40% at 50% 8%,#6B3F2A 0%,#3A2233 40%,#1A1020 100%)}
+.lamp{position:absolute;left:290px;top:-260px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,206,120,.55),rgba(255,206,120,0) 70%)}
+.table{position:absolute;left:0;right:0;top:1640px;bottom:0;background:linear-gradient(180deg,#7A4A2C,#4E2E1B);border-top:6px solid #9A6440}
+.table:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 3px,transparent 3px 90px)}
+#mark{position:absolute;left:52px;top:80px;height:96px;z-index:5}
+#tag{position:absolute;right:52px;top:100px;z-index:5;padding:10px 22px;border-radius:10px;border:3px solid #FFCE78;color:#FFCE78;font-weight:700;font-size:26px;letter-spacing:.14em;background:rgba(255,206,120,.08)}
+.sc{position:absolute;inset:0;opacity:0}
+.el{position:absolute;opacity:0}
+.c{text-align:center}
+.o{color:#FF7A3D}.g{color:#3DDC97}.y{color:#FFCE78}.p{color:#C9A7FF}
+.h{font-weight:700;line-height:1.08}
+.chip{left:50%;top:230px;transform:translateX(-50%);padding:10px 28px;border-radius:10px;background:#FFCE78;color:#2A1620;font-weight:700;font-size:27px;letter-spacing:.14em;white-space:nowrap}
+.bub{background:#fff;color:#2A1620;border-radius:40px;padding:26px 40px;font-weight:700;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.bub:after{content:'';position:absolute;left:90px;bottom:-34px;border:20px solid transparent;border-top:30px solid #fff;border-left:30px solid #fff}
+.bub.r:after{left:auto;right:90px;border-left:20px solid transparent;border-right:30px solid #fff}
+.book{background:#FFFDF6;color:#2A2A3A;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.55);
+ background-image:linear-gradient(90deg,transparent 88px,rgba(234,75,13,.45) 88px,rgba(234,75,13,.45) 91px,transparent 91px),repeating-linear-gradient(180deg,transparent 0 58px,rgba(70,120,200,.22) 58px 60px)}
+.book .hd{position:absolute;left:120px;top:20px;font-weight:700;font-size:28px;color:#7A6A80;letter-spacing:.08em}
+.ln{position:absolute;left:120px;right:40px;font-weight:600;font-size:46px;line-height:60px;white-space:nowrap}
+.hl{background:rgba(255,206,120,.75);border-radius:8px;padding:0 6px}
+.pen{font-family:'Comic Sans MS','Segoe Print',cursive;color:#1D4ED8;font-weight:700}
+.qcard{left:90px;width:900px;padding:26px 34px;border-radius:26px;background:linear-gradient(180deg,#7F56D9,#6941C6);box-shadow:0 20px 50px rgba(105,65,198,.45)}
+.qcard .n{font-size:28px;letter-spacing:.2em;font-weight:700;color:#E9D7FE}
+.qcard .t{font-size:62px;font-weight:700;line-height:1.1;margin-top:4px}
+.pill{padding:18px 30px;border-radius:999px;background:rgba(255,255,255,.1);border:3px solid rgba(255,206,120,.7);font-weight:700;font-size:50px;white-space:nowrap}
+.ans{border-radius:28px;padding:20px 30px;text-align:center;border:6px solid #3DDC97;background:rgba(61,220,151,.13)}
+#caps{position:absolute;left:80px;top:1320px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.85);z-index:6}
+</style></head><body><div id="stage"><div class="lamp"></div><div class="table"></div><img id="mark" src="mark_white.png"><div id="tag">HOMEWORK HELP</div>
+
+<!-- S0 hook -->
+<div class="sc" id="s0">
+ <div class="el chip" data-at="0" data-fx="fade">7 PM · GRADE 4 HOMEWORK</div>
+ <div class="el bub h c" data-at="0" data-fx="pop" style="left:110px;top:300px;width:860px;font-size:92px;white-space:nowrap">“I don’t get it!”</div>
+ <div class="el h c" data-at="0" data-fx="up" style="left:0;top:520px;width:1080px;font-size:74px">Don’t solve it.<br><span class="o">Ask 3 questions.</span></div>
+ <div class="el book" data-at="0" data-fx="pop" style="left:110px;top:760px;width:860px;height:500px">
+  <div class="hd">GRADE 4 · WORD PROBLEMS · Q6</div>
+  <div class="ln" style="top:118px">A box has 24 dates.</div>
+  <div class="ln" style="top:178px">Mum buys 3 boxes.</div>
+  <div class="ln" style="top:238px">The family eats 18.</div>
+  <div class="ln" style="top:298px">How many dates are left?</div>
+  <div class="ln pen" style="top:378px;font-size:54px;color:#C0392B">??</div>
+ </div>
+</div>
+
+<!-- S1 the question -->
+<div class="sc" id="s1">
+ <div class="el chip" data-at="0" data-fx="fade">THE QUESTION · GRADE 4</div>
+ <div class="el book" data-at="0.05" data-fx="left" style="left:110px;top:320px;width:860px;height:420px">
+  <div class="hd">GRADE 4 · WORD PROBLEMS · Q6</div>
+  <div class="el ln" data-at="w:box" data-fx="fade" style="top:118px">A box has <b>24</b> dates.</div>
+  <div class="el ln" data-at="w:mum" data-fx="fade" style="top:178px">Mum buys <b>3</b> boxes.</div>
+  <div class="el ln" data-at="w:family" data-fx="fade" style="top:238px">The family eats <b>18</b>.</div>
+  <div class="el ln" data-at="w:how" data-fx="fade" style="top:298px">How many dates are left?</div>
+ </div>
+ <div class="el" data-at="w:buys" data-fx="up" style="left:90px;top:800px;width:900px;display:flex;justify-content:space-between" id="boxes"></div>
+ <div class="el c" data-at="w:eats" data-fx="pop" style="left:340px;top:1110px;width:400px;font-weight:700;font-size:54px;color:#FF8F8F">− 18 eaten</div>
+</div>
+
+<!-- S2 Q1 -->
+<div class="sc" id="s2">
+ <div class="el qcard" data-at="0" data-fx="left" style="top:260px"><div class="n">QUESTION 1</div><div class="t">What does it ask?</div></div>
+ <div class="el book" data-at="0.05" data-fx="fade" style="left:110px;top:520px;width:860px;height:300px">
+  <div class="hd">Q6</div>
+  <div class="ln" style="top:118px">The family eats 18.</div>
+  <div class="ln" style="top:178px"><span class="hl">How many dates are left?</span></div>
+ </div>
+ <div class="el bub r c" data-at="w:let" data-fx="pop" style="left:220px;top:900px;width:760px;font-size:50px">Child: “How many<br>dates are left.”</div>
+</div>
+
+<!-- S3 Q2 -->
+<div class="sc" id="s3">
+ <div class="el qcard" data-at="0" data-fx="left" style="top:260px"><div class="n">QUESTION 2</div><div class="t">What do you know?</div></div>
+ <div class="el pill" data-at="w:3" data-fx="left" style="left:150px;top:560px">📦 3 boxes</div>
+ <div class="el pill" data-at="w:24" data-fx="left" style="left:150px;top:720px">24 dates in each box</div>
+ <div class="el pill" data-at="w:18" data-fx="left" style="left:150px;top:880px;border-color:#FF8F8F">18 eaten</div>
+</div>
+
+<!-- S4 Q3 -->
+<div class="sc" id="s4">
+ <div class="el qcard" data-at="0" data-fx="left" style="top:260px"><div class="n">QUESTION 3</div><div class="t">What can you do first?</div></div>
+ <div class="el h c" data-at="w:find" data-fx="up" style="left:0;top:540px;width:1080px;font-size:56px">Find <span class="y">all</span> the dates</div>
+ <div class="el" data-at="0.3" data-fx="up" style="left:90px;top:640px;width:900px;display:flex;justify-content:space-between" id="boxes2"></div>
+ <div class="el ans h" data-at="w:72" data-fx="pop" style="left:190px;top:960px;width:700px;font-size:110px">3 × 24 = <span class="g">72</span></div>
+</div>
+
+<!-- S5 child does it -->
+<div class="sc" id="s5">
+ <div class="el chip" data-at="0" data-fx="fade">YOUR CHILD’S STEP</div>
+ <div class="el book" data-at="0.05" data-fx="pop" style="left:110px;top:330px;width:860px;height:520px">
+  <div class="hd">Q6 · WORKING</div>
+  <div class="ln pen" style="top:118px;font-size:56px">3 × 24 = 72</div>
+  <div class="el ln pen" data-at="w:take" data-fx="fade" style="top:238px;font-size:72px">72 − 18 = <span style="color:#1F9E68">54</span></div>
+  <div class="el ln pen" data-at="w:54" data-fx="pop" style="top:370px;font-size:56px;color:#1F9E68">54 dates left ✓</div>
+ </div>
+ <div class="el c" data-at="w:found" data-fx="up" style="left:140px;top:930px;width:800px;padding:22px;border-radius:22px;background:rgba(61,220,151,.14);border:4px solid #3DDC97;font-weight:700;font-size:52px">Your child found it.<br><span class="g">Not you.</span></div>
+</div>
+
+<!-- S6 still stuck -->
+<div class="sc" id="s6">
+ <div class="el chip" data-at="0" data-fx="fade">STILL STUCK?</div>
+ <div class="el h c" data-at="0.05" data-fx="up" style="left:0;top:330px;width:1080px;font-size:66px">Try <span class="y">small numbers</span> first</div>
+ <div class="el book" data-at="w:show" data-fx="pop" style="left:110px;top:480px;width:860px;height:360px">
+  <div class="hd">YOUR OWN EXAMPLE</div>
+  <div class="ln" style="top:118px">2 boxes of 5 = <b>10</b></div>
+  <div class="ln" style="top:178px">Eat 3: 10 − 3 = <b>7</b></div>
+  <div class="ln" style="top:238px;color:#6941C6">Same steps. Smaller numbers.</div>
+ </div>
+ <div class="el c" data-at="w:step" data-fx="up" style="left:190px;top:930px;width:700px;padding:20px;border-radius:999px;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.25);font-weight:700;font-size:50px">Then step back 👣</div>
+</div>
+
+<!-- S7 end -->
+<div class="sc" id="s7">
+ <div class="el book c" data-at="0" data-fx="pop" style="left:110px;top:250px;width:860px;height:560px">
+  <div style="position:absolute;left:0;right:0;top:40px;font-weight:700;font-size:34px;letter-spacing:.12em;color:#C4320A">TRY IT TONIGHT · GRADE 4</div>
+  <div class="ln" style="top:130px;left:120px">12 cookies in a box.</div>
+  <div class="ln" style="top:190px;left:120px">Buy 4 boxes. Eat 9.</div>
+  <div class="ln" style="top:250px;left:120px">How many are left?</div>
+  <div class="h" style="position:absolute;left:0;right:0;top:360px;font-size:110px;color:#EA4B0D">?</div>
+ </div>
+ <div class="el c" data-at="w:comment" data-fx="up" style="left:0;top:880px;width:1080px;font-weight:700;font-size:48px">Comment the answer 👇</div>
+ <div class="el c" data-at="w:follow" data-fx="pop" style="left:240px;top:990px;width:600px;padding:22px;border-radius:999px;background:linear-gradient(180deg,#FF7A3D,#EA4B0D);font-weight:700;font-size:38px;box-shadow:0 16px 40px rgba(234,75,13,.45)">+ Follow for more</div>
+</div>
+
+<div id="caps"></div></div>
+<script>
+function box(n,lbl){let d='';for(let i=0;i<n;i++){const x=22+(i%6)*38,y=40+Math.floor(i/6)*36;d+=`<ellipse cx="${x+12}" cy="${y}" rx="15" ry="11" fill="#6B3410" stroke="#3E1D08" stroke-width="2"/>`;}
+ return `<svg width="270" height="240" viewBox="0 0 270 240"><rect x="4" y="4" width="262" height="180" rx="14" fill="#E6B877" stroke="#9A6440" stroke-width="6"/>
+ <rect x="14" y="14" width="242" height="160" rx="8" fill="#F5DDB0"/><g transform="translate(5,0)">${d}</g>
+ <text x="135" y="228" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="40" fill="#FFCE78">${lbl}</text></svg>`;}
+document.getElementById('boxes').innerHTML=box(24,'24')+box(24,'24')+box(24,'24');
+document.getElementById('boxes2').innerHTML=box(24,'24')+box(24,'+ 24')+box(24,'+ 24');
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
+function at(si,key){const s=TL.scenes[si];if(si===0)return -1;if(!key.startsWith('w:'))return s.t0+parseFloat(key);
+ let [w,n]=key.slice(2).split('#');n=n?parseInt(n):1;let c=0;
+ for(let i=0;i<s.words.length;i++){if(norm(s.words[i])===w){c++;if(c===n)return s.t0+s.w[i];}}return s.t0;}
+window.draw=t=>{
+ TL.scenes.forEach((s,si)=>{const el=document.getElementById('s'+si);
+  const fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===TL.scenes.length-1?1:cl((TL.scenes[si+1].t0-t)/0.25);
+  const o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';
+  el.querySelectorAll('.el').forEach(e=>{const t0=at(si,e.dataset.at),p=cl((t-t0)/0.35),fx=e.dataset.fx;
+   const base=e.classList.contains('chip')?'translateX(-50%) ':'';let tr='';
+   if(fx==='up')tr=`translateY(${(1-eOut(p))*50}px)`;else if(fx==='left')tr=`translateX(${(1-eOut(p))*-80}px)`;
+   else if(fx==='pop')tr=`scale(${0.6+0.4*eBack(p)})`;
+   e.style.opacity=p;e.style.transform=base+tr;});});
+ const el=document.getElementById('caps');const W=[],T=[];TL.scenes.forEach(s=>s.words.forEach((w,i)=>{W.push(w);T.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];W.forEach((w,i)=>{cur.push(i);if(/[.,?:!]$/.test(w)||cur.length>=4){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=T[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>T[g[g.length-1]]+1.0&&(gi===G.length-1||t<T[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=T[i]-0.05)ci=i;});
+ const fmt=w=>w.replace(/'/g,'’');
+ el.innerHTML=g.map(i=>`<span style="display:inline-block;margin:0 9px;opacity:${t>=T[i]-0.05?1:0};color:${i===ci?'#FFCE78':'#fff'}">${fmt(W[i])}</span>`).join('');};
+</script></body></html>
