@@ -1,0 +1,113 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#120B24}
+*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;
+ background:radial-gradient(ellipse 80% 45% at 50% 0%,#4A2A8C 0%,#24164A 45%,#120B24 100%)}
+#stage:before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(233,215,254,.10) 2px,transparent 2.5px);background-size:44px 44px}
+.glow{position:absolute;left:140px;top:430px;width:800px;height:1360px;border-radius:60px;background:radial-gradient(ellipse,rgba(127,86,217,.55),rgba(127,86,217,0) 70%);filter:blur(30px)}
+#mark{position:absolute;left:52px;top:70px;height:92px;z-index:7}
+#tag{position:absolute;right:52px;top:88px;z-index:7;padding:10px 22px;border-radius:10px;border:3px solid #FF7A3D;color:#FF7A3D;font-weight:700;font-size:26px;letter-spacing:.14em;background:rgba(255,122,61,.10)}
+#card{position:absolute;left:180px;top:450px;width:720px;height:1280px;border-radius:44px;overflow:hidden;z-index:2;
+ box-shadow:0 0 0 8px rgba(233,215,254,.18),0 40px 90px rgba(0,0,0,.6)}
+#card canvas{position:absolute;inset:0}
+#card:after{content:'';position:absolute;left:0;right:0;bottom:0;height:560px;background:linear-gradient(180deg,rgba(18,11,36,0),rgba(18,11,36,.78))}
+#rec{position:absolute;left:28px;top:26px;z-index:3;display:flex;align-items:center;gap:12px;padding:8px 18px;border-radius:999px;background:rgba(0,0,0,.45);font-weight:700;font-size:24px;letter-spacing:.12em}
+#rec i{width:16px;height:16px;border-radius:50%;background:#FF4D4D;display:block}
+.sc{position:absolute;inset:0;opacity:0;z-index:4}
+.el{position:absolute;opacity:0}
+.c{text-align:center}
+.o{color:#FF7A3D}.g{color:#3DDC97}.y{color:#FFCE78}.p{color:#C9A7FF}.r{color:#FF6B6B}
+.h{font-weight:700;line-height:1.08}
+.chip{left:50%;transform:translateX(-50%);padding:10px 28px;border-radius:10px;background:#E9D7FE;color:#24164A;font-weight:700;font-size:28px;letter-spacing:.14em;white-space:nowrap}
+.stamp{padding:6px 26px;border:8px solid #FF4D4D;border-radius:22px;color:#FF4D4D;font-weight:800;font-size:110px;line-height:1;background:rgba(255,255,255,.92)}
+.pill{padding:16px 34px;border-radius:999px;background:rgba(61,220,151,.16);border:4px solid #3DDC97;font-weight:700;font-size:46px;white-space:nowrap}
+.paper{background:#FFFDF6;color:#2A2A3A;border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.55);padding:34px 44px}
+.paper .hd{font-weight:700;font-size:30px;color:#7A6A80;letter-spacing:.08em;display:flex;justify-content:space-between}
+.row{display:flex;align-items:center;gap:22px;margin-top:26px;font-weight:700;font-size:44px;border-radius:14px;padding:8px 14px}
+.row .nm{width:270px}.row .bar{height:34px;border-radius:10px;background:#FF8F8F}.row .v{color:#C0392B}
+#caps{position:absolute;left:80px;top:1340px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.9);z-index:6}
+</style></head><body><div id="stage"><div class="glow" id="glow"></div><img id="mark" src="mark_white.png"><div id="tag">STUDENT STORY</div>
+<div id="card"><canvas id="cv" width="720" height="1280"></canvas><div id="rec"><i></i>AYAN · YEAR 11</div></div>
+
+<!-- S0 hook: before -->
+<div class="sc" id="s0">
+ <div class="el h c" data-at="0" data-fx="none" style="left:0;top:182px;width:1080px;font-size:60px">Dubai, Year 11:</div>
+ <div class="el h c" data-at="0" data-fx="none" style="left:0;top:252px;width:1080px;font-size:84px"><span class="r">50%</span> in Further Maths.</div>
+ <div class="el h c y" data-at="0" data-fx="none" style="left:0;top:356px;width:1080px;font-size:50px">His own words.</div>
+ <div class="el stamp" data-at="w:only" data-fx="pop" style="left:640px;top:520px;transform-origin:center;rotate:-10deg">50%</div>
+</div>
+
+<!-- S1 the course -->
+<div class="sc" id="s1">
+ <div class="el chip" data-at="0" data-fx="fade" style="top:200px">THE COURSE</div>
+ <div class="el h c" data-at="0.1" data-fx="up" style="left:0;top:270px;width:1080px;font-size:64px">Further Pure Maths</div>
+ <div class="el h c p" data-at="w:course" data-fx="up" style="left:0;top:350px;width:1080px;font-size:50px">One-on-one at Math Quotient</div>
+</div>
+
+<!-- S2 now -->
+<div class="sc" id="s2">
+ <div class="el chip" data-at="0" data-fx="fade" style="top:200px;background:#3DDC97">NOW</div>
+ <div class="el h c" data-at="w:understand" data-fx="up" style="left:0;top:270px;width:1080px;font-size:58px">“I understand <span class="g">all my topics</span><br>better.”</div>
+ <div class="el pill" data-at="w:hope" data-fx="pop" style="left:240px;top:1170px;width:600px;text-align:center">His goal: grade 8 or 9</div>
+</div>
+
+<!-- S3 for parents -->
+<div class="sc" id="s3">
+ <div class="el chip" data-at="0" data-fx="fade" style="top:230px;background:#FFCE78">FOR PARENTS · TONIGHT</div>
+ <div class="el h c" data-at="0.05" data-fx="up" style="left:0;top:310px;width:1080px;font-size:88px">Stuck at <span class="r">50%</span>?</div>
+ <div class="el paper" data-at="0.3" data-fx="pop" style="left:110px;top:470px;width:860px">
+  <div class="hd"><span>LAST TEST · MARKS LOST</span><span style="color:#C0392B">50 / 100</span></div>
+  <div class="row" id="rA"><span class="nm">Algebra</span><span class="bar" style="width:330px"></span><span class="v">−22</span></div>
+  <div class="row"><span class="nm">Geometry</span><span class="bar" style="width:180px"></span><span class="v">−12</span></div>
+  <div class="row"><span class="nm">Graphs</span><span class="bar" style="width:120px"></span><span class="v">−8</span></div>
+  <div class="row"><span class="nm">Number</span><span class="bar" style="width:120px"></span><span class="v">−8</span></div>
+  <div style="margin-top:18px;font-size:26px;color:#7A6A80;font-weight:600">Example paper</div>
+ </div>
+ <div class="el h c" data-at="w:start" data-fx="up" style="left:140px;top:1110px;width:800px;font-size:60px;padding:20px;border-radius:24px;background:#7F56D9">Start with Algebra.<br><span class="y">One topic a week.</span></div>
+</div>
+
+<!-- S4 end -->
+<div class="sc" id="s4">
+ <img class="el" data-at="0" data-fx="pop" src="logo_light.png" style="left:290px;top:420px;width:500px">
+ <div class="el h c" data-at="w:follow" data-fx="up" style="left:0;top:700px;width:1080px;font-size:72px">Follow for more<br><span class="o">real student stories</span></div>
+ <div class="el h c p" data-at="0.4" data-fx="up" style="left:0;top:920px;width:1080px;font-size:44px">One-on-one maths · Dubai centre + online</div>
+ <div class="el h c y" data-at="0.8" data-fx="up" style="left:0;top:1010px;width:1080px;font-size:46px">Math is easy, Now!</div>
+</div>
+<div id="caps"></div>
+</div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;const IM={};
+window.setTL=t=>{TL=t;const ps=[];TL.scenes.forEach(s=>{if(!s.clip)return;IM[s.clip]=[];for(let i=1;i<=s.nfr;i++){const im=new Image();im.src=`fr/${s.clip}_${String(i).padStart(4,'0')}.jpg`;IM[s.clip].push(im);ps.push(im.decode().catch(()=>{}));}});return Promise.all(ps).then(()=>ps.length);};
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9'%.]/g,'');
+function at(si,key){const s=TL.scenes[si];if(si===0&&!key.startsWith('w:'))return -1;if(!key.startsWith('w:'))return s.t0+parseFloat(key);
+ let [w,n]=key.slice(2).split('#');n=n?parseInt(n):1;let c=0;
+ for(let i=0;i<s.words.length;i++){const a=norm(s.words[i]);if(a===w||a.replace(/[.,]$/,'')===w){c++;if(c===n)return s.t0+s.w[i];}}return s.t0;}
+const cv=document.getElementById('cv'),cx=cv.getContext('2d');
+window.draw=t=>{
+ // video card
+ const card=document.getElementById('card'),glow=document.getElementById('glow');let cs=null;
+ TL.scenes.forEach(s=>{if(s.clip&&t>=s.t0&&t<s.t0+s.dur)cs=s;});
+ const last=TL.scenes.filter(s=>s.clip).slice(-1)[0],endV=last.t0+last.dur;
+ if(!cs&&t>=endV)cs=last;
+ const co=cl((endV+0.25-t)/0.35);card.style.opacity=co;glow.style.opacity=co;card.style.display=co>0?'block':'none';
+ if(cs&&co>0){const L=IM[cs.clip];const i=Math.max(0,Math.min(L.length-1,Math.floor((t-cs.t0)*30)));cx.drawImage(L[i],0,0,720,1280);}
+ TL.scenes.forEach((s,si)=>{const el=document.getElementById('s'+si);
+  const fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===TL.scenes.length-1?1:cl((TL.scenes[si+1].t0-t)/0.25);
+  const o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';
+  el.querySelectorAll('.el').forEach(e=>{const t0=at(si,e.dataset.at),p=cl((t-t0)/0.35),fx=e.dataset.fx;
+   const base=e.classList.contains('chip')?'translateX(-50%) ':'';let tr='';
+   if(fx==='up')tr=`translateY(${(1-eOut(p))*50}px)`;else if(fx==='left')tr=`translateX(${(1-eOut(p))*-80}px)`;
+   else if(fx==='pop')tr=`scale(${0.6+0.4*eBack(p)})`;
+   e.style.opacity=fx==='none'?1:p;e.style.transform=base+tr;});});
+ // highlight Algebra row
+ const s3=TL.scenes[3];const hA=cl((t-at(3,'w:most'))/0.3);document.getElementById('rA').style.background=`rgba(255,206,120,${0.7*hA})`;
+ // captions
+ const el=document.getElementById('caps');const W=[],T=[];TL.scenes.forEach(s=>s.words.forEach((w,i)=>{W.push(w);T.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];W.forEach((w,i)=>{cur.push(i);if(/[.,?:!]$/.test(w)||cur.length>=4){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=T[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>T[g[g.length-1]]+1.0&&(gi===G.length-1||t<T[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=T[i]-0.05)ci=i;});
+ const fmt=w=>w.replace(/'/g,'’');
+ el.innerHTML=g.map(i=>`<span style="display:inline-block;margin:0 9px;opacity:${t>=T[i]-0.05?1:0};color:${i===ci?'#FFCE78':'#fff'}">${fmt(W[i])}</span>`).join('');};
+</script></body></html>
