@@ -3,26 +3,26 @@
   {
    "type": "cover",
    "kicker": "WINTER MATHS CHALLENGE #2 · DUBAI",
-   "title": "Did your child say <o>AED 84</o>?",
-   "sub": "Answers to #1, then 3 new puzzles.",
+   "title": "AED 80 shirt:\n<o>+25%</o>, then\n<o>20% off</o>.\nPrice now?",
+   "sub": "Answer on slide 2.",
    "img": "bg-01-unsplash-haberdoedas-sale-tags-rack.jpg",
    "credit": "Photo: Haberdoedas / Unsplash",
    "pos": "center center"
   },
   {
+   "type": "text",
+   "title": "It's <g>AED 80</g>, not <r>AED 84</r>.",
+   "text": "AED 80 + 25% = <b>AED 100</b>.\n20% off AED 100 = <r>AED 20 off</r>.\nBack to <g>AED 80</g>."
+  },
+  {
    "type": "list",
-   "title": "Challenge #1: answers",
+   "title": "Challenge #1: all answers",
    "numbered": false,
    "items": [
     "<o>Grades 3–5:</o> 12",
     "<p>Grades 6–8:</p> AED 80, not 84",
     "<g>Grades 9–12:</g> 218"
    ]
-  },
-  {
-   "type": "text",
-   "title": "Why not <r>AED 84</r>?",
-   "text": "AED 80 + 25% = <b>AED 100</b>.\n20% off AED 100 = <r>AED 20 off</r>.\nBack to <g>AED 80</g>."
   },
   {
    "type": "quiz",
