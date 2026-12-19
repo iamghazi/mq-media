@@ -28,6 +28,7 @@ CUSTOM.update({'burj':'bˈʊɹʤ','khalifa':'kəlˈifə','khalifas':'kəlˈifəz
  '124':_lx('a hundred and twenty four'),'555':_lx('five hundred and fifty five'),'hatta':'hˈæɾə'})
 CUSTOM.update({'multiplies':'mˈʌltəplˌIz'})
 CUSTOM.update({'1970':_lx('nineteen seventy'),'tvs':'tˌiˈviz'})
+CUSTOM.update({'nol':'nˈOl','2009':_lx('two thousand and nine'),'9th':_lx('ninth'),'opened':LEX['open']+'d'})
 CUSTOM.update({'6670':_lx('six thousand six hundred and seventy'),'2012':_lx('twenty twelve')})
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()

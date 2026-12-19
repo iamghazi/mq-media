@@ -1,0 +1,159 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#06283D}
+*{box-sizing:border-box}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;color:#fff;font-family:Poppins,sans-serif;
+ background:linear-gradient(180deg,#0B4F6C 0%,#0A3A57 40%,#06283D 75%,#041C2C 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.04) 2px,transparent 2px);background-size:90px 90px}
+.skyline{position:absolute;left:0;top:1520px;width:1080px;height:260px}
+.via{position:absolute;left:0;top:1740px;width:1080px;height:180px}
+#train{position:absolute;top:1668px;left:0;width:900px;height:84px;z-index:3}
+#mark{position:absolute;left:52px;top:84px;height:92px;z-index:5}
+#tag{position:absolute;right:52px;top:104px;z-index:5;padding:10px 22px;border-radius:999px;background:#E5233B;color:#fff;font-weight:700;font-size:25px;letter-spacing:.12em}
+.sc{position:absolute;inset:0;opacity:0}
+.el{position:absolute;opacity:0}
+.c{text-align:center}
+.o{color:#FF9A5C}.r{color:#FF6B7E}.g{color:#5BE3A6}.y{color:#FFD66B}.p{color:#D6C7FB}.b{color:#7FD4FF}
+.h{font-weight:700;line-height:1.08}
+.chip{left:50%;top:236px;transform:translateX(-50%);padding:10px 30px;border-radius:999px;background:#7FD4FF;color:#06283D;font-weight:700;font-size:27px;letter-spacing:.14em;white-space:nowrap}
+.ppl{display:flex;align-items:flex-end;justify-content:center;gap:34px}
+.pp{position:relative;display:flex;flex-direction:column;align-items:center}
+.pp .hd{border-radius:50%;background:#FFD9B8}
+.pp .bd{border-radius:46% 46% 18px 18px;margin-top:8px}
+.pp .fare{margin-top:14px;padding:8px 18px;border-radius:14px;background:#fff;color:#06283D;font-weight:700;font-size:34px;white-space:nowrap}
+.card{position:absolute;border-radius:30px;background:linear-gradient(135deg,#EEF2F6 0%,#B9C3CE 55%,#E3E8EE 100%);box-shadow:0 30px 70px rgba(0,0,0,.5);color:#1B2B3A}
+.eq{font-weight:700;font-size:100px;white-space:nowrap}
+.box{position:absolute;border-radius:26px;padding:24px 30px;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.18)}
+.badge{position:absolute;padding:8px 18px;border-radius:999px;font-weight:700;font-size:30px;white-space:nowrap}
+.note{position:absolute;padding:18px 22px;border-radius:24px;background:#F4FBFF;color:#06283D}
+.clock{position:absolute;border-radius:28px;background:#041C2C;border:4px solid #E5233B;font-family:'Courier New',monospace;font-weight:700;color:#FF6B7E;text-shadow:0 0 22px rgba(255,80,100,.6)}
+#caps{position:absolute;left:80px;top:1320px;width:920px;text-align:center;font-weight:700;font-size:54px;line-height:1.25;text-shadow:0 4px 18px rgba(0,0,0,.85);z-index:6}
+</style></head><body><div id="stage"><div class="grid"></div>
+<svg class="skyline" viewBox="0 0 1080 260" preserveAspectRatio="none">
+ <path d="M0 260 L0 170 L70 170 L70 120 L120 120 L120 170 L190 170 L190 90 L230 90 L230 170 L300 170 L300 140 L350 140 L350 170 L430 170 L455 40 L462 0 L469 40 L494 170 L560 170 L560 110 L610 110 L610 170 L690 170 L690 130 Q730 80 770 130 L770 170 L850 170 L850 100 L900 100 L900 170 L980 170 L980 140 L1030 140 L1030 170 L1080 170 L1080 260 Z" fill="#0A3048" opacity=".9"/></svg>
+<svg class="via" viewBox="0 0 1080 180"><rect x="0" y="0" width="1080" height="26" fill="#9FB3C2"/><rect x="0" y="26" width="1080" height="10" fill="#6E8597"/>
+ <g fill="#7D93A4"><rect x="120" y="36" width="44" height="144"/><rect x="480" y="36" width="44" height="144"/><rect x="840" y="36" width="44" height="144"/></g></svg>
+<svg id="train" viewBox="0 0 900 84"><g>
+ <path d="M10 14 Q10 4 24 4 L820 4 Q880 4 896 60 L896 80 L10 80 Z" fill="#F2F5F8"/>
+ <rect x="10" y="22" width="850" height="26" fill="#1B2B3A"/>
+ <g fill="#7FD4FF" opacity=".55"><rect x="40" y="25" width="90" height="20"/><rect x="170" y="25" width="90" height="20"/><rect x="300" y="25" width="90" height="20"/><rect x="430" y="25" width="90" height="20"/><rect x="560" y="25" width="90" height="20"/><rect x="690" y="25" width="90" height="20"/></g>
+ <rect x="10" y="58" width="886" height="9" fill="#E5233B"/>
+ <g stroke="#B6C2CC" stroke-width="3"><line x1="290" y1="4" x2="290" y2="80"/><line x1="580" y1="4" x2="580" y2="80"/></g></g></svg>
+<img id="mark" src="mark_white.png"><div id="tag">DUBAI METRO MATHS</div>
+
+<!-- S0 hook -->
+<div class="sc" id="s0">
+ <div class="el h c" data-at="0" style="left:0;top:236px;width:1080px;font-size:84px"><span class="b">Dubai Metro:</span></div>
+ <div class="el h c" data-at="0" style="left:0;top:336px;width:1080px;font-size:84px">2 adults, 2 kids.</div>
+ <div class="el h c" data-at="0" style="left:0;top:436px;width:1080px;font-size:84px"><span class="o">How much?</span></div>
+ <div class="el c" data-at="0" style="left:0;top:560px;width:1080px;font-weight:600;font-size:40px;color:#BFE6FA">There and back · 2 zones</div>
+ <div class="el ppl" data-at="0" style="left:0;top:660px;width:1080px">
+  <div class="pp"><div class="hd" style="width:90px;height:90px"></div><div class="bd" style="width:140px;height:210px;background:#E5233B"></div><div class="fare">AED ?</div></div>
+  <div class="pp"><div class="hd" style="width:90px;height:90px"></div><div class="bd" style="width:140px;height:210px;background:#7F56D9"></div><div class="fare">AED ?</div></div>
+  <div class="pp"><div class="hd" style="width:72px;height:72px"></div><div class="bd" style="width:110px;height:150px;background:#FF7A3D"></div><div class="fare">AED ?</div></div>
+  <div class="pp"><div class="hd" style="width:60px;height:60px"></div><div class="bd" style="width:90px;height:110px;background:#5BE3A6"></div><div class="fare">AED ?</div></div></div>
+ <div class="el c" data-at="0" style="left:0;top:1150px;width:1080px;font-weight:600;font-size:36px;color:#BFE6FA">Grade 4 maths · a real Dubai day out</div>
+</div>
+
+<!-- S1 fare -->
+<div class="sc" id="s1">
+ <div class="el chip" data-at="0" data-fx="fade">RTA NOL FARES</div>
+ <div class="el card" data-at="w:silver" data-fx="pop" style="left:190px;top:350px;width:700px;height:420px">
+  <div style="position:absolute;left:40px;top:34px;font-weight:700;font-size:40px;letter-spacing:.06em">nol</div>
+  <div style="position:absolute;right:40px;top:40px;font-weight:700;font-size:30px;letter-spacing:.16em;color:#4A5A68">SILVER</div>
+  <div style="position:absolute;left:40px;top:150px;width:110px;height:84px;border-radius:14px;background:linear-gradient(135deg,#E8C77A,#B8923A)"></div>
+  <div style="position:absolute;left:40px;bottom:36px;font-weight:600;font-size:30px;color:#4A5A68">1 ride · 2 zones</div>
+  <div style="position:absolute;right:40px;bottom:16px;font-weight:700;font-size:130px;line-height:1">AED 5</div></div>
+ <div class="el c" data-at="w:zones" data-fx="up" style="left:0;top:830px;width:1080px;font-weight:700;font-size:50px">1 ride across <span class="b">2 zones</span> = <span class="y">AED 5</span></div>
+ <div class="el c" data-at="0.4" data-fx="fade" style="left:0;top:1180px;width:1080px;font-weight:500;font-size:26px;color:#8FB4CC">Source: RTA nol fares (rta.ae), checked 19 Dec 2026</div>
+</div>
+
+<!-- S2 quick answer -->
+<div class="sc" id="s2">
+ <div class="el chip" data-at="0" data-fx="fade" style="background:#FFD66B">THE QUICK ANSWER</div>
+ <div class="el eq c" data-at="w:20" data-fx="up" style="left:0;top:400px;width:1080px">4 × 5 = 20</div>
+ <div class="el" data-at="w:mistakes" data-fx="pop" style="left:240px;top:430px;width:600px;height:14px;border-radius:7px;background:#FF4D66;transform-origin:center;rotate:-8deg"></div>
+ <div class="el c" data-at="w:mistakes" data-fx="pop" style="left:200px;top:640px;width:680px;white-space:nowrap;padding:24px;border-radius:28px;border:6px solid #FF6B7E;background:rgba(255,77,102,.14)">
+  <div class="h" style="font-size:96px" ><span class="r">2</span> mistakes</div></div>
+</div>
+
+<!-- S3 mistake 1 -->
+<div class="sc" id="s3">
+ <div class="el chip" data-at="0" data-fx="fade" style="background:#FF6B7E;color:#fff">MISTAKE 1</div>
+ <div class="el ppl" data-at="0.05" data-fx="up" style="left:0;top:350px;width:1080px">
+  <div class="pp"><div class="hd" style="width:80px;height:80px"></div><div class="bd" style="width:120px;height:180px;background:#E5233B"></div><div class="fare">AED 5</div></div>
+  <div class="pp"><div class="hd" style="width:80px;height:80px"></div><div class="bd" style="width:120px;height:180px;background:#7F56D9"></div><div class="fare">AED 5</div></div>
+  <div class="pp"><div class="hd" style="width:64px;height:64px"></div><div class="bd" style="width:96px;height:130px;background:#FF7A3D"></div><div class="fare">AED 5</div></div>
+  <div class="pp"><div class="hd" style="width:52px;height:52px"></div><div class="bd" style="width:80px;height:96px;background:#5BE3A6"></div><div class="fare" id="freefare" style="background:#5BE3A6">FREE</div></div></div>
+ <div class="el badge" data-at="w:4" data-fx="pop" style="left:770px;top:300px;background:#FFD66B;color:#06283D">age 4</div>
+ <div class="el c" data-at="w:free" data-fx="up" style="left:0;top:760px;width:1080px;font-weight:700;font-size:52px">Aged <span class="g">5 and under</span> = <span class="g">free</span></div>
+ <div class="el c" data-at="w:pay" data-fx="pop" style="left:210px;top:880px;width:660px;white-space:nowrap;padding:22px;border-radius:28px;border:6px solid #FFD66B;background:rgba(255,214,107,.12)">
+  <div class="h" style="font-size:80px"><span class="y">3</span> people pay</div></div>
+</div>
+
+<!-- S4 mistake 2 -->
+<div class="sc" id="s4">
+ <div class="el chip" data-at="0" data-fx="fade" style="background:#FF6B7E;color:#fff">MISTAKE 2</div>
+ <div class="el" data-at="w:back" data-fx="up" style="left:140px;top:340px;width:800px;height:150px">
+  <div style="position:absolute;left:0;top:0;width:800px;font-weight:700;font-size:40px;display:flex;justify-content:space-between"><span>Home</span><span>Day out</span></div>
+  <svg style="position:absolute;left:0;top:56px" width="800" height="90" viewBox="0 0 800 90"><path d="M40 24 L740 24" stroke="#7FD4FF" stroke-width="8"/><path d="M740 24 l-26 -16 v32 z" fill="#7FD4FF"/>
+   <path d="M760 70 L60 70" stroke="#FF9A5C" stroke-width="8"/><path d="M60 70 l26 -16 v32 z" fill="#FF9A5C"/></svg></div>
+ <div class="el eq c" data-at="w:15" data-fx="up" style="left:0;top:560px;width:1080px;font-size:90px">3 × 5 = <span class="y">15</span></div>
+ <div class="el eq c" data-at="w:15#2" data-fx="up" style="left:0;top:700px;width:1080px;font-size:90px">15 × 2 = <span class="g">30</span></div>
+ <div class="el c" data-at="w:30" data-fx="pop" style="left:290px;top:870px;width:500px;padding:22px;border-radius:28px;border:6px solid #5BE3A6;background:rgba(91,227,166,.12)">
+  <div style="font-weight:600;font-size:32px;color:#5BE3A6">Right answer</div><div class="h" style="font-size:110px">AED 30</div></div>
+</div>
+
+<!-- S5 fun fact -->
+<div class="sc" id="s5">
+ <div class="el chip" data-at="0" data-fx="fade" style="background:#E5233B;color:#fff">FUN FACT</div>
+ <div class="el c" data-at="0.05" data-fx="up" style="left:0;top:340px;width:1080px;font-weight:700;font-size:50px">The Metro opened at</div>
+ <div class="el clock c" data-at="w:pm" data-fx="pop" style="left:150px;top:440px;width:780px;padding:26px 0;font-size:150px">9:09:09</div>
+ <div class="el c" data-at="w:pm" data-fx="fade" style="left:0;top:690px;width:1080px;font-weight:700;font-size:44px;color:#FF9A5C">pm</div>
+ <div class="el c" data-at="w:2009" data-fx="pop" style="left:290px;top:790px;width:500px;padding:20px;border-radius:28px;border:5px solid #7FD4FF;background:rgba(127,212,255,.12)">
+  <div class="h" style="font-size:110px">9/9/09</div></div>
+ <div class="el c" data-at="w:2009+0.3" data-fx="fade" style="left:0;top:1030px;width:1080px;font-weight:600;font-size:34px;color:#BFE6FA">9 September 2009</div>
+</div>
+
+<!-- S6 end -->
+<div class="sc" id="s6">
+ <div class="el c" data-at="0" data-fx="up" style="left:110px;top:250px;width:860px;padding:24px;border-radius:26px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.16)">
+  <div style="font-size:24px;letter-spacing:.12em;font-weight:600;color:#BFE6FA">2 ZONES · 3 PAY · THERE AND BACK</div>
+  <div style="font-weight:700;font-size:52px;margin-top:8px">3 × 5 × 2 = <span class="g">AED 30</span></div></div>
+ <div class="el note c" data-at="w:grade" data-fx="pop" style="left:120px;top:480px;width:840px;height:440px">
+  <div style="position:absolute;left:0;right:0;top:34px;font-weight:700;font-size:34px;letter-spacing:.12em;color:#C4320A">ASK YOUR CHILD TONIGHT</div>
+  <div style="position:absolute;left:0;right:0;top:90px;font-weight:600;font-size:30px;color:#2F6C8F">Grade 4</div>
+  <div class="h" style="position:absolute;left:0;right:0;top:150px;font-size:54px">More than 2 zones:</div>
+  <div class="h" style="position:absolute;left:0;right:0;top:220px;font-size:54px"><span style="color:#E5233B">AED 7.50</span> a ride</div>
+  <div class="h" style="position:absolute;left:0;right:0;top:318px;font-size:64px">3 people, return = AED <span style="color:#EA4B0D">?</span></div></div>
+ <div class="el c" data-at="w:comment" data-fx="up" style="left:0;top:965px;width:1080px;font-weight:700;font-size:44px">Comment the answer 👇</div>
+ <div class="el c" data-at="w:follow" data-fx="pop" style="left:200px;top:1070px;width:680px;padding:22px;border-radius:999px;background:linear-gradient(180deg,#FF9A5C,#EA4B0D);font-weight:700;font-size:38px;box-shadow:0 16px 40px rgba(234,75,13,.45)">+ Follow for more Dubai maths</div>
+</div>
+
+<div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+let TL=null;window.setTL=t=>TL=t;
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
+function at(si,key){const s=TL.scenes[si];if(si===0)return -1;if(!key.startsWith('w:'))return s.t0+parseFloat(key);
+ let [k,off]=key.slice(2).split('+');off=off?parseFloat(off):0;
+ let [w,n]=k.split('#');n=n?parseInt(n):1;let c=0;
+ for(let i=0;i<s.words.length;i++){if(norm(s.words[i])===w){c++;if(c===n)return s.t0+s.w[i]+off;}}return s.t0+off;}
+window.draw=t=>{
+ TL.scenes.forEach((s,si)=>{const el=document.getElementById('s'+si);
+  const fin=si===0?1:cl((t-s.t0+0.15)/0.3),fout=si===TL.scenes.length-1?1:cl((TL.scenes[si+1].t0-t)/0.25);
+  const o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';
+  el.querySelectorAll('.el').forEach(e=>{const t0=at(si,e.dataset.at),p=cl((t-t0)/0.35),fx=e.dataset.fx;
+   const base=e.classList.contains('chip')?'translateX(-50%) ':'';let tr='';
+   if(fx==='up')tr=`translateY(${(1-eOut(p))*50}px)`;else if(fx==='left')tr=`translateX(${(1-eOut(p))*-80}px)`;
+   else if(fx==='pop')tr=`scale(${0.6+0.4*eBack(p)})`;
+   e.style.opacity=p;e.style.transform=base+tr;});});
+ // train glides across, loops every 9 s (starts in view at t=0)
+ const tx=((t*120+900)%1980)-900;document.getElementById('train').style.transform=`translateX(${tx}px)`;
+ const el=document.getElementById('caps');const W=[],T=[];TL.scenes.forEach(s=>s.words.forEach((w,i)=>{W.push(w);T.push(s.t0+s.w[i]);}));
+ const G=[];let cur=[];W.forEach((w,i)=>{cur.push(i);if(/[.,?:]$/.test(w)||cur.length>=4){G.push(cur);cur=[];}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=T[g[0]]-0.05)gi=i;});if(gi<0){el.innerHTML='';return;}
+ const g=G[gi];if(t>T[g[g.length-1]]+1.0&&(gi===G.length-1||t<T[G[gi+1][0]]-0.05)){el.innerHTML='';return;}
+ let ci=-1;g.forEach(i=>{if(t>=T[i]-0.05)ci=i;});
+ const fmt=w=>w.replace(/'/g,'’');
+ el.innerHTML=g.map(i=>`<span style="display:inline-block;margin:0 9px;opacity:${t>=T[i]-0.05?1:0};color:${i===ci?'#FFD66B':'#fff'}">${fmt(W[i])}</span>`).join('');};
+</script></body></html>
