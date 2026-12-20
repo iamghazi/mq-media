@@ -13,3 +13,4 @@ unsplash-kevin-alloni-desk-lamp-night.jpg https://images.unsplash.com/photo-1639
 unsplash-spratt-laptop-couch.jpg https://images.unsplash.com/photo-1646323354823-644fd36651bf?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 unsplash-chang-laptop-couch.jpg https://images.unsplash.com/photo-1675004865271-60ca34042c89?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 unsplash-haberdoedas-sale-tags-rack.jpg https://images.unsplash.com/photo-1775740396813-210ffab5a7d5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+unsplash-sam-phones-showroom.jpg https://images.unsplash.com/photo-1777073233203-314199f1f1e4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
