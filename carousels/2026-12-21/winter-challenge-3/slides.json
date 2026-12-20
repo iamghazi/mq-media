@@ -1,0 +1,59 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "WINTER MATHS CHALLENGE #3 · DUBAI",
+   "title": "Phone <o>40% off</o>.\nNow <o>AED 1,200</o>.\nPrice before?",
+   "sub": "Answer on slide 2.",
+   "img": "bg-01-unsplash-sam-phones-showroom.jpg",
+   "credit": "Photo: Sam / Unsplash",
+   "pos": "center center"
+  },
+  {
+   "type": "text",
+   "title": "It's <g>AED 2,000</g>,\nnot <r>AED 1,680</r>.",
+   "text": "40% off leaves <b>60%</b>.\nAED 1,200 = 60%, so 10% = AED 200.\n100% = <g>AED 2,000</g>."
+  },
+  {
+   "type": "list",
+   "title": "Challenge #2: all answers",
+   "numbered": false,
+   "items": [
+    "<o>Grades 3–5:</o> Thursday 31 Dec",
+    "<p>Grades 6–8:</p> AED 2,000",
+    "<g>Grades 9–12:</g> 9"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "<o>Grades 3–5</o>",
+   "q": "A film starts at <o>6:45 pm</o>.\nIt is <o>1 hour 50 minutes</o> long.\nWhen does it end?"
+  },
+  {
+   "type": "quiz",
+   "title": "<p>Grades 6–8</p>",
+   "q": "3 friends share a bill of <o>AED 84</o>\nin the ratio <o>1 : 2 : 4</o>.\nWhat is the biggest share?"
+  },
+  {
+   "type": "quiz",
+   "title": "<g>Grades 9–12</g>",
+   "q": "A number divided by <o>3</o>, <o>4</o> or <o>5</o>\nleaves remainder <o>2</o>.\nSmallest such number (not 2)?"
+  },
+  {
+   "type": "list",
+   "title": "Stuck? One hint each",
+   "numbered": false,
+   "items": [
+    "<o>3–5:</o> 6:45 + 1 hour = 7:45",
+    "<p>6–8:</p> 1 + 2 + 4 = 7 parts",
+    "<g>9–12:</g> 3, 4, 5 divide 60"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Comment the <o>answer + grade</o>.",
+   "text": "Answers in Challenge #4 on Wed 23 Dec. Save this and share it with a Dubai parent.",
+   "button": "Save · Share · Comment"
+  }
+ ]
+}
