@@ -23,6 +23,7 @@ Reel frames used as GBP cards are not photos and are not listed.
 | unsplash-kevin-alloni-desk-lamp-night | 17 Dec 2026 | Carousel "Mock test: 30/100 in maths" (carousels/2026-12-17/jee-mock-30/) | slide 1 cover | Photo: Kevin Yudhistira Alloni / Unsplash |
 | unsplash-haberdoedas-sale-tags-rack | 19 Dec 2026 | Carousel "Winter Maths Challenge #2" (carousels/2026-12-19/winter-challenge-2/) | slide 1 cover | Photo: Haberdoedas / Unsplash |
 | unsplash-sam-phones-showroom | 21 Dec 2026 | Carousel "Winter Maths Challenge #3" (carousels/2026-12-21/winter-challenge-3/) | slide 1 cover | Photo: Sam / Unsplash |
+| unsplash-damian-kamp-burj-khalifa-palms | 22 Dec 2026 | Carousel "When will I ever use this?" (carousels/2026-12-22/when-will-i-use-this/) | slide 1 cover | Photo: Damian Kamp / Unsplash |
 
-Downloaded but not used yet: unsplash-damian-kamp-burj-khalifa-palms, unsplash-eliza-cemme-reading-in-car.
+Downloaded but not used yet: unsplash-eliza-cemme-reading-in-car.
 Posts before 9 Dec (5–8 Dec carousels, older Reels) used no library photos. The 7 Dec Ridhima carousel used her own student-story slides (not from this library).
