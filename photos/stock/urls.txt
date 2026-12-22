@@ -15,3 +15,4 @@ unsplash-chang-laptop-couch.jpg https://images.unsplash.com/photo-1675004865271-
 unsplash-haberdoedas-sale-tags-rack.jpg https://images.unsplash.com/photo-1775740396813-210ffab5a7d5?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 unsplash-sam-phones-showroom.jpg https://images.unsplash.com/photo-1777073233203-314199f1f1e4?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
 unsplash-amelianovich-friends-meal.jpg https://images.unsplash.com/photo-1659690402718-ea07d943fd42?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
+unsplash-koepke-card-payment.jpg https://images.unsplash.com/photo-1556741574-0ddb65d14311?ixlib=rb-4.1.0&q=85&fm=jpg&crop=entropy&cs=srgb&w=2000
