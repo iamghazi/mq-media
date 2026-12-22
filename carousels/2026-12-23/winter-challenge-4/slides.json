@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "WINTER MATHS CHALLENGE #4 · DUBAI",
+   "title": "<o>AED 84</o> bill.\nShared <o>1 : 2 : 4</o>.\nBiggest share?",
+   "sub": "Answer on slide 2."
+  },
+  {
+   "type": "text",
+   "title": "It's <g>AED 48</g>,\nnot <r>AED 28</r>.",
+   "text": "1 + 2 + 4 = <b>7 parts</b>.\nAED 84 ÷ 7 = AED 12 a part.\nBiggest: 4 × 12 = <g>AED 48</g>."
+  },
+  {
+   "type": "list",
+   "title": "Challenge #3: all answers",
+   "numbered": false,
+   "items": [
+    "<o>Grades 3–5:</o> 8:35 pm",
+    "<p>Grades 6–8:</p> AED 48",
+    "<g>Grades 9–12:</g> 62"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "<o>Grades 3–5</o>",
+   "q": "1 shawarma: <o>AED 12</o>.\n1 juice: <o>AED 7</o>.\nDad buys <o>3 of each</o>.\nHe pays <o>AED 100</o>. Change?"
+  },
+  {
+   "type": "quiz",
+   "title": "<p>Grades 6–8</p>",
+   "q": "Test marks: <o>72, 85, 64, 79</o>.\nWhat mark on test 5\nmakes the average <o>77</o>?"
+  },
+  {
+   "type": "quiz",
+   "title": "<g>Grades 9–12</g>",
+   "q": "Roll <o>2 dice</o>.\nWhat is the chance\nthe total is <o>7</o>?"
+  },
+  {
+   "type": "list",
+   "title": "Stuck? One hint each",
+   "numbered": false,
+   "items": [
+    "<o>3–5:</o> 1 of each = AED 19",
+    "<p>6–8:</p> 77 × 5 = 385",
+    "<g>9–12:</g> 36 results. Count 7s."
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Comment the <o>answer + grade</o>.",
+   "text": "Answers in Challenge #5 on Fri 25 Dec. Save this and share it with a Dubai parent.",
+   "button": "Save · Share · Comment"
+  }
+ ]
+}
