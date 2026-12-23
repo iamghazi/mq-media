@@ -1,0 +1,12 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "HOLIDAY DINNER MATHS · DUBAI", "title": "Dinner bill: <o>AED 270</o> for <o>6</o>.\nEach pays?", "sub": "Answer on slide 2."},
+  {"type": "text", "title": "<g>AED 45</g> each.", "text": "Split it: 240 ÷ 6 = 40.\n30 ÷ 6 = 5.\n40 + 5 = <g>AED 45</g>."},
+  {"type": "quiz", "title": "<o>Grades 3–4</o> · the clock", "q": "It's <o>9:45 pm</o>.\nHow many minutes\nto midnight?"},
+  {"type": "quiz", "title": "<o>Grade 4</o> · the samosas", "q": "<o>8 guests</o>, <o>3 samosas</o> each.\nA box holds <o>10</o>.\nHow many boxes?"},
+  {"type": "quiz", "title": "<p>Grades 5–6</p> · the cake", "q": "A cake for <o>4</o>\nneeds <o>2 eggs</o>.\nWe are <o>10</o>. How many eggs?"},
+  {"type": "quiz", "title": "<g>Grade 7</g> · the drive home", "q": "Home is <o>35 km</o> away.\nWe drive at <o>70 km/h</o>.\nWe leave at <o>10:40 pm</o>.\nHome at?"},
+  {"type": "list", "title": "Answers", "numbered": false, "items": ["<o>Clock:</o> 135 minutes", "<o>Samosas:</o> 3 boxes, not 2", "<p>Cake:</p> 5 eggs", "<g>Drive:</g> home at 11:10 pm"]},
+  {"type": "cta", "title": "Tonight: <o>1 question</o> before dessert.", "text": "Pick the one for your child's grade. Save this for the next family dinner.", "button": "Save · Share"}
+ ]
+}
