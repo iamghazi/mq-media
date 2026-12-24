@@ -31,6 +31,10 @@ CUSTOM.update({'1970':_lx('nineteen seventy'),'tvs':'tˌiˈviz'})
 CUSTOM.update({'nol':'nˈOl','2009':_lx('two thousand and nine'),'9th':_lx('ninth'),'opened':LEX['open']+'d'})
 CUSTOM.update({'2500':_lx('two thousand five hundred'),"sun's":LEX['sun']+'z','divides':LEX['divide']+'z'})
 CUSTOM.update({'6670':_lx('six thousand six hundred and seventy'),'2012':_lx('twenty twelve')})
+CUSTOM.update({'1024':_lx('one thousand and twenty four'),'839':_lx('eight hundred and thirty nine'),'440000':_lx('four hundred and forty thousand'),
+ '380000':_lx('three hundred and eighty thousand'),'220000':_lx('two hundred and twenty thousand'),'2002':_lx('two thousand and two'),
+ 'millimetres':LEX['millimeters'] if 'millimeters' in LEX else 'mˈɪləmˌiɾəɹz','centimetres':LEX['centimeters'] if 'centimeters' in LEX else 'sˈɛntəmˌiɾəɹz',
+ 'metres':LEX['meters'],'gallivan':'ɡˈæləvən','britney':LEX.get('britney','bɹˈɪtni'),'doubling':LEX.get('doubling','dˈʌbəlɪŋ')})
 CUSTOM.update({'omar':'ˈOmɑɹ','sara':'sˈɑɹə'})
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
