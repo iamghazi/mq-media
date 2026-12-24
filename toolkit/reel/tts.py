@@ -35,6 +35,7 @@ CUSTOM.update({'1024':_lx('one thousand and twenty four'),'839':_lx('eight hundr
  '380000':_lx('three hundred and eighty thousand'),'220000':_lx('two hundred and twenty thousand'),'2002':_lx('two thousand and two'),
  'millimetres':LEX['millimeters'] if 'millimeters' in LEX else 'mˈɪləmˌiɾəɹz','centimetres':LEX['centimeters'] if 'centimeters' in LEX else 'sˈɛntəmˌiɾəɹz',
  'metres':LEX['meters'],'gallivan':'ɡˈæləvən','britney':LEX.get('britney','bɹˈɪtni'),'doubling':LEX.get('doubling','dˈʌbəlɪŋ')})
+CUSTOM.update({'720':_lx('seven hundred and twenty'),'265':_lx('two hundred and sixty five'),'455':_lx('four hundred and fifty five'),'redraw':'ɹidɹˈɔ','ali':'ˈɑli','santa':'sˈæntə'})
 CUSTOM.update({'omar':'ˈOmɑɹ','sara':'sˈɑɹə'})
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()

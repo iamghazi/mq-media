@@ -1,4 +1,4 @@
-# Carousel, Fri 25 Dec 2026, 19:30 Dubai: Winter Maths Challenge #5 + answers to #4 (DRAFT, waits for Ghazi)
+# Carousel, Fri 25 Dec 2026, 19:30 Dubai: Winter Maths Challenge #5 + answers to #4 (DRAFT v2, 24 Dec: Christmas greeting on slide 1 + caption, Ghazi's choice; waits for Ghazi)
 Slides 01–08 (toolkit v2; word limits OK, no OVERFLOW). No photos (photo_check: nothing to check). No child's face.
 Real examples: cover = #4's Grades 3–5 puzzle (AED 100, 3 shawarmas at AED 12, 3 juices at AED 7 → change AED 43, on slide 2); #4 answers AED 43, 85, 1/6; new: Grades 3–5 6 rows of 4 chocolates shared by 3 → 8 each; Grades 6–8 8 litres per 100 km, 250 km → 20 litres; Grades 9–12 sum 15, product 56 → 7 and 8.
 Takeaway: check Wednesday's answers, then one 5-minute puzzle for your child's level.
@@ -14,7 +14,7 @@ Takeaway: check Wednesday's answers, then one 5-minute puzzle for your child's l
 Chosen: 1. Works alone (the puzzle and prices are on slide 1); slide 2 pays it off at once.
 
 ## Slides
-1. WINTER MATHS CHALLENGE #5 · DUBAI / AED 100. 3 shawarmas, 3 juices. Change? / Shawarma AED 12. Juice AED 7.
+1. MERRY CHRISTMAS · CHALLENGE #5 · DUBAI / AED 100. 3 shawarmas, 3 juices. Change? / Shawarma AED 12. Juice AED 7.
 2. It's AED 43. 1 shawarma + 1 juice = AED 19. 3 × 19 = AED 57. 100 − 57 = AED 43.
 3. Challenge #4: all answers. Grades 3–5: AED 43. Grades 6–8: 85. Grades 9–12: 1/6.
 4. Grades 3–5: A box has 6 rows of 4 chocolates. 3 children share them. How many each?
@@ -24,7 +24,7 @@ Chosen: 1. Works alone (the puzzle and prices are on slide 1); slide 2 pays it o
 8. Comment the answer + grade. Answers in Challenge #6 on Sun 27 Dec. Save this and share it with a Dubai parent. [Save · Share · Comment]
 
 ## Alt text
-1. Text: Winter Maths Challenge number 5, Dubai. A 100 dirham note. 3 shawarmas and 3 juices. What is the change? Shawarma 12 dirhams, juice 7 dirhams.
+1. Text: Merry Christmas. Challenge number 5, Dubai. A 100 dirham note. 3 shawarmas and 3 juices. What is the change? Shawarma 12 dirhams, juice 7 dirhams.
 2. It's 43 dirhams. 1 shawarma plus 1 juice is 19 dirhams. 3 times 19 is 57 dirhams. 100 minus 57 is 43 dirhams.
 3. Challenge number 4, all answers. Grades 3 to 5: 43 dirhams. Grades 6 to 8: 85. Grades 9 to 12: 1 in 6.
 4. Grades 3 to 5 puzzle: a box has 6 rows of 4 chocolates. 3 children share them equally. How many does each child get?
@@ -34,7 +34,7 @@ Chosen: 1. Works alone (the puzzle and prices are on slide 1); slide 2 pays it o
 8. Comment the answer and grade. Answers in Challenge number 6 on Sunday 27 December. Save this and share it with a Dubai parent.
 
 ## Instagram caption
-Dubai parents: you pay with AED 100 for 3 shawarmas (AED 12 each) and 3 juices (AED 7 each). What is the change? 🧩 (It's AED 43.) Then 3 new puzzles for Grades 3–12.
+Merry Christmas to all who celebrate! 🎄 Dubai parents: you pay with AED 100 for 3 shawarmas (AED 12 each) and 3 juices (AED 7 each). What is the change? 🧩 (It's AED 43.) Then 3 new puzzles for Grades 3–12.
 
 Challenge #4 answers:
 🔸 Grades 3–5: AED 43 (12 + 7 = 19, 3 × 19 = 57, 100 − 57 = 43)
