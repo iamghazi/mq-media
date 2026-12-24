@@ -4,7 +4,8 @@
    "type": "cover",
    "kicker": "MERRY CHRISTMAS · CHALLENGE #5 · DUBAI",
    "title": "<o>AED 100</o>.\n3 shawarmas,\n3 juices. Change?",
-   "sub": "Shawarma AED 12. Juice AED 7."
+   "sub": "Shawarma AED 12. Juice AED 7.",
+   "art": true
   },
   {
    "type": "text",
@@ -50,7 +51,9 @@
    "type": "cta",
    "title": "Comment the <o>answer + grade</o>.",
    "text": "Answers in Challenge #6 on Sun 27 Dec. Save this and share it with a Dubai parent.",
-   "button": "Save · Share · Comment"
+   "button": "Save · Share · Comment",
+   "art": true
   }
- ]
+ ],
+ "theme": "xmas"
 }

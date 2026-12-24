@@ -1,6 +1,6 @@
 # Reel, Fri 25 Dec 2026, 13:30 Dubai: Secret Santa maths (DRAFT, waits for Ghazi)
 Replaces the paper-folding Reel for 25 Dec (Ghazi, 24 Dec: Christmas angle, chose "Secret Santa"). Paper folding (mq-paper-fold-42-moon.mp4, post.md) is kept for a later open day.
-File: mq-secret-santa-63-percent.mp4 (51.6 s, am_michael 1.15, -14.2 LUFS, 1080 x 1920, 30 fps). New festive-green look with name slips and a gift box. No photos.
+File: mq-secret-santa-63-percent.mp4 (51.6 s, am_michael 1.15, -14.2 LUFS, 1080 x 1920, 30 fps). v2 (Ghazi, 24 Dec: "show proper gift designs and a tree"): festive-green look, drawn Christmas tree with star and baubles, 6 wrapped gifts with bows and name tags on frame 0, hanging ornaments, falling snow, Redo/OK as baubles. No photos (Unsplash connector down; all art drawn in code, toolkit/xmas.py).
 Grade 6. Example: 6 people draw names. 6! = 720 ways; 265 have nobody drawing their own name; 455 of 720 ≈ 63% need a redraw; stays about 63% for 10 or 100 people. Ends: 3 people (Ali, Sara, Omar), list the 6 ways, in how many does nobody get their own name? (2)
 Takeaway: "someone draws their own name" is likely, not rare: nearly 2 draws in 3.
 

@@ -1,5 +1,5 @@
 # Carousel, Fri 25 Dec 2026, 19:30 Dubai: Winter Maths Challenge #5 + answers to #4 (DRAFT v2, 24 Dec: Christmas greeting on slide 1 + caption, Ghazi's choice; waits for Ghazi)
-Slides 01–08 (toolkit v2; word limits OK, no OVERFLOW). No photos (photo_check: nothing to check). No child's face.
+Slides 01–08 (toolkit v2; word limits OK, no OVERFLOW). No photos (photo_check: nothing to check). v3 (Ghazi, 24 Dec): Christmas look (theme "xmas": green, snow, hanging ornaments on every slide; drawn tree + gift pile on slides 1 and 8). No child's face.
 Real examples: cover = #4's Grades 3–5 puzzle (AED 100, 3 shawarmas at AED 12, 3 juices at AED 7 → change AED 43, on slide 2); #4 answers AED 43, 85, 1/6; new: Grades 3–5 6 rows of 4 chocolates shared by 3 → 8 each; Grades 6–8 8 litres per 100 km, 250 km → 20 litres; Grades 9–12 sum 15, product 56 → 7 and 8.
 Takeaway: check Wednesday's answers, then one 5-minute puzzle for your child's level.
 
