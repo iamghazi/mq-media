@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "SCREEN TIME · WINTER BREAK · DUBAI",
+   "title": "“Can I have the iPad?”\n“Yes. After <o>10 questions</o>.”",
+   "sub": "Card on slide 3."
+  },
+  {
+   "type": "one",
+   "title": "The deal",
+   "text": "<o>10</o> maths questions first.\nAbout <o>20 minutes</o>.\nThen screen time."
+  },
+  {
+   "type": "text",
+   "title": "<o>Grade 4</o> card · 10 questions",
+   "text": "7×8 · 63÷9\n345+278 · 502−167\n24×3 · 3/4 of 20\n3,476 → nearest 100\n2/5+1/5 · 4:45 pm + 1½ h\nAED 50 − 3×AED 12"
+  },
+  {
+   "type": "chat",
+   "title": "When they push back",
+   "lines": [
+    {
+     "who": "kid",
+     "text": "That's not fair!"
+    },
+    {
+     "who": "parent",
+     "text": "10 questions, then your screen time. You pick the start time."
+    },
+    {
+     "who": "kid",
+     "text": "OK… 4 pm?"
+    }
+   ],
+   "text": "Same deal every day."
+  },
+  {
+   "type": "list",
+   "title": "Make the deal work",
+   "numbered": true,
+   "items": [
+    "Same time daily",
+    "20-minute timer",
+    "Mark it together",
+    "Redo wrong ones tomorrow",
+    "Then screens on"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Answers",
+   "text": "<g>56</g> · <g>7</g> · <g>623</g> · <g>335</g> · <g>72</g>\n<g>15</g> · <g>3,500</g> · <g>3/5</g>\n<g>6:15 pm</g> · <g>AED 14</g>"
+  },
+  {
+   "type": "one",
+   "title": "Tonight",
+   "text": "Copy this card on paper.\nGive it before the screen goes on."
+  },
+  {
+   "type": "cta",
+   "title": "Save this for <o>tomorrow's deal</o>.",
+   "text": "Share it with a Dubai parent.",
+   "button": "Save · Share"
+  }
+ ]
+}
