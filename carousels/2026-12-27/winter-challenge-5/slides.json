@@ -1,0 +1,56 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "WINTER MATHS CHALLENGE #5 · DUBAI",
+   "title": "<o>AED 100</o>.\n3 shawarmas,\n3 juices. Change?",
+   "sub": "Shawarma AED 12. Juice AED 7."
+  },
+  {
+   "type": "text",
+   "title": "It's <g>AED 43</g>.",
+   "text": "1 shawarma + 1 juice = AED 19.\n3 × 19 = AED 57.\n100 − 57 = <g>AED 43</g>."
+  },
+  {
+   "type": "list",
+   "title": "Challenge #4: all answers",
+   "numbered": false,
+   "items": [
+    "<o>Grades 3–5:</o> AED 43",
+    "<p>Grades 6–8:</p> 85",
+    "<g>Grades 9–12:</g> 1/6"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "<o>Grades 3–5</o>",
+   "q": "A box has <o>6 rows</o>\nof <o>4 chocolates</o>.\n<o>3 children</o> share them.\nHow many each?"
+  },
+  {
+   "type": "quiz",
+   "title": "<p>Grades 6–8</p>",
+   "q": "A car uses <o>8 litres</o>\nfor every <o>100 km</o>.\nHow many litres\nfor a <o>250 km</o> trip?"
+  },
+  {
+   "type": "quiz",
+   "title": "<g>Grades 9–12</g>",
+   "q": "Two numbers add to <o>15</o>.\nThey multiply to <o>56</o>.\nWhat are they?"
+  },
+  {
+   "type": "list",
+   "title": "Stuck? One hint each",
+   "numbered": false,
+   "items": [
+    "<o>3–5:</o> 6 × 4 = 24",
+    "<p>6–8:</p> 250 km = 2.5 × 100",
+    "<g>9–12:</g> x(15 − x) = 56"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Comment the <o>answer + grade</o>.",
+   "text": "Answers in Challenge #6 on Tue 29 Dec. Save this and share it with a Dubai parent.",
+   "button": "Save · Share · Comment"
+  }
+ ]
+}

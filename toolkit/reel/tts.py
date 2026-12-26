@@ -37,6 +37,7 @@ CUSTOM.update({'1024':_lx('one thousand and twenty four'),'839':_lx('eight hundr
  'metres':LEX['meters'],'gallivan':'ɡˈæləvən','britney':LEX.get('britney','bɹˈɪtni'),'doubling':LEX.get('doubling','dˈʌbəlɪŋ')})
 CUSTOM.update({'720':_lx('seven hundred and twenty'),'265':_lx('two hundred and sixty five'),'455':_lx('four hundred and fifty five'),'redraw':'ɹidɹˈɔ','ali':'ˈɑli','santa':'sˈæntə'})
 CUSTOM.update({'omar':'ˈOmɑɹ','sara':'sˈɑɹə'})
+CUSTOM.update({'1995':_lx('nineteen ninety five'),'1000':_lx('one thousand'),'11574':_lx('eleven thousand five hundred and seventy four'),'31700':_lx('thirty one thousand seven hundred'),'365':_lx('three hundred and sixty five')})
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
 def n2w(n):
