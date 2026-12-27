@@ -1,0 +1,88 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "GRADE 5 · FRACTIONS TEST · DUBAI",
+   "title": "“I'm just <o>bad at maths</o>.”\nSay this instead.",
+   "sub": "Test: 9/20. 4 lines for tonight."
+  },
+  {
+   "type": "chat",
+   "title": "Line 1: “Not yet”",
+   "lines": [
+    {
+     "who": "kid",
+     "text": "I got 9 out of 20. I'm bad at maths."
+    },
+    {
+     "who": "parent",
+     "text": "You haven't learnt fractions <o>yet</o>. Let's look at question 3."
+    }
+   ],
+   "text": "Blame the topic, not the child."
+  },
+  {
+   "type": "quiz",
+   "title": "Question 3",
+   "q": "1/2 + 1/4 = ?",
+   "opts": [
+    "Child wrote: <r>2/6</r>",
+    "Right answer: <g>3/4</g>"
+   ],
+   "note": "A common mistake: adding the tops and the bottoms."
+  },
+  {
+   "type": "chat",
+   "title": "Line 2: find what went right",
+   "lines": [
+    {
+     "who": "kid",
+     "text": "Everyone else gets it."
+    },
+    {
+     "who": "parent",
+     "text": "You got <g>9</g> right. Show me how you did question 1."
+    }
+   ]
+  },
+  {
+   "type": "chat",
+   "title": "Line 3: ask for the first step",
+   "lines": [
+    {
+     "who": "kid",
+     "text": "Just tell me the answer."
+    },
+    {
+     "who": "parent",
+     "text": "Tell me the first step. I'll tell you if it's right."
+    }
+   ]
+  },
+  {
+   "type": "chat",
+   "title": "Line 4: make it small",
+   "lines": [
+    {
+     "who": "kid",
+     "text": "I'll never be good at it."
+    },
+    {
+     "who": "parent",
+     "text": "10 minutes tonight. Then we try question 3 again."
+    }
+   ]
+  },
+  {
+   "type": "one",
+   "title": "Tonight · 10 minutes",
+   "text": "Halves into quarters:\n1/2 = <o>2/4</o>\n2/4 + 1/4 = <g>3/4</g>"
+  },
+  {
+   "type": "cta",
+   "title": "Save this for the <o>next test</o> that comes home.",
+   "text": "Share it with a Dubai parent.",
+   "button": "Save · Share"
+  }
+ ]
+}
