@@ -1,0 +1,72 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "TERM 2 STARTS MONDAY 4 JAN · DUBAI",
+   "title": "60/100 in maths.\nWhere did <o>40 marks</o> go?",
+   "sub": "Grade 6, term 1. Swipe."
+  },
+  {
+   "type": "big",
+   "title": "32 of the 40 lost marks",
+   "value": "3 topics",
+   "text": "Fractions <r>14</r> · Ratio <r>10</r> · Area <r>8</r>\nAll other topics: 8"
+  },
+  {
+   "type": "chat",
+   "title": "What the child says",
+   "lines": [
+    {
+     "who": "kid",
+     "text": "I lost marks everywhere."
+    },
+    {
+     "who": "parent",
+     "text": "Let's check. Questions 4, 9 and 12 are all <o>fractions</o>. That is 14 marks."
+    },
+    {
+     "who": "kid",
+     "text": "Oh. It's mostly fractions."
+    }
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Fractions, question 9",
+   "q": "2/3 of 24 = ?",
+   "opts": [
+    "Child wrote: <r>8</r>",
+    "Right answer: <g>16</g>"
+   ],
+   "note": "24 ÷ 3 = 8, then × 2. The child stopped at step 1."
+  },
+  {
+   "type": "list",
+   "title": "Find your 3 topics",
+   "items": [
+    "Get the paper",
+    "Circle lost marks",
+    "Note each topic",
+    "Add per topic",
+    "Pick the top 3"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Term 2: one topic a week",
+   "text": "Week 1 (from 4 Jan): <o>fractions</o>.\nWeek 2: <o>ratio</o>.\nWeek 3: <o>area</o>.\n20 minutes a day."
+  },
+  {
+   "type": "cta",
+   "title": "No paper at home? <o>We find the gaps.</o>",
+   "text": "Free Maths Assessment\nBMI = Bureau of Math Investigation\nDubai centre or online.",
+   "button": "WhatsApp +971 58 579 1397"
+  },
+  {
+   "type": "cta",
+   "title": "Save this for the <o>first test</o> of term 2.",
+   "text": "Share it with a Dubai parent.",
+   "button": "Save · Share"
+  }
+ ]
+}
