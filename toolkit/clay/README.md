@@ -49,3 +49,8 @@ mkdir -p /tmp/build/<date>-clay && cp toolkit/clay/* toolkit/assets/*.png /tmp/b
 8. Join: concat `part0.mp4`, `part1.mp4` with `-c copy`, add `work/mix.wav` as AAC 128k, `-movflags +faststart`. Check frame 0 and 3+ mid frames of the final file.
 9. Commit the mp4, a key-frame sheet and `src/` (film.html, timeline.py, audio.py, tl.json) to `reels/<date>/`.
 The render uses Chromium with SwiftShader (`--use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader`); render.js serves three.js from /tmp/three-src in place of the CDN.
+
+## Emotions (30 Dec 2026, Ghazi: "add a bit of emotion")
+Every character has brows, a smile/frown/"o"/flat mouth, blush, tears, a sweat drop and body slump. Moods: neutral, happy, proud, worried, sad, surprised, embarrassed, determined (see `moods-sheet.jpg`, made with `node moodtest.js`).
+In the episode set `window.EXPR = [[who, time, mood], ...]` before drawing; time is seconds or `[sceneIndex, 'word', n]` (the word's time from tl.json). Moods blend over 0.25 s and stay until the next entry for that character.
+Give every BMI case an emotion arc, for example: Pip proud -> surprised (mistake found) -> sad or embarrassed -> determined (the fix) -> happy/proud. Ollie stays kind: never laughs at the mistake. Sad moments are short (1-2 s) and always end in a win.

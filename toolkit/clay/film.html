@@ -129,6 +129,12 @@ function makeFriend(id,i){const f=F[id];
  for(const s of[-1,1]){const c=ball(.1,'#FF8FA3',.004,i,{fuzz:false});c.scale.set(1.3,.7,.5);c.position.set(s*.58,1.27,.77);body.add(c)}
  const mouth=new THREE.Mesh(new THREE.TorusGeometry(.12,.035,10,24,Math.PI),mat('#3B1D2A',{fuzz:false}));mouth.rotation.z=Math.PI;mouth.position.set(0,1.27,.93);body.add(mouth);
  const mo=ball(.11,'#3B1D2A',.002,i,{fuzz:false});mo.scale.set(1.1,.1,.4);mo.position.set(0,1.25,.92);body.add(mo); // open mouth for talking
+ // EMOTION PARTS: brows, frown, tears, sweat drop (driven by moods in draw)
+ const brows=[];for(const s of[-1,1]){const gb=new THREE.Group();gb.position.set(s*.34,1.79,.84);const br=bar(.15,.034,id=='ollie'?'#0B1220':'#3B1D2A');br.rotation.z=Math.PI/2;gb.add(br);body.add(gb);brows.push(gb)}
+ const frown=new THREE.Mesh(new THREE.TorusGeometry(.12,.035,10,24,Math.PI),mat('#3B1D2A',{fuzz:false}));frown.position.set(0,1.2,.93);frown.visible=false;body.add(frown);
+ const tears=[-1,1].map(s=>{const d=new THREE.Mesh(new THREE.SphereGeometry(.045,14,10),new THREE.MeshPhysicalMaterial({color:'#7CC8FF',roughness:.1,clearcoat:1,transparent:true,opacity:.9}));d.scale.set(.8,1.25,.8);d.userData.s=s;d.visible=false;body.add(d);return d});
+ const sweat=new THREE.Mesh(new THREE.SphereGeometry(.06,14,10),new THREE.MeshPhysicalMaterial({color:'#9AD8FF',roughness:.1,clearcoat:1,transparent:true,opacity:.92}));sweat.scale.set(.75,1.3,.6);sweat.position.set(.72,1.78,.6);sweat.visible=false;body.add(sweat);
+ const cheeks=[];body.children.forEach(o=>{if(o.isMesh&&o.material&&o.material.color&&o.material.color.getHexString()==='ff8fa3')cheeks.push(o)});
  for(const s of[-1,1]){const ft=ball(.28,f.belly,.02,i+s);ft.scale.set(1.1,.5,1.3);ft.position.set(s*.42,.12,.25);g.add(ft)}
  const arms=[];for(const s of[-1,1]){const a=new THREE.Group();a.position.set(s*.9,1.12,.1);const arm=bar(.32,.15,f.col);arm.position.y=-.22;a.add(arm);a.rotation.z=s*.55;body.add(a);arms.push(a)}
  const sign=new THREE.Group();sign.position.set(0,.84,1.02);
@@ -159,7 +165,7 @@ function makeFriend(id,i){const f=F[id];
   // a clay pizza cutter
   const pc=new THREE.Group();const wh=sh(new THREE.Mesh(clay(new THREE.CylinderGeometry(.17,.17,.04,32),.005,6,2),mat('#C9D3DC',{gloss:true,fuzz:false})));wh.rotation.z=Math.PI/2;
   const hd=bar(.26,.045,'#7F56D9');hd.position.y=-.3;pc.add(wh,hd);pc.position.set(.05,-.55,.15);arms[1].add(pc);}
- return {g,body,eyes,arms,mo,beak,id}}
+ return {g,body,eyes,arms,mo,beak,id,brows,mouth,frown,tears,sweat,cheeks}}
 
 // ---------- pizza wedges ----------
 const CRUST='#E9A94F',CHEESE='#FFCB52',PEP='#C8372D',BASIL='#3F9B4B';
@@ -231,8 +237,34 @@ function label(el,x,z,txt,cls){if(!txt){el.style.display='none';return}pr.set(x,
  el.style.left=((pr.x+1)/2*1080)+'px';el.style.top=((1-pr.y)/2*1920+8)+'px';el.className='lbl'+(cls?' '+cls:'');if(el._t!==txt){el.innerHTML=txt;el._t=txt}}
 const fr=(a,b)=>`<span class="fr"><b>${a}</b><i>${b}</i></span>`;
 
+// ---------- emotions ----------
+// MOODS: brow = inner-end lift (rad), by = brow height, eye = eye height, mouth: smile|frown|o|flat, size, blush, slump, tears, sweat
+const MOODS={neutral:{brow:0,by:0,eye:1,mouth:'smile',size:.85,blush:1,slump:0},
+ happy:{brow:-.12,by:.03,eye:.5,mouth:'smile',size:1.35,blush:1.35,slump:-.06},
+ proud:{brow:-.18,by:.01,eye:.72,mouth:'smile',size:1.1,blush:1.2,slump:-.1},
+ worried:{brow:.42,by:.03,eye:1.05,mouth:'flat',size:.7,blush:.9,slump:.04,sweat:1},
+ sad:{brow:.48,by:-.02,eye:.62,mouth:'frown',size:.9,blush:.8,slump:.14,tears:1},
+ surprised:{brow:0,by:.1,eye:1.22,mouth:'o',size:1,blush:1,slump:-.03},
+ embarrassed:{brow:.3,by:.01,eye:.8,mouth:'flat',size:.6,blush:2.3,slump:.06,sweat:1},
+ determined:{brow:-.42,by:-.02,eye:.85,mouth:'flat',size:.8,blush:1,slump:-.04}};
+window.EXPR=window.EXPR||[]; // [[who, time (s) or [scene, 'word'], mood], ...] set by the episode
+window.MOOD_OVERRIDE=null;
+function moodAt(who,t){if(window.MOOD_OVERRIDE&&window.MOOD_OVERRIDE[who])return [MOODS[window.MOOD_OVERRIDE[who]],1,MOODS.neutral];
+ let cur='neutral',prev='neutral',t0=-9;for(const [w,tt,m] of window.EXPR){const at_=Array.isArray(tt)?W(tt[0],tt[1],tt[2]||1):tt;if(w===who&&at_<=t&&at_>=t0){prev=cur;cur=m;t0=at_}}
+ return [MOODS[cur],Math.min(1,(t-t0)/.25),MOODS[prev]]}
+function applyMood(c,t){const [m,k,p]=moodAt(c.id,t);const L=(a,b)=>a+(b-a)*k;const g=x=>L(p[x]??0,m[x]??0);
+ c.brows.forEach((b,j)=>{const s=j?1:-1;b.rotation.z=-s*g('brow');b.position.y=1.79+g('by')});
+ const eye=g('eye');c.eyes.forEach(e=>{if(e.scale.y>=1)e.scale.y=eye});
+ const mt=k>.5?m.mouth:p.mouth,sz=g('size');
+ if(c.id!=='ollie'){c.mouth.visible=mt==='smile'||mt==='flat';c.mouth.scale.set(sz,mt==='flat'?.18:sz,1);c.frown.visible=mt==='frown';c.frown.scale.setScalar(sz);if(mt==='o'){c.mo.scale.set(.75,.85,.4)}}
+ else{if(mt==='o'&&c.beak)c.beak.scale.y=1.35}
+ c.cheeks.forEach(ch=>{const b=g('blush');ch.scale.set(1.3*b,.7*Math.sqrt(b),.5)});
+ c.body.rotation.x+=g('slump');
+ const tr=k>.5?(m.tears||0):(p.tears||0);c.tears.forEach((d,j)=>{d.visible=!!tr;if(tr){const ph=((t*.7+j*.5)%1);d.position.set(d.userData.s*.36,1.36-ph*.32,.9);d.material.opacity=.9*(1-ph*.6)}});
+ const sw=k>.5?(m.sweat||0):(p.sweat||0);c.sweat.visible=!!sw;if(sw)c.sweat.position.y=1.82-((t*.5)%1)*.18}
+window.CAM_OVERRIDE=null;
 window.draw=t=>{
- shot(t);
+ shot(t);if(window.CAM_OVERRIDE){const [cp,cl,off]=window.CAM_OVERRIDE;camera.position.set(...cp);camera.lookAt(new THREE.Vector3(...cl));camera.setViewOffset(1080,1920,0,off||0,1080,1920);camera.updateMatrixWorld()}
  // ---- HTML scenes ----
  S.forEach((s,si)=>{const el=document.getElementById('s'+si);const fin=si===0?1:cl((t-s.t0+.15)/.3),fout=si===S.length-1?1:cl((S[si+1].t0-t)/.25);
   const o=Math.min(fin,fout);el.style.opacity=o;el.style.display=o>0?'block':'none';if(!o)return;
@@ -264,7 +296,7 @@ window.draw=t=>{
   // talking mouth
   if(c.mo){c.mo.scale.y=tk?.25+Math.abs(Math.sin(t*14))*.9:.1}
   if(c.beak){c.beak.scale.y=tk?1+Math.abs(Math.sin(t*14))*.25:1}
-  const bl=((t*.31+i*.37+.5)%1)<.035?.15:1;c.eyes.forEach(e=>e.scale.y=bl)});
+  const bl=((t*.31+i*.37+.5)%1)<.035?.15:1;c.eyes.forEach(e=>e.scale.y=bl);applyMood(c,t)});
  // ---- pizzas ----
  const tCut=W(4,'slices'),tFlyA=W(5,'3'),tFlyB=W(5,'2'),t7=S[6].t0,tFif=W(2,'fifths'),tMis=W(3,'mistake');
  const pop=t0=>t<t0?0:eBack(cl((t-t0)/.35));
