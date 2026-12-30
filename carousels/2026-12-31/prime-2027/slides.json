@@ -1,0 +1,60 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "HAPPY NEW YEAR · DUBAI",
+   "title": "Is <o>2027</o> a\nprime number?",
+   "sub": "Ask your child first. Then swipe."
+  },
+  {
+   "type": "text",
+   "title": "<g>Yes.</g> 2027 is prime.",
+   "text": "Only <b>1</b> and <b>2027</b> divide it exactly.\nYour child can check it in a few minutes."
+  },
+  {
+   "type": "list",
+   "title": "The check",
+   "numbered": true,
+   "items": [
+    "Odd: not ÷ 2",
+    "Digit sum 11: not ÷ 3",
+    "Ends in 7: not ÷ 5",
+    "7 × 289 = 2023: not ÷ 7"
+   ]
+  },
+  {
+   "type": "big",
+   "title": "Why stop at 43?",
+   "value": "2025",
+   "text": "45 × 45 = 2025. So test primes up to 43 only. A factor above 45 needs a partner below 45."
+  },
+  {
+   "type": "big",
+   "title": "Twin primes",
+   "value": "2 apart",
+   "text": "2027 and 2029 are both prime. Prime years: 2017, 2027, 2029, then 2039."
+  },
+  {
+   "type": "one",
+   "title": "365 days in 2027",
+   "text": "2027 ÷ 4 = 506, remainder <o>3</o>.\nNot a leap year. Next 29 February: <p>2028</p>."
+  },
+  {
+   "type": "list",
+   "title": "Challenge #5: answers",
+   "numbered": false,
+   "items": [
+    "<o>Grades 3–5:</o> 8 each",
+    "<p>Grades 6–8:</p> 20 litres",
+    "<g>Grades 9–12:</g> 7 and 8"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Thank you for 2026 💜",
+   "text": "Thank you for solving with us. Save this for 1 January.",
+   "button": "Share with a Dubai parent",
+   "note": "Math Quotient · Dubai"
+  }
+ ]
+}
