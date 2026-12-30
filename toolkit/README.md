@@ -11,7 +11,10 @@ export KOKORO_DIR=/tmp/kokoro-multi-lang-v1_0
 ```
 Python has numpy, onnxruntime, pillow. Node has playwright with Chromium (`require('playwright')` works anywhere). PyPI and npm installs are blocked; GitHub release downloads work.
 
-## Build a Reel (1080 x 1920, 30 fps, 35–55 s)
+## Reel format (from 31 Dec 2026): clay cast episodes
+Ghazi, 30 Dec 2026: build every daily Reel as a clay-character episode. Follow **`toolkit/clay/README.md`** (cast, episode shape, layout, build). The 2D motion-graphics steps below are the old format: use them only if Ghazi asks for it, or as the fallback if the 3D render fails twice.
+
+## Build a Reel, old 2D format (1080 x 1920, 30 fps, 35–55 s)
 Work in a new folder, for example `/tmp/build/<date>-reel/`. Copy `reel/*` and `assets/*.png` into it.
 1. `timeline.py`: `SCENES = [[line, line], ...]`, one list per scene. STE100, short sentences. Numbers as digits ("50 percent" is read and shown as 50%).
 2. `python3 tts.py <voice> <speed>`: `am_michael 1.15` (default) or `hm_omega 1.1` (Indian English; use for AED / Dubai-life topics). New words not in the lexicon: add to `CUSTOM` in tts.py (phonemes), keep the change in the repo.
