@@ -1,6 +1,6 @@
-# Clay cast Reels (default Reel format from 31 Dec 2026)
+# Clay cast Reels (BMI case Reels only, from 30 Dec 2026)
 
-Ghazi, 30 Dec 2026: "start building videos like these instead". Every daily Reel is now a short clay-character episode, rendered in 3D with three.js.
+Ghazi, 30 Dec 2026: clay cast episodes are for BMI (Bureau of Math Investigation) case Reels only ("not all, only when its BMI, rest should be as it is"). All other Reels keep the 2D format in toolkit/README.md.
 First episode (the model to copy): `reels/drafts/clay-pizza-fractions/` (BMI case "the shrinking pizza", 1/2 + 1/3 = 5/6, 50.4 s).
 The interactive cast page: https://claude.ai/artifact/3shLykEsn2nw67p9wS5vbD ("Clay maths friends").
 
@@ -22,7 +22,7 @@ Use 2–3 characters per episode (Ollie + the one who makes the mistake + the on
 5. The fix: another character fixes it with the objects; labels show the maths.
 6. The win: the right answer, "Oh!" moment, confetti.
 7. Your turn: a new question for the comments, then "Follow for the next case." and the MQ logo.
-Not a mistake topic (a fun fact, a date, a plan)? Keep the cast: Ollie presents, the others act it out with clay props. Same rules: STE100, real facts only, BMI spelled out, one-on-one, no fees, no promised marks, offer wording from facts.md only.
+Same rules: STE100, real facts only, BMI spelled out, one-on-one, no fees, no promised marks, offer wording from facts.md only.
 
 ## Frame layout (1080 x 1920)
 - Tag pill y 96 ("BMI CASE FILE"). Top cards y 170–650 (white card, dark border, fractions with `.fr`).
