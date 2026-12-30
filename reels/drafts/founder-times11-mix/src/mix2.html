@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Founder + trick mix v2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter Display',Inter,sans-serif;color:#fff;background:#0A0F24}
+#bg{position:absolute;inset:-200px}
+.blob{position:absolute;width:1100px;height:1100px;border-radius:50%}
+#grid{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.13) 2px,transparent 2.5px);background-size:54px 54px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 40%,rgba(5,8,20,.65) 100%)}
+.el{position:absolute;will-change:transform,opacity}
+.big{font-weight:900;letter-spacing:-.03em;line-height:1}
+.tile{position:absolute;width:190px;height:220px;border-radius:34px;font-weight:900;font-size:150px;line-height:220px;text-align:center;color:#fff;
+ box-shadow:inset 0 6px 0 rgba(255,255,255,.35),inset 0 -10px 0 rgba(0,0,0,.18),0 24px 50px rgba(0,0,0,.45)}
+.tA{background:linear-gradient(160deg,#8D6BF0,#5B34C0)}.tB{background:linear-gradient(160deg,#25C98F,#0B8A5F)}.tS{background:linear-gradient(160deg,#FF8A4C,#E2430A)}
+.chip{position:absolute;padding:12px 26px;border-radius:999px;font-weight:800;font-size:30px;letter-spacing:.12em;white-space:nowrap}
+.glass{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.22);border-radius:36px}
+#card{position:absolute;overflow:hidden;z-index:4}
+#card img{position:absolute;left:0;top:0;width:720px;height:1280px;transform-origin:0 0}
+#ring{position:absolute;z-index:3;border-radius:46px;background:conic-gradient(from 0deg,#EA4B0D,#FFB347,#8D6BF0,#25C98F,#EA4B0D)}
+#cardTag{position:absolute;z-index:5;font-weight:800;font-size:28px;padding:8px 18px;border-radius:999px;background:#fff;color:#0A0F24;white-space:nowrap}
+#topfade{position:absolute;left:0;top:0;width:1080px;height:620px;background:linear-gradient(180deg,rgba(6,9,24,.75),transparent);z-index:5}
+#over{position:absolute;inset:0;z-index:6}
+.sc{position:absolute;inset:0}
+#caps{position:absolute;left:40px;width:1000px;text-align:center;z-index:8;font-weight:900;font-size:66px;line-height:1.15;text-transform:uppercase;letter-spacing:-.01em}
+#caps .w{display:inline-block;margin:0 10px;padding:2px 14px;border-radius:16px;text-shadow:0 4px 0 rgba(0,0,0,.55),0 0 24px rgba(0,0,0,.5)}
+#caps .on{background:#EA4B0D;text-shadow:none}
+#prog{position:absolute;left:0;top:0;height:10px;background:linear-gradient(90deg,#FFB347,#EA4B0D);z-index:9}
+.ray{position:absolute;width:14px;height:90px;border-radius:7px;background:#FFB347;transform-origin:50% 50%}
+</style></head><body>
+<div id="stage">
+ <div id="bg"><div class="blob" id="b1"></div><div class="blob" id="b2"></div><div class="blob" id="b3"></div></div>
+ <div id="grid"></div><div id="vig"></div>
+
+ <!-- animation scenes (behind the card) -->
+ <div class="sc" id="a2">
+  <div class="chip glass el" data-at="6.55" data-fx="drop" style="left:60px;top:120px">THE RULE</div>
+  <div class="el big" data-at="w:multiply" data-fx="kick" style="left:0;top:270px;width:1080px;text-align:center;font-size:84px;color:#B9C2E8">ANY 2-DIGIT NUMBER</div>
+  <div class="tile tA el" id="rA" data-at="w:multiply" data-fx="flip">A</div>
+  <div class="tile tB el" id="rB" data-at="w:multiply" data-fx="flip" data-d=".12">B</div>
+  <div class="el big" id="rX" data-at="w:number" data-fx="spin" style="left:640px;top:490px;font-size:170px;color:#FFB347">×11</div>
+  <div class="el big" data-at="w:add" data-fx="kick" style="left:0;top:820px;width:1080px;text-align:center;font-size:160px"><span style="color:#B79CFF">A</span> + <span style="color:#4FE0AE">B</span></div>
+  <div class="tile tS el" id="rS" data-at="w:put" data-fx="none" style="width:300px;font-size:120px">A+B</div>
+  <div class="el big" data-at="w:put" data-fx="kick" style="left:0;top:1030px;width:1080px;text-align:center;font-size:58px;color:#FFB347">SUM GOES IN THE MIDDLE</div>
+ </div>
+ <div class="sc" id="a4">
+  <div class="chip glass el" data-at="12.7" data-fx="drop" style="left:60px;top:120px">EXAMPLE</div>
+  <div class="el big" id="e52" data-at="w:52" data-fx="none" style="left:0;top:240px;width:1080px;text-align:center;font-size:300px"><span id="e5" style="display:inline-block">5</span><span id="e2" style="display:inline-block">2</span></div>
+  <div class="el big" id="eX" data-at="w:times" data-fx="slam" style="left:0;top:560px;width:1080px;text-align:center;font-size:120px;color:#FFB347">× 11</div>
+  <div class="el" id="eRing" data-at="w:plus" data-fx="none" style="left:390px;top:690px;width:300px;height:300px;border-radius:50%;border:10px solid #FFB347"></div>
+  <div class="el big" id="ePlus" data-at="w:plus" data-fx="spin" style="left:0;top:770px;width:1080px;text-align:center;font-size:130px;color:#FFB347">+</div>
+  <div class="el big" id="eSum" data-at="w:is#2" data-fx="none" style="left:0;top:1000px;width:1080px;text-align:center;font-size:110px;color:#B9C2E8">5 + 2 = <span id="roll" style="color:#FF8A4C">0</span></div>
+  <div id="trail"></div>
+  <div class="el big" id="e7" data-at="w:put#2" data-fx="none" style="left:0;top:240px;width:1080px;text-align:center;font-size:300px;color:#FF8A4C">7</div>
+  <div class="el" id="burst" style="left:540px;top:400px"></div>
+  <div class="el chip" data-at="w:572" data-fx="slam" style="left:330px;top:640px;background:#0E9F6E;font-size:48px;padding:16px 40px">✓ ANSWER: 572</div>
+ </div>
+ <div class="sc" id="a6">
+  <div class="el big" data-at="22.2" data-fx="kick" style="left:0;top:170px;width:1080px;text-align:center;font-size:150px">YOUR <span style="color:#FF8A4C">TURN</span></div>
+  <div class="el big glass" data-at="22.3" data-fx="slam" style="left:90px;top:390px;width:900px;padding:50px 0;text-align:center;font-size:190px">63×11=<span id="q" style="display:inline-block;color:#B79CFF">?</span></div>
+  <div class="el" data-at="w:write" data-fx="kick" style="left:110px;top:740px;width:560px;padding:28px 34px;border-radius:34px 34px 34px 8px;background:#fff;color:#0A0F24;font-weight:800;font-size:44px;line-height:1.2">
+   <div style="display:flex;align-items:center;gap:18px"><div style="width:64px;height:64px;border-radius:50%;background:linear-gradient(160deg,#8D6BF0,#5B34C0);flex:none"></div><div>Comment your<br>answer below</div></div>
+   <div id="dots" style="margin-top:14px;font-size:60px;letter-spacing:8px;color:#8D6BF0">• • •</div></div>
+  <div class="el" data-at="w:comments" data-fx="drop" style="left:110px;top:1025px;width:560px;padding:20px;border-radius:999px;background:linear-gradient(90deg,#FF8A4C,#E2430A);font-weight:800;font-size:40px;text-align:center">+ Follow for more tricks</div>
+  <div class="el" data-at="w:comments" data-fx="drop" data-d=".1" style="left:110px;top:1130px;width:420px;padding:16px 24px;border-radius:24px;background:#112F3B;border:2px solid rgba(255,255,255,.25)"><img src="logo_light.png" style="width:100%;display:block"></div>
+ </div>
+
+ <div id="ring"></div><div id="card"><img id="hf"></div><div id="cardTag">Himanshu · Founder</div>
+ <div id="topfade"></div>
+
+ <!-- overlays on the full-screen founder -->
+ <div id="over">
+  <div class="sc" id="h0">
+   <div class="chip el" data-at="0.1" data-fx="drop" style="left:60px;top:110px;background:#EA4B0D">TIMES 11 TRICK</div>
+   <div class="chip el glass" data-at="0.2" data-fx="drop" style="right:60px;top:110px">GRADE 4–5</div>
+   <div class="el big" data-at="0.3" data-fx="fromL" style="left:150px;top:210px;font-size:210px">52</div>
+   <div class="el big" data-at="0.45" data-fx="spin" style="left:450px;top:225px;font-size:180px;color:#FFB347">×</div>
+   <div class="el big" data-at="0.6" data-fx="fromR" style="left:620px;top:210px;font-size:210px">11</div>
+   <div class="el chip" data-at="0.95" data-fx="slam" style="left:345px;top:450px;background:#fff;color:#0A0F24;font-size:46px;padding:12px 34px">IN 1 STEP</div>
+   <div class="el" data-at="1.3" data-fx="wipe" style="left:60px;top:1060px;padding:18px 30px 18px 40px;border-radius:20px;background:#fff;color:#0A0F24;border-left:12px solid #EA4B0D">
+    <div style="font-weight:900;font-size:46px;line-height:1.05">Himanshu Jain</div><div style="font-weight:700;font-size:30px;color:#EA4B0D">Founder, Math Quotient</div></div>
+  </div>
+  <div class="sc" id="h1">
+   <div class="el chip" data-at="w:trick" data-fx="slam" style="left:300px;top:200px;background:#EA4B0D;font-size:60px;padding:16px 44px">A SMART TRICK</div>
+  </div>
+  <div class="sc" id="h3">
+   <div class="el big" data-at="w:look" data-fx="slam" style="left:0;top:220px;width:1080px;text-align:center;font-size:200px;color:transparent;-webkit-text-stroke:6px #fff">LOOK</div>
+  </div>
+  <div class="sc" id="h5">
+   <div class="chip el" data-at="19.4" data-fx="drop" style="left:60px;top:110px;background:#EA4B0D">YOUR TURN</div>
+   <div class="el big" data-at="w:63" data-fx="fromL" style="left:150px;top:210px;font-size:210px">63</div>
+   <div class="el big" data-at="w:times#2" data-fx="spin" style="left:450px;top:225px;font-size:180px;color:#FFB347">×</div>
+   <div class="el big" data-at="w:11#3" data-fx="fromR" style="left:620px;top:210px;font-size:210px">11</div>
+  </div>
+ </div>
+ <div id="caps"></div>
+ <div id="prog"></div>
+</div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),lerp=(a,b,p)=>a+(b-a)*p,eOut=x=>1-Math.pow(1-x,3),eIO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,
+ eBack=x=>{const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},spring=x=>x<=0?0:1-Math.exp(-7*x)*Math.cos(11*x);
+let TL=null;window.setTL=t=>TL=t;
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
+function at(key){if(!key.startsWith('w:'))return parseFloat(key);let [w,n]=key.slice(2).split('#');n=n?parseInt(n):1;let c=0;
+ for(let i=0;i<TL.words.length;i++){if(norm(TL.words[i])===w){c++;if(c===n)return TL.w[i]}}console.log('MISSING',key);return 0}
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.el').forEach(e=>{e.dataset.base=e.style.transform||''});
+function fx(e,t){if(!e.dataset.at)return;const t0=at(e.dataset.at)+(+e.dataset.d||0),u=t-t0,f=e.dataset.fx,b=e.dataset.base;
+ if(f==='none')return;if(u<0){e.style.opacity=0;return}
+ let tr='',o=1;const p=cl(u/.5),s=spring(u/.9);
+ if(f==='kick'){tr=`translateY(${(1-eOut(cl(u/.4)))*80}px) skewY(${(1-eOut(cl(u/.4)))*-6}deg)`;o=cl(u/.2)}
+ else if(f==='drop'){tr=`translateY(${(1-s)*-60}px)`;o=cl(u/.15)}
+ else if(f==='slam'){tr=`scale(${lerp(2.2,1,eOut(cl(u/.22)))}) rotate(${lerp(-10,-2,eOut(cl(u/.3)))}deg)`;o=cl(u/.1)}
+ else if(f==='spin'){tr=`rotate(${(1-eOut(cl(u/.5)))*-270}deg) scale(${lerp(.2,1,eBack(cl(u/.5)))})`;o=cl(u/.15)}
+ else if(f==='fromL'){tr=`translateX(${(1-s)*-700}px) skewX(${(1-eOut(cl(u/.35)))*20}deg)`;o=cl(u/.12)}
+ else if(f==='fromR'){tr=`translateX(${(1-s)*700}px) skewX(${(1-eOut(cl(u/.35)))*-20}deg)`;o=cl(u/.12)}
+ else if(f==='wipe'){e.style.clipPath=`inset(0 ${100-100*eOut(cl(u/.45))}% 0 0 round 20px)`;tr=`translateX(${(1-eOut(cl(u/.45)))*-40}px)`}
+ else if(f==='flip'){tr=`perspective(900px) rotateY(${(1-eOut(cl(u/.55)))*-120}deg) scale(${lerp(.5,1,eBack(cl(u/.55)))})`;o=cl(u/.15)}
+ e.style.opacity=o;e.style.transform=b+' '+tr}
+function shotAt(t){let k=0;TL.shots.forEach((s,i)=>{if(t>=s[1])k=i});return k}
+const SMALL={x:690,y:1390,w:340,h:450,s:.78,fx:360,fy:420};
+function img(el,src){return new Promise(r=>{if(el.dataset.src===src)return r();el.dataset.src=src;el.onload=()=>r();el.onerror=()=>r();el.src=src})}
+window.draw=async t=>{
+ const k=shotAt(t),S=TL.shots[k],[kind,a,b,o]=S,u=t-a;
+ // background: moving colour blobs, drifting dots
+ const B=[['b1','#6941C6',.55,200,300,.23],['b2','#EA4B0D',.38,700,900,.17],['b3','#0E9F6E',.32,250,1500,.29]];
+ B.forEach(([id,c,al,x,y,sp],i)=>{const e=$(id);e.style.background=`radial-gradient(circle,${c} 0%,transparent 68%)`;e.style.opacity=al;
+  e.style.transform=`translate(${x-550+Math.sin(t*sp+i)*220}px,${y-550+Math.cos(t*sp*1.3+i*2)*260}px) scale(${1+.15*Math.sin(t*.5+i)})`});
+ $('grid').style.backgroundPosition=`${t*18}px ${t*-30}px`;
+ // the founder card: full screen on H shots, a floating card on A shots, with a smooth morph between
+ let p=0;if(kind==='A'){p=eIO(cl(u/.5));const nx=TL.shots[k+1];if(nx&&nx[0]==='H')p=Math.min(p,eIO(cl((b-t)/.45)))}
+ let z=1;if(kind==='H'){const pr=k>0&&TL.shots[k-1][0]==='H';z=lerp(o.zoom[0],o.zoom[1],cl(u/(b-a)));if(pr)z*=1+.08*(1-eOut(cl(u/.25)))}
+ const cx=lerp(0,SMALL.x,p),cy=lerp(0,SMALL.y,p),cw=lerp(1080,SMALL.w,p),ch=lerp(1920,SMALL.h,p),rad=lerp(0,40,p);
+ const card=$('card');card.style.left=cx+'px';card.style.top=cy+'px';card.style.width=cw+'px';card.style.height=ch+'px';card.style.borderRadius=rad+'px';
+ const tilt=p*(-3+Math.sin(t*1.6)*1.2),bob=p*Math.sin(t*2.1)*8;card.style.transform=`translateY(${bob}px) rotate(${tilt}deg)`;
+ // image inside: full = scale 1.5*z anchored on the face, small = scale SMALL.s centred on the face
+ const sF=1.5*z,lF=540-360*sF,tF=525-350*sF,sS=SMALL.s,lS=SMALL.w/2-SMALL.fx*sS,tS=SMALL.h/2-SMALL.fy*sS;
+ const im=$('hf');const fi=Math.min(616,Math.floor(t*25)+1);await img(im,'work/head/'+String(fi).padStart(4,'0')+'.jpg');
+ im.style.transform=`translate(${lerp(lF,lS,p)}px,${lerp(tF,tS,p)}px) scale(${lerp(sF,sS,p)})`;
+ const ring=$('ring');ring.style.opacity=p;ring.style.left=(cx-8)+'px';ring.style.top=(cy-8)+'px';ring.style.width=(cw+16)+'px';ring.style.height=(ch+16)+'px';
+ ring.style.transform=card.style.transform;ring.style.filter=`hue-rotate(${t*60}deg)`;
+ const tag=$('cardTag');tag.style.opacity=cl((p-.8)/.2);tag.style.left=(SMALL.x+30)+'px';tag.style.top=(SMALL.y+SMALL.h-30+bob)+'px';
+ $('topfade').style.opacity=kind==='H'?1:0;
+ if(kind==='A'&&k===2)rule(t);
+ // overlays on H, scenes on A
+ document.querySelectorAll('#over .sc').forEach(sc=>{const on=kind==='H'&&sc.id==='h'+k;sc.style.display=on?'block':'none';if(on)sc.querySelectorAll('.el').forEach(e=>fx(e,t))});
+ document.querySelectorAll('#stage > .sc').forEach(sc=>{const on=kind==='A'&&sc.id==='a'+k;sc.style.display=on?'block':'none';
+  if(on){sc.style.opacity=cl((b-t)/.3);sc.querySelectorAll('.el').forEach(e=>fx(e,t))}});
+ if(kind==='A'&&k===2)rule(t);if(kind==='A'&&k===4)example(t);if(kind==='A'&&k===6){const q=$('q');q.style.transform=`rotate(${Math.sin(t*5)*14}deg) scale(${1+.08*Math.sin(t*9)})`;$('dots').style.opacity=.4+.6*Math.abs(Math.sin(t*4))}
+ $('prog').style.width=(1080*t/TL.total)+'px';
+ caps(t,kind)};
+function rule(t){const t1=at('w:multiply'),tm=at('w:put');const sp=eIO(cl((t-tm)/.5));
+ [['rA',200-sp*90],['rB',420+sp*360]].forEach(([id,x])=>{const e=$(id);e.dataset.base=`translate(${x}px,470px)`});
+ const s=$('rS'),u=t-tm;s.style.opacity=u>0?1:0;s.style.transform=`translate(390px,${lerp(-300,470,spring(u/.9))}px) rotate(${(1-eOut(cl(u/.6)))*25}deg)`;
+ $('rX').style.opacity=cl((tm-t)/.3)*(t>=at('w:number')?1:0)}
+function example(t){const tp=at('w:plus'),tput=at('w:put#2'),t572=at('w:572'),t52=at('w:52');
+ const e52=$('e52'),u0=t-t52;e52.style.opacity=u0>0?1:0;e52.style.transform=`scale(${lerp(1.6,1,eOut(cl(u0/.35)))}) translateY(${(1-eOut(cl(u0/.35)))*-40}px)`;
+ const sp=eIO(cl((t-tp)/.5)),cs=eIO(cl((t-tput)/.35));const gap=lerp(0,260,sp)*(1-0)+0;
+ $('e5').style.transform=`translateX(${-gap/2-(t>t572?0:0)}px)`;$('e2').style.transform=`translateX(${gap/2}px)`;
+ const ring=$('eRing'),ur=t-tp;ring.style.opacity=ur>0?cl(1-(ur-.6)/.4):0;ring.style.transform=`scale(${lerp(.2,1.25,eOut(cl(ur/.8)))})`;
+ $('ePlus').style.opacity=Math.min(cl((t-tp)/.15),cl((tput-t)/.3));
+ const ti=at("w:is#2"),us=t-ti;$('eSum').style.opacity=Math.min(us>0?cl(us/.2):0,cl((tput+.3-t)/.3));$('eSum').style.transform=`translateY(${(1-eOut(cl(us/.3)))*60}px)`;
+ $('roll').textContent=String(Math.min(7,Math.floor(cl((t-at('w:7'))/.5)*7+(t>=at('w:7')?0:0))));
+ $('eX').style.opacity=Math.min(+$('eX').style.opacity||0,cl((tp-t)/.25));
+ // the 7 flies from the sum up into the gap, leaving a trail
+ const e7=$('e7'),q=eIO(cl((t-tput)/.6)),y7=lerp(760,0,q),sc7=lerp(.4,1,q);e7.style.opacity=t>=tput?1:0;
+ e7.style.transform=`translate(${lerp(170,0,q)}px,${y7}px) scale(${sc7*(1+.15*Math.sin(Math.PI*q))})`;
+ let tr='';if(t>=tput&&q<1)for(let i=1;i<=4;i++){const qq=eIO(cl((t-.05*i-tput)/.6));tr+=`<div class="big" style="position:absolute;left:0;top:240px;width:1080px;text-align:center;font-size:300px;color:#FF8A4C;opacity:${.35-.07*i};transform:translate(${lerp(170,0,qq)}px,${lerp(760,0,qq)}px) scale(${lerp(.4,1,qq)})">7</div>`}
+ $('trail').innerHTML=tr;
+ // burst on the answer
+ const ub=t-t572;let bh='';if(ub>0&&ub<.9)for(let i=0;i<16;i++){const ang=i*22.5,d=lerp(150,420,eOut(ub/.9));bh+=`<div class="ray" style="left:-7px;top:-45px;opacity:${1-ub/.9};background:${['#FFB347','#8D6BF0','#25C98F','#fff'][i%4]};transform:rotate(${ang}deg) translateY(${-d}px) scaleY(${1-ub})"></div>`}
+ $('burst').innerHTML=bh;
+ const pulse=ub>0?1+.12*Math.exp(-ub*5)*Math.sin(ub*25):1;e52.style.transform+=` scale(${pulse})`;e7.style.transform+=` scale(${pulse})`}
+function caps(t,kind){const el=$('caps'),W=TL.words,T=TL.w;el.style.top=(kind==='H'?1290:1285)+'px';const G=[];let cur=[];
+ W.forEach((w,i)=>{cur.push(i);if(/[.,?:]$/.test(w)||cur.length>=3||(i+1<W.length&&TL.seg[i+1]!==TL.seg[i])){G.push(cur);cur=[]}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=T[g[0]]-.05)gi=i});if(gi<0){el.innerHTML='';return}
+ const g=G[gi],segEnd=TL.segs[TL.seg[g[g.length-1]]][1];if(t>segEnd+.4&&(gi===G.length-1||t<T[G[gi+1][0]]-.05)){el.innerHTML='';return}
+ let ci=-1;g.forEach(i=>{if(t>=T[i]-.05)ci=i});
+ el.innerHTML=g.filter(i=>t>=T[i]-.05).map(i=>{const pp=cl((t-T[i]+.05)/.18);return `<span class="w ${i===ci?'on':''}" style="transform:scale(${lerp(1.35,1,eOut(pp))})">${W[i].replace(/[.,:]$/,'')}</span>`}).join('')}
+</script></body></html>
