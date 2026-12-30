@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Times 11 animation track</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter Display',Inter,sans-serif;font-weight:900;color:#fff;background:#0B1030}
+.blob{position:absolute;width:1300px;height:1300px;border-radius:50%;left:0;top:0}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.045) 2px,transparent 2px);background-size:90px 90px}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,transparent 45%,rgba(4,6,20,.7) 100%)}
+.sc{position:absolute;inset:0;display:none;transform:translateY(90px)}
+.c{position:absolute;left:0;width:1080px;text-align:center;line-height:1;white-space:nowrap}
+.chip{display:inline-block;padding:14px 34px;border-radius:999px;font-weight:800;font-size:38px;letter-spacing:.14em}
+.tile{position:absolute;width:240px;height:280px;border-radius:40px;font-size:190px;line-height:280px;text-align:center;
+ box-shadow:inset 0 8px 0 rgba(255,255,255,.3),inset 0 -14px 0 rgba(0,0,0,.2),0 30px 60px rgba(0,0,0,.45)}
+.tA{background:linear-gradient(160deg,#8D6BF0,#5B34C0)}.tB{background:linear-gradient(160deg,#25C98F,#0B8A5F)}.tS{background:linear-gradient(160deg,#FF8A4C,#E2430A)}
+.o{color:#FF8A4C}.pu{color:#B79CFF}.gr{color:#4FE0AE}.mu{color:#AEB6DA}
+.ring{position:absolute;border-radius:50%;border:6px solid rgba(255,138,76,.5)}
+.conf{position:absolute;width:22px;height:34px;border-radius:5px}
+</style></head><body>
+<div id="stage">
+ <div class="blob" id="b1"></div><div class="blob" id="b2"></div><div class="blob" id="b3"></div>
+ <div id="grid"></div><div id="vig"></div>
+ <div id="rings"></div>
+
+ <!-- 1: title (4.0-6.45) -->
+ <div class="sc" id="s1">
+  <div class="c" id="t1chip" style="top:520px"><span class="chip" style="background:#EA4B0D">TIMES 11 TRICK</span></div>
+  <div class="c" id="t1big" style="top:640px;font-size:430px;letter-spacing:-.04em"><span class="o">×</span>11</div>
+  <div class="c" id="t1a" style="top:1130px;font-size:84px">your child can use</div>
+  <div class="c" id="t1b" style="top:1230px;font-size:150px;color:#FFB347">TODAY</div>
+ </div>
+
+ <!-- 2: the rule (6.45-11.8) -->
+ <div class="sc" id="s2">
+  <div class="c" id="r0" style="top:300px"><span class="chip" style="background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25)">THE RULE</span></div>
+  <div class="c mu" id="r1" style="top:430px;font-size:76px;letter-spacing:-.01em">any 2-digit number</div>
+  <div class="tile tA" id="rA">A</div><div class="tile tB" id="rB">B</div>
+  <div class="tile tS" id="rS" style="width:330px;font-size:130px">A+B</div>
+  <div class="c" id="r11" style="top:1000px;font-size:230px"><span class="o">×</span> 11</div>
+  <div class="c" id="rAdd" style="top:1020px;font-size:210px"><span class="pu">A</span> + <span class="gr">B</span></div>
+  <div class="c" id="rMid" style="top:1300px;font-size:84px;color:#FFB347">sum goes in the middle</div>
+ </div>
+
+ <!-- 3: the example (12.6-19.45) -->
+ <div class="sc" id="s3">
+  <div class="c" id="e0" style="top:300px"><span class="chip" style="background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25)">LET'S TRY IT</span></div>
+  <div class="c" id="eTop" style="top:560px;font-size:400px;letter-spacing:-.03em"><span id="e5" style="display:inline-block">5</span><span id="e2" style="display:inline-block">2</span></div>
+  <div class="c" id="eX" style="top:1000px;font-size:230px"><span class="o">×</span> 11</div>
+  <div class="c" id="eSum" style="top:1060px;font-size:190px"><span class="pu">5</span> + <span class="gr">2</span> = <span id="eSum7" class="o" style="display:inline-block">7</span></div>
+  <div class="c o" id="e7" style="top:560px;font-size:400px">7</div>
+  <div class="c" id="eLine" style="top:1000px"><div style="margin:0 auto;height:14px;border-radius:7px;background:#4FE0AE" id="eLineBar"></div></div>
+  <div class="c" id="eAns" style="top:1080px;font-size:140px"><span class="mu">52 × 11 =</span> <span class="gr">572</span></div>
+  <div id="conf"></div>
+ </div>
+
+ <!-- 4: your turn (20.45-22.25) -->
+ <div class="sc" id="s4">
+  <div class="c" id="y0" style="top:470px"><span class="chip" style="background:#EA4B0D">YOUR TURN</span></div>
+  <div class="c" id="y63" style="top:640px;font-size:400px;letter-spacing:-.03em">63</div>
+  <div class="c" id="y11" style="top:1010px;font-size:230px"><span class="o">×</span> 11</div>
+  <div class="c" id="yQ" style="top:1260px;font-size:230px;color:#B79CFF">= ?</div>
+ </div>
+
+ <!-- 5: end card (23.75-end) -->
+ <div class="sc" id="s5">
+  <div class="c" id="z1" style="top:560px;font-size:120px">63 × 11 = <span class="pu">?</span></div>
+  <div class="c" id="z2" style="top:760px;font-size:76px;color:#FFB347">comment your answer</div>
+  <div class="c" id="z3" style="top:1000px"><div style="display:inline-block;padding:24px 34px;border-radius:30px;background:#112F3B;border:3px solid rgba(255,255,255,.2)"><img src="logo_light.png" style="width:470px;display:block"></div></div>
+  <div class="c" id="z4" style="top:1280px"><span class="chip" style="background:linear-gradient(90deg,#FF8A4C,#E2430A);font-size:44px;letter-spacing:.04em;padding:22px 46px">+ Follow for more tricks</span></div>
+ </div>
+</div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),lerp=(a,b,p)=>a+(b-a)*p,eOut=x=>1-Math.pow(1-x,3),eIO=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,
+ eBack=x=>{const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)},spring=x=>x<=0?0:x>=3?1:1-Math.exp(-6*x)*Math.cos(9*x);
+let TL=null;window.setTL=t=>TL=t;const $=id=>document.getElementById(id);
+const norm=w=>w.toLowerCase().replace(/[^a-z0-9']/g,'');
+function W(key){let [w,n]=key.split('#');n=n?parseInt(n):1;let c=0;for(let i=0;i<TL.words.length;i++){if(norm(TL.words[i])===w){c++;if(c===n)return TL.w[i]}}throw new Error('missing '+key)}
+// in: rise + fade (no rotation of maths signs, ever)
+function rise(id,t0,t,dy=70,dur=.45){const e=$(id),u=(t-t0)/dur;e.style.opacity=cl(u*1.6);e.style.transform=`translateY(${(1-eOut(cl(u)))*dy}px)`}
+function pop(id,t0,t,dur=.55,from=.55){const e=$(id),u=(t-t0)/dur;e.style.opacity=cl(u*3);e.style.transform=`scale(${lerp(from,1,eBack(cl(u)))})`}
+function out(id,t1,t,dur=.25){const e=$(id);const k=cl((t1+dur-t)/dur);e.style.opacity=Math.min(+e.style.opacity||0,k);return k}
+const SC=[[1,4.0,6.45],[2,6.45,11.8],[3,12.6,19.45],[4,20.45,22.25],[5,23.75,99]];
+window.draw=t=>{
+ // background
+ [['b1','#6941C6',.5,.21,0],['b2','#EA4B0D',.33,.16,2],['b3','#0E9F6E',.28,.27,4]].forEach(([id,c,a,s,ph],i)=>{const e=$(id);
+  e.style.background=`radial-gradient(circle,${c} 0%,transparent 66%)`;e.style.opacity=a;
+  e.style.transform=`translate(${-110+Math.sin(t*s+ph)*330}px,${[-200,500,1000][i]+Math.cos(t*s*1.2+ph)*300}px)`});
+ $('grid').style.backgroundPosition=`0 ${t*-24}px`;
+ SC.forEach(([k,a,b])=>$('s'+k).style.display=(t>=a-.001&&t<b)?'block':'none');
+ // soft rings on each new beat
+ const beats=[4.0,6.53,9.07,10.57,12.69,14.22,15.99,17.89,20.56,23.75];let rh='';
+ beats.forEach(b=>{const u=t-b;if(u>=0&&u<1.2){const r=lerp(200,1300,eOut(u/1.2));rh+=`<div class="ring" style="left:${540-r/2}px;top:${960-r/2}px;width:${r}px;height:${r}px;opacity:${.6*(1-u/1.2)}"></div>`}});
+ $('rings').innerHTML=rh;
+ if(t>=4&&t<6.45)s1(t);if(t>=6.45&&t<11.8)s2(t);if(t>=12.6&&t<19.45)s3(t);if(t>=20.45&&t<22.25)s4(t);if(t>=23.75)s5(t)};
+function s1(t){rise('t1chip',3.8,t,50);const e=$('t1big'),u=(t-3.85)/.6;e.style.opacity=cl(u*3);e.style.transform=`scale(${lerp(1.5,1,eOut(cl(u)))})`;
+ e.style.textShadow=`0 0 ${60+30*Math.sin(t*4)}px rgba(255,138,76,.45)`;
+ rise('t1a',W('your'),t,60);pop('t1b',W('today'),t,.5,.4)}
+function s2(t){const tm=Math.min(W('multiply'),6.3),ta=W('add'),tp=W('put');
+ rise('r0',6.25,t,40);rise('r1',tm,t,50);
+ // tiles: in on "multiply"; slide apart on "put"; sum tile drops into the gap
+ const sp=eIO(cl((t-tp)/.5));const cy=600;
+ [['rA',tm,lerp(295,60,sp)],['rB',tm+.12,lerp(545,780,sp)]].forEach(([id,t0,x])=>{const e=$(id),u=(t-t0)/.55;
+  e.style.opacity=cl(u*3);e.style.left=x+'px';e.style.top=cy+'px';e.style.transform=`translateY(${(1-eOut(cl(u)))*120}px) scale(${lerp(.7,1,eBack(cl(u)))})`});
+ const s=$('rS'),us=t-(tp+.25);s.style.left='375px';s.style.top=cy+'px';s.style.opacity=cl(us*5);s.style.transform=`translateY(${lerp(-240,0,spring(us/.8))}px) scale(${lerp(.6,1,eOut(cl(us/.4)))})`;
+ // "× 11" under the tiles, swaps to "A + B" on "add"
+ rise('r11',W('11'),t,60);out('r11',ta-.25,t);
+ rise('rAdd',ta,t,60);out('r1',tp,t,.2);rise('rMid',W('middle'),t,40)}
+function s3(t){const t52=W('52'),t5=W('5'),tput=W('put#2'),tans=W('572');
+ rise('e0',12.4,t,40);
+ const top=$('eTop'),u=(t-Math.min(t52,12.45))/.45;top.style.opacity=cl(u*3);top.style.transform=`scale(${lerp(1.35,1,eOut(cl(u)))})`;
+ rise('eX',W('times'),t,60);out('eX',t5-.2,t);
+ // split 5 and 2 apart
+ const sp=eIO(cl((t-t5)/.55)),gap=lerp(0,300,sp);$('e5').style.transform=`translateX(${-gap/2}px)`;$('e2').style.transform=`translateX(${gap/2}px)`;
+ $('e5').style.color=sp>0?'#B79CFF':'#fff';$('e2').style.color=sp>0?'#4FE0AE':'#fff';
+ rise('eSum',t5+.15,t,60);
+ // the 7 in the sum lifts out and lands in the gap
+ const q=eIO(cl((t-tput)/.7));const e7=$('e7');e7.style.opacity=t>=tput?1:0;
+ e7.style.transform=`translate(${lerp(330,0,q)}px,${lerp(395,0,q)-Math.sin(Math.PI*q)*160}px) scale(${lerp(.47,1,q)})`;
+ $('eSum7').style.opacity=t>=tput?0:1;
+ if(t>=tput)out('eSum',tput+.55,t,.3);
+ // answer
+ const ua=t-tans;$('eLineBar').style.width=lerp(0,720,eOut(cl(ua/.4)))+'px';$('eLine').style.opacity=ua>0?1:0;
+ rise('eAns',tans+.15,t,50);
+ const pulse=ua>0?1+.1*Math.exp(-ua*4)*Math.sin(ua*18):1;top.style.transform+=` scale(${pulse})`;e7.style.transform+=` scale(${pulse})`;
+ // confetti
+ let h='';if(ua>0&&ua<1.6){for(let i=0;i<46;i++){const r1=Math.sin(i*12.9898)*43758.5453%1,r2=Math.sin(i*78.233)*12543.21%1,r3=Math.sin(i*3.17)*9871.3%1;
+  const a=(Math.abs(r1)*Math.PI*1.1)+Math.PI*.95,v=lerp(900,1700,Math.abs(r2)),x=540+Math.cos(a)*v*ua,y=760+Math.sin(a)*v*ua+1400*ua*ua;
+  const col=['#FFB347','#8D6BF0','#25C98F','#FF8A4C','#fff'][i%5];
+  h+=`<div class="conf" style="left:${x}px;top:${y}px;background:${col};opacity:${cl((1.6-ua)/.5)};transform:rotate(${ua*600*r3+i*40}deg) scaleX(${Math.cos(ua*12+i)})"></div>`}}
+ $('conf').innerHTML=h}
+function s4(t){rise('y0',20.25,t,40);const e=$('y63'),u=(t-Math.min(W('63'),20.3))/.45;e.style.opacity=cl(u*3);e.style.transform=`scale(${lerp(1.35,1,eOut(cl(u)))})`;
+ rise('y11',W('times#2'),t,60);pop('yQ',W('11#3')+.15,t,.5,.4);const q=$('yQ');if(t>W('11#3')+.65)q.style.transform=`translateY(${Math.sin((t-W('11#3'))*7)*-14}px)`}
+function s5(t){pop('z1',23.6,t,.45,.7);rise('z2',23.7,t,40);rise('z3',23.8,t,50);rise('z4',23.9,t,50)}
+</script></body></html>
