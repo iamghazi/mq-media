@@ -1,5 +1,6 @@
 # Episode 1: DXB airport run ("Will we make the flight?")
 Plan: MathQuotient project doc claude/plans/2026-12-30-family-maths-series.md, section 5.
+NEXT (31 Dec): on Fri 1 Jan make shots 4 and 6 first (the build at 11:43 needs the drop-off and the payoff for Sat 2 Jan). Shot 2 uses the fallback clip for now and is redone later.
 | # | Shot | Status | File | Flow clip id |
 |---|---|---|---|---|
 | 1 | Home, evening, Marina view: Zara at the door "Papa, will we make our flight?" / Faisal "Let's do the maths, Zara." | done 30 Dec (a woman in pink shows for a moment in the background at about 2.5 s: cut around it) | ep01-s1-home.mp4 | 0dcd561e-726a-4164-85d0-7940a0e6b41a |
