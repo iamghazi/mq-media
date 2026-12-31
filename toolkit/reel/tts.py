@@ -41,6 +41,7 @@ CUSTOM.update({'1995':_lx('nineteen ninety five'),'1000':_lx('one thousand'),'11
 CUSTOM.update({'lina':'lˈinə','zaid':'zˈAd'})
 CUSTOM.update({'bluebook':LEX['blue']+LEX['book'],'uae':'jˌuˌAˈi'})
 CUSTOM.update({'343':_lx('three hundred and forty three'),'1029':_lx('one thousand and twenty nine'),'300000':_lx('three hundred thousand'),'kilometre':LEX['kilometer'] if 'kilometer' in LEX else 'kɪlˈɑməɾəɹ'})
+CUSTOM.update({k:_lx(v) for k,v in {'347':'three hundred forty seven','653':'six hundred fifty three','652':'six hundred fifty two','999':'nine hundred ninety nine','580':'five hundred eighty','420':'four hundred twenty','582':'five hundred eighty two','264':'two hundred sixty four'}.items()})
 ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split()
 TENS = 'x x twenty thirty forty fifty sixty seventy eighty ninety'.split()
 def n2w(n):
