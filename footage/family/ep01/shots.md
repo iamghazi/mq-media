@@ -1,6 +1,6 @@
 # Episode 1: DXB airport run ("Will we make the flight?")
 Plan: MathQuotient project doc claude/plans/2026-12-30-family-maths-series.md, section 5.
-ALL 6 SHOTS DONE (1 Jan). Ready for the 11:43 build for Sat 2 Jan. Shot 2 is done (main-account test clip). Not used: ep01-s2-szr-drive.mp4 (8bd4b602, Zara in the front seat; Ghazi, 31 Dec: does not match shot 3).
+STATUS: built (1 Jan 2027, 11:43 run) -> reels/2027-01-02-family/ (waits for Ghazi's review; planned Sat 2 Jan 13:30). ALL 6 SHOTS DONE (1 Jan). Shot 2 is done (main-account test clip). Not used: ep01-s2-szr-drive.mp4 (8bd4b602, Zara in the front seat; Ghazi, 31 Dec: does not match shot 3).
 | # | Shot | Status | File | Flow clip id |
 |---|---|---|---|---|
 | 1 | Home, evening, Marina view: Zara at the door "Papa, will we make our flight?" / Faisal "Let's do the maths, Zara." | done 30 Dec (a woman in pink shows for a moment in the background at about 2.5 s: cut around it) | ep01-s1-home.mp4 | 0dcd561e-726a-4164-85d0-7940a0e6b41a |

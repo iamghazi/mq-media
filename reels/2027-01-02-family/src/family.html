@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>MQ family ep01: will we make our flight?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Poppins,sans-serif;color:#fff;background:#000}
+#bg{position:absolute;inset:0;width:1080px;height:1920px}
+#ui{position:absolute;inset:0}
+.chip{position:absolute;left:50%;transform:translateX(-50%);padding:10px 28px;border-radius:999px;font-weight:700;font-size:30px;letter-spacing:.12em;white-space:nowrap;background:#EA4B0D}
+.big{position:absolute;left:0;width:1080px;text-align:center;font-weight:800;line-height:1.08;text-shadow:0 6px 30px rgba(0,0,0,.55)}
+.card{position:absolute;left:60px;width:960px;border-radius:40px;background:rgba(17,47,59,.86);border:3px solid rgba(233,215,254,.35);padding:34px 44px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.tag{display:inline-block;padding:8px 22px;border-radius:999px;font-weight:700;font-size:28px;letter-spacing:.08em;margin-bottom:14px}
+.ln{font-weight:700;font-size:56px;line-height:1.25;white-space:nowrap}.ln.s{font-size:50px}
+.o{color:#FF9A5C}.p{color:#C9A8FF}.g{color:#6EE7A8}.y{color:#FFD166}
+#caps{position:absolute;left:50px;width:980px;text-align:center;font-weight:700;font-size:52px;line-height:1.22;text-shadow:0 3px 0 rgba(0,0,0,.65),0 0 26px rgba(0,0,0,.8)}
+#caps .on{color:#FFD166}
+.who{display:inline-block;font-size:30px;letter-spacing:.1em;padding:4px 18px;border-radius:999px;background:rgba(127,86,217,.9);margin-bottom:8px;text-shadow:none}
+</style></head><body>
+<div id="stage"><img id="bg"><div id="ui"></div><div id="caps"></div></div>
+<script>
+const cl=x=>Math.max(0,Math.min(1,x)),lerp=(a,b,p)=>a+(b-a)*p,eOut=x=>1-Math.pow(1-x,3),eBack=x=>{const c=1.6;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const $=id=>document.getElementById(id);let TL=null,W={},S={};
+window.setTL=t=>{TL=t;W={};TL.scenes.forEach(s=>{S[s.k]=s;s.words.forEach((x,i)=>{const k=x.toLowerCase().replace(/[^a-z0-9]/g,'');let kk=k,n=1;while(W[kk]!==undefined){n++;kk=k+'#'+n}W[kk]=s.t0+s.w[i]})})};
+const rise=(t,t0,d=.4)=>{const p=cl((t-t0)/d);return `opacity:${cl(p*2)};transform:translateY(${(1-eOut(p))*34}px)`};
+const pop=(t,t0,d=.4)=>{const p=cl((t-t0)/d);return `opacity:${cl(p*3)};transform:scale(${lerp(.75,1,eBack(p))})`};
+// line appears at word time (shown from t0-0.05)
+const L=(t,t0,html,cls='')=>t>=t0-.05?`<div class="ln ${cls}" style="${rise(t,t0-.05)}">${html}</div>`:`<div class="ln" style="visibility:hidden">${html}</div>`;
+function clock(mins,size){ // analogue clock, mins = minutes after 6:00
+  const h=6+mins/60,m=mins%60,ha=(h%12)/12*360,ma=m/60*360,r=size/2;
+  const ticks=[...Array(12)].map((_,i)=>{const a=i/12*2*Math.PI;return `<line x1="${r+Math.sin(a)*(r-14)}" y1="${r-Math.cos(a)*(r-14)}" x2="${r+Math.sin(a)*(r-30)}" y2="${r-Math.cos(a)*(r-30)}" stroke="#112F3B" stroke-width="${i%3?4:8}" stroke-linecap="round"/>`}).join('');
+  return `<svg width="${size}" height="${size}" style="position:absolute;right:40px;top:40px"><circle cx="${r}" cy="${r}" r="${r-4}" fill="#fff" stroke="#EA4B0D" stroke-width="8"/>${ticks}
+  <line x1="${r}" y1="${r}" x2="${r+Math.sin(ha*Math.PI/180)*r*.48}" y2="${r-Math.cos(ha*Math.PI/180)*r*.48}" stroke="#112F3B" stroke-width="12" stroke-linecap="round"/>
+  <line x1="${r}" y1="${r}" x2="${r+Math.sin(ma*Math.PI/180)*r*.74}" y2="${r-Math.cos(ma*Math.PI/180)*r*.74}" stroke="#7F56D9" stroke-width="8" stroke-linecap="round"/><circle cx="${r}" cy="${r}" r="9" fill="#EA4B0D"/></svg>`}
+function overlay(t){let h='';const e=k=>S[k].t0+S[k].dur;
+ if(t<e(1)&&t>=3.3){ // after the cut to Papa: small chip only (his head is high in the frame); blur the wall clock that comes in at the left edge
+  h+=`<div class="chip" style="top:40px">THE MATHS BEHIND DUBAI · EP 1</div>`;
+  if(t>=5.3)h+=`<div style="position:absolute;left:0;top:190px;width:120px;height:350px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)"></div>`}
+ else if(t<e(1)){ // hook: full at frame 0; the dark top band also hides the wall clock in the clip
+  h+=`<div style="position:absolute;left:0;top:0;width:1080px;height:760px;background:linear-gradient(rgba(10,20,30,.92) 0,rgba(10,20,30,.86) 62%,rgba(10,20,30,0))"></div>
+   <div class="chip" style="top:150px">THE MATHS BEHIND DUBAI · EP 1</div>
+   <div class="big" style="top:250px;font-size:112px">Will we make<br>our <span class="o">flight?</span></div>`}
+ else if(t<e(2)){h+=`<div class="card" style="top:430px;padding:24px 40px;background:rgba(17,47,59,.95)">   <!-- also covers the road signs (broken text) -->
+   ${L(t,S[2].t0-1,'Flight: <span class="y">9:45</span>','s')}
+   ${L(t,W['90'],'Passport control: <span class="o">90 min</span> before','s')}
+   ${L(t,W['815'],'9:45 − 90 min = <span class="g">8:15</span>','s')}</div>`}
+ else if(t<e(3)){ // Zara: add minutes on a clock
+  const m=t<W['720']?45:t<W['745']?lerp(45,80,eOut(cl((t-W['720']+.2)/.9))):lerp(80,105,eOut(cl((t-W['745']+.2)/.9)));
+  h+=`<div class="card" style="top:960px;${rise(t,W['645']-.05)}"><span class="tag" style="background:#EA4B0D">ZARA'S MATHS · GRADE 3</span>
+   ${L(t,W['645'],'Leave: <span class="y">6:45</span>')}
+   ${L(t,W['35'],'+ 35 min = <span class="y">7:20</span>')}
+   ${L(t,W['25'],'+ 25 min = <span class="g">7:45</span>')}${clock(m,250)}</div>`}
+ else if(t<e(5)){ // Rayan: time = distance / speed
+  const sc5=t>=S[5].t0;
+  h+=`<div class="card" style="top:960px;${rise(t,W['traffic']-.05)}"><span class="tag" style="background:#7F56D9">RAYAN'S MATHS · GRADE 9</span>
+   ${sc5?L(t,S[5].t0+.05,'6:45 + 51 min = <span class="g">7:36</span>'):L(t,W['traffic'],'Slow traffic: <span class="y">40 km/h</span>')}
+   ${sc5?L(t,W['3'],'at <span class="o">Terminal 3</span>'):L(t,W['distance'],'time = distance ÷ speed')}
+   ${sc5?'':L(t,W['34#2'],'<span class="y">34 km</span> ÷ 40 = <span class="o">0.85 h</span>')}
+   ${sc5?'':L(t,W['51'],'0.85 × 60 = <span class="g">51 min</span>')}</div>`}
+ else if(t<e(6)){h+=`<div class="card" style="top:70px;padding:24px 40px;${rise(t,W['801']-.05)}">
+   ${L(t,W['801'],'7:36 + 25 min = <span class="y">8:01</span>')}
+   ${L(t,W['14'],'8:15 − 8:01 = <span class="g">14 min spare</span>')}</div>`}
+ else if(t<e(7)){h+=`<div style="position:absolute;left:0;top:0;width:1080px;height:680px;background:linear-gradient(rgba(12,14,40,.78) 0,rgba(12,14,40,.7) 70%,rgba(12,14,40,0))"></div><div style="position:absolute;left:250px;top:430px;width:340px;height:260px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)"></div><div class="big" style="top:230px;font-size:120px;${pop(t,S[7].t0+.1)}">We made it!</div>
+   <div class="big" style="top:390px;font-size:54px;${rise(t,W['maths']||S[7].t0+1)}">Check-in by <span class="g">8:01</span>. Limit <span class="y">8:15</span>.</div>`}
+ else if(t<e(8)){const a=S[8].t0;
+  h+=`<div class="chip" style="top:170px;${rise(t,a)}">YOUR TURN</div>
+   <div class="big" style="top:250px;font-size:74px;${rise(t,a+.1)}">Pick your level</div>
+   <div class="card" style="top:400px;padding:30px 44px;${rise(t,a+.3)}"><span class="tag" style="background:#EA4B0D">GRADE 3</span>
+    <div style="font-weight:600;font-size:44px;line-height:1.3">Leave at <b class="y">7:10</b>. Drive <b class="y">40 min</b>.<br>Queue <b class="y">15 min</b>. What time is it now?</div></div>
+   <div class="card" style="top:690px;padding:30px 44px;${rise(t,a+.6)}"><span class="tag" style="background:#7F56D9">GRADE 8</span>
+    <div style="font-weight:600;font-size:44px;line-height:1.3">Drive <b class="y">30 km</b> at <b class="y">45 km/h</b>.<br>How many minutes?</div></div>
+   <div class="card" style="top:980px;padding:30px 44px;${rise(t,a+.9)}"><span class="tag" style="background:#112F3B;border:2px solid #FFD166;color:#FFD166">BONUS · GRADE 11–12</span>
+    <div style="font-weight:600;font-size:42px;line-height:1.3">Walk <b class="y">900 m</b> to the gate at <b class="y">1.2 m/s</b>.<br><b class="y">300 m</b> of it is a travelator. It adds<br><b class="y">0.6 m/s</b>. How long to the gate?</div></div>
+   <div class="big" style="top:1470px;font-size:58px;${rise(t,W['comment'])}">Comment your answers <span class="o">↓</span></div>`}
+ else {const a=S[9].t0;
+  h+=`<div style="position:absolute;left:290px;top:560px;width:500px;padding:26px 34px;border-radius:34px;background:#112F3B;${pop(t,a)}"><img src="logo_light.png" style="width:100%;display:block"></div>
+   <div class="big" style="top:820px;font-size:70px;${rise(t,a+.2)}">Follow for more<br><span class="o">Dubai family maths</span></div>
+   <div class="big" style="top:1560px;font-size:30px;font-weight:400;opacity:.85">The family is fictional. Video made with AI.</div>`}
+ $('ui').innerHTML=h}
+function caps(t){const el=$('caps');el.style.top=(t>=S[6].t0&&t<S[7].t0)?'1450px':'1440px';
+ if(t<S[1].dur){const c=TL.hookcap.find(c=>t>=c[1]-.1&&t<c[2]+.5);el.innerHTML=c?`<span class="who">${c===TL.hookcap[0]?'ZARA':'PAPA'}</span><br>${c[0]}`:'';return}
+ if(t>=S[7].t0+S[7].dur){el.innerHTML='';return}
+ const s=TL.scenes.find(s=>t>=s.t0&&t<s.t0+s.dur);if(!s||!s.words.length){el.innerHTML='';return}
+ const G=[];let cur=[];s.words.forEach((w,i)=>{cur.push(i);if(/[.,?!]$/.test(w)||cur.length>=6){G.push(cur);cur=[]}});if(cur.length)G.push(cur);
+ let gi=-1;G.forEach((g,i)=>{if(t>=s.t0+s.w[g[0]]-.08)gi=i});if(gi<0){el.innerHTML='';return}
+ const g=G[gi];if(gi===G.length-1&&t>s.t0+s.vEnd+.6){el.innerHTML='';return}
+ let ci=-1;g.forEach(i=>{if(t>=s.t0+s.w[i]-.05)ci=i});
+ el.innerHTML=g.map(i=>`<span class="${i===ci?'on':''}">${s.words[i]}</span>`).join(' ')}
+window.draw=async t=>{const f=Math.min(TL.frames,Math.round(t*30)+1);const im=$('bg');const src='work/base/'+String(f).padStart(5,'0')+'.jpg';
+ if(!im.src.endsWith(src)){im.src=src;await im.decode()}overlay(t);caps(t)};
+window.ready=true;
+</script></body></html>
